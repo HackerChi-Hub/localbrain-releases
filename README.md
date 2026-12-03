@@ -23,11 +23,11 @@
 - **2.4.9** · 2.4.9 升级跨平台独立 Inkling GGUF 引擎至 Unsloth b12651（Mac Metal / Win CUDA12·Vulkan / Linux Vulkan，解锁 Q8_0 KV 缓存）并上线 Unbound v2.1 去拒答多模态 GGUF 与 Strata Uncensored SQ-10/15/20；Mac 专属新增 Atomic Engine 冷专家 SSD 流式（16GB Mac 仅占 6.34 GiB RSS 跑 30B Inkling）与 oMLX 0.8.3（MTP + 4-bit TurboQuant KV 省约 7 GiB 内存）。
 <!-- recent-features:end -->
 
-## Windows / Linux 2.5.2 · 本机技能与记忆按需读取
+## Windows / Linux 2.5.3 · 外部 Inkling GGUF 启动修复
 
-「技能与记忆」自动发现本机已有 Agent 技能和记忆来源，可独立设置技能读取和记忆读取。外部来源按只读方式挂载，按需加载到对话。Windows 已通过安装、读取开关与 Inkling GGUF Q2 工具往返验证。Linux Debian 和 AppImage 已通过 WSL2 Ubuntu 22.04 安装、启动与包内宿主检查。Linux 模型推理未实测。Mac 2.5.2 使用独立发行包。 源码 CI 因 GitHub 账单限制未执行。
+外部导入的单文件 Inkling GGUF 缺少 DSpark 草稿时，可以直接启动。受管模型包和未完成草稿仍执行完整性检查。Windows 实测受管 Inkling Q2 工具往返，以及外部单文件启动和问答。Linux Debian 和 AppImage 在 WSL2 Ubuntu 22.04 启动通过，Linux 裸机 GPU 和新模型推理待实测。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.AppImage)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage) · [SHA-256 校验](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.3-WIN-LINUX.txt)
 
 ## Windows / Linux 2.5.1
 
@@ -474,7 +474,7 @@ Windows/Linux 2.1.3 已公开发布：Windows 修复版及 WSL2 Debian 已安装
 视频演示的是拍摄时的版本；安装包与当前功能以本页正式发行信息为准。视频为中文讲解。
 <!-- evergreen:demos:end -->
 
-## 最新下载 · Windows 2.5.2 · Mac 2.5.3 · Linux 2.5.2
+## 最新下载 · Windows 2.5.3 · Mac 2.5.3 · Linux 2.5.3
 
 以下 2.1.3 为历史工具接入验收记录。
 
@@ -501,12 +501,12 @@ Windows/Linux 2.1.2 已补齐只读资源注册修复和本版界面改进。Win
 | 平台 | 安装包与状态 |
 | --- | --- |
 | Apple Silicon Mac 2.5.3 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg) · 实机安装及 H3-Image 生图、改图通过。临时签名，未经 Apple 公证。 |
-| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_x64-setup.exe) · 2.5.2 · 已覆盖安装，读取开关与 GGUF Q2 工具往返通过。 |
-| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.AppImage) · 2.5.2 · WSL2 Ubuntu 22.04 安装和启动验证通过。 |
+| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe) · 2.5.3 · 已覆盖安装，读取开关与 GGUF Q2 工具往返通过。 |
+| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage) · 2.5.3 · WSL2 Ubuntu 22.04 安装和启动验证通过。 |
 
-[发行说明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.3.7-win-linux) · [SHA-256 校验文件](SHA256SUMS-2.3.7-WIN-LINUX.txt) · [验收记录](VERIFICATION-2.3.7-WIN-LINUX.md)
+[发行说明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux) · [SHA-256 校验文件](SHA256SUMS-2.5.3-WIN-LINUX.txt) · [验收记录](VERIFICATION-2.5.3-WIN-LINUX.md)
 
-Mac 拖入「应用程序」；Debian 或 Ubuntu 可运行 `sudo apt install ./LocalBrain_2.3.2_amd64.deb`。
+Mac 拖入「应用程序」；Debian 或 Ubuntu 可运行 `sudo apt install ./LocalBrain_2.5.3_amd64.deb`。
 
 以下Windows 2.0.1及更早段落保留其发布时的历史状态；当前平台版本以上方下载表为准。
 

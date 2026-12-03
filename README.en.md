@@ -21,11 +21,11 @@ Run supported local models, work with authorized files, and manage speech, image
 - **2.4.9** · 2.4.9 upgrades cross-platform isolated Inkling GGUF to Unsloth b12651 (Mac Metal / Win CUDA12·Vulkan / Linux Vulkan, Q8_0 KV unlocked) and adds Unbound v2.1 multimodal GGUF & Strata Uncensored SQ-10/15/20; Apple Silicon Mac also gains Atomic Engine cold-expert SSD streaming (6.34 GiB peak RSS on 16GB Macs) and oMLX 0.8.3 (MTP + 4-bit TurboQuant KV saving ~7 GiB RAM).
 <!-- recent-features:end -->
 
-## Windows / Linux 2.5.2 · On-demand local skills and memory
+## Windows / Linux 2.5.3 · External Inkling GGUF launch fix
 
-Skills and Memory discovers existing local agent skills and memory sources. Their read controls are independent. External sources mount read-only and load into conversations on demand. Windows passed installation, read-control and Inkling GGUF Q2 tool round-trip checks. Debian and AppImage passed package, startup and embedded-host checks on WSL2 Ubuntu 22.04. Linux model inference remains untested. Mac 2.5.2 has its own release package. GitHub source CI could not start due to account billing limits.
+An external single-file Inkling GGUF can now start without DSpark draft weights. Managed packages and incomplete drafts still undergo integrity checks. Windows passed an Inkling Q2 tool round trip and a launch and prompt check with a standalone model file. Both Linux packages passed startup on WSL2 Ubuntu 22.04. Linux bare-metal GPU and new-model inference remain untested.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.AppImage)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.3-WIN-LINUX.txt)
 
 ## Windows / Linux 2.5.1
 
@@ -470,7 +470,7 @@ These are historical samples from 2026-10-20. Use the latest-downloads section f
 These videos show the versions available when recorded. Use the current release information on this page for downloads and capabilities. Narration is in Chinese.
 <!-- evergreen:demos:end -->
 
-## Latest downloads · Windows 2.5.2 · Mac 2.5.3 · Linux 2.5.2
+## Latest downloads · Windows 2.5.3 · Mac 2.5.3 · Linux 2.5.3
 
 The following 2.1.3 tool-integration checks are historical.
 
@@ -497,12 +497,12 @@ The author approved this Windows/Linux 2.1.2 release exception. The source GitHu
 | Platform | Package and status |
 | --- | --- |
 | Apple Silicon Mac 2.5.3 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3/LocalBrain_2.5.3_aarch64.dmg) · Installed on a physical Mac. H3-Image generation and editing passed. Ad-hoc signed, without Apple notarization. |
-| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_x64-setup.exe) · 2.5.2 · Installed. Read controls and GGUF Q2 tool round trip passed. |
-| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.2-win-linux/LocalBrain_2.5.2_amd64.AppImage) · 2.5.2 · Package and startup validated on WSL2 Ubuntu 22.04. |
+| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_x64-setup.exe) · 2.5.3 · Installed. Read controls and GGUF Q2 tool round trip passed. |
+| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.3_amd64.AppImage) · 2.5.3 · Package and startup validated on WSL2 Ubuntu 22.04. |
 
-[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.3.7-win-linux) · [SHA-256 checksums](SHA256SUMS-2.3.7-WIN-LINUX.txt) · [Verification](VERIFICATION-2.3.7-WIN-LINUX.md)
+[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux) · [SHA-256 checksums](SHA256SUMS-2.5.3-WIN-LINUX.txt) · [Verification](VERIFICATION-2.5.3-WIN-LINUX.md)
 
-Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.3.2_amd64.deb`.
+Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.5.3_amd64.deb`.
 
 The following Windows 2.0.1 and earlier paragraphs retain their original historical status. Current platform versions are listed in the download table above.
 
