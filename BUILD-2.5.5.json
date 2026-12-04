@@ -1,0 +1,28 @@
+{
+  "version": "2.5.5",
+  "docfactory_commit": "b55861eb2cbc474afd258dc39c6fd8f67503bf55",
+  "engine": "dsh-native",
+  "built_at": "2026-12-04T15:25:03.359Z",
+  "macos": {
+    "file": "LocalBrain_2.5.5_aarch64.dmg",
+    "sha256": "2dad01bccbb7e0986e7d2ba7465b9c1ab01dc23d2a067848219283c16334d414"
+  },
+  "windows": {
+    "file": "LocalBrain_2.5.5_x64-setup.exe",
+    "sha256": "bf1e3024befce9a325324d13094b8eb3b6bd411e3de526902c7645e786f85922",
+    "ci_run": 47360195186,
+    "build_txt": "version=2.5.5\r\ncommit=1b46601d5da485b8c5b291e391ee28c8c89aa62c\r\ndocfactory=b55861eb2cbc474afd258dc39c6fd8f67503bf55\r\nengine=dsh-native\r\nsha256=bf1e3024befce9a325324d13094b8eb3b6bd411e3de526902c7645e786f85922"
+  },
+  "linux": {
+    "deb": {
+      "file": "LocalBrain_2.5.5_amd64.deb",
+      "sha256": "c09b0a05dd4fab64a5f6b2d968db5fdb316fb0903d36d12b56ff7256b951a7ea"
+    },
+    "appimage": {
+      "file": "LocalBrain_2.5.5_amd64.AppImage",
+      "sha256": "7148db9651278eb451272c0fd0a9be346b41e12335db52e40d1d5fbebc19203e"
+    },
+    "ci_run": 47359484848,
+    "build_txt": "version=2.5.5\ncommit=1ababbd542b1515479b41b90e69d2e8be10a7240\ndocfactory=b55861eb2cbc474afd258dc39c6fd8f67503bf55\nengine=dsh-native\nc09b0a05dd4fab64a5f6b2d968db5fdb316fb0903d36d12b56ff7256b951a7ea  artifacts/LocalBrain_2.5.5_amd64.deb\n7148db9651278eb451272c0fd0a9be346b41e12335db52e40d1d5fbebc19203e  artifacts/LocalBrain_2.5.5_amd64.AppImage"
+  }
+}

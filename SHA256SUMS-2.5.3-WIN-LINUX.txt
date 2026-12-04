@@ -1,3 +1,0 @@
-fe7a10dfb5535c50fed8568c730e94d78b90316f3a093f1ca01d63def0ad6f9b  LocalBrain_2.5.3_x64-setup.exe
-bd562aaac902b0707885b49ff7fb28296166b9b51bcffa53b7f7eb6d98d15bbe  LocalBrain_2.5.3_amd64.deb
-b7713d1cd0e5a3cd1425c5b1e108d6eeddd1fade700d7b05a884f477faf0e5ac  LocalBrain_2.5.3_amd64.AppImage
