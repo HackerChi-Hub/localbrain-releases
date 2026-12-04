@@ -21,41 +21,47 @@
 - **2.5.1** · 2.5.1 全平台將長期記憶直接併入「技能卡」（內建置頂「個人長期記憶」核心卡 + 任務技能卡隨卡按需載入），搭載零顯存中英混合 BM25 本機檢索、對話 /remember 快捷指令與網頁讀取防注入待確認隔離佇列，並唯讀相容同步 Codex、Claude Code、Antigravity、Cursor (.mdc) 與 MCP memory.jsonl。
 <!-- recent-features:end -->
 
+## 2.5.5 · Mac / Windows / Linux 三平台同步發行
+
+2.5.5 全平台同步升級 DocFactory 深度文章/專欄排版引擎（預設 `article` / `editorial` 現代版式、分色左描邊提示框、跨頁重複表頭斑馬紋表格與深度成文規約，修復新版 `lxml` 表格邊框崩潰），修復多子代理（Subagents）唯讀工具名失配以打通並行聯網檢索與檔案審閱，並為內建 `WebMiner` 新增 Bing News + Google News 雙 RSS 國際/國內即時新聞檢索；同步包含 2.5.4 接入的 `Qwen4-35B-A3B`（MLX `oQ4e-mtp` + Unsloth / 官方 GGUF）及 `mlx-serve 26.12.1`、`llama.cpp b12977` 升級。
+
+[Mac DMG (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg) · [Windows x64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage amd64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256 校驗](SHA256SUMS-2.5.5.txt) · [建置紀錄](BUILD-2.5.5.json)
+
 ## Windows / Linux 2.5.3 · 外部 Inkling GGUF 啟動修復
 
 外部匯入的單檔 Inkling GGUF 缺少 DSpark 草稿時，可以直接啟動。受管模型套件和未完成草稿仍執行完整性檢查。Windows 實測受管 Inkling Q2 工具往返，以及外部單檔啟動和問答。Linux Debian 和 AppImage 在 WSL2 Ubuntu 22.04 啟動通過，Linux 裸機 GPU 和新模型推論待實測。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256 校驗](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.3-WIN-LINUX.txt)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256 校驗](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.5.txt)
 
 ## Windows / Linux 2.5.1
 
 Windows/Linux 2.5.1 已完成本機安裝、技能卡統一記憶與原生 CUDA 工具往返驗收：「技能與記憶」升級為統一技能卡工作台，置頂內建「個人長期記憶（`personal-memory`）」核心卡，並與官方任務技能卡及自訂技能卡統一維護 `card_memories/<card>/*.md` 標準 YAML + Markdown 帳本；載入技能卡時依 `1800` 字元預算自動附帶本卡記憶與置頂個人記憶，內建純 CPU 中英混合（ASCII + CJK 2-gram/3-gram + BM25）檢索（零顯存佔用）；聊天新增 `/remember` 快捷指令與原生代理 `localbrain_skill_remember` 工具（單條 `500` 字上限、SHA-256 去重、不遞增 `policy.revision`），網頁讀取後自動進入「待確認技能卡記憶」防注入隔離佇列；並唯讀相容同步 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、DSH、Cursor（`.mdc`）、Windsurf、Cline、Continue 與 MCP `memory.jsonl`。Windows x64 覆蓋安裝（13,994 項檔案一致）、技能卡記憶寫入/網頁防注入隔離審批/無空格中文 BM25 檢索、`Unsloth b12651` CUDA 12.8 自檢與原生 GGUF Q2 工具往返驗收通過；Linux Debian/AppImage 在 WSL2 Ubuntu 22.04 安裝啟動（14,020 項資源）與 ext4 包內 DSH 宿主校驗通過。`Atomic Engine` 冷專家串流與 `oMLX 0.8.3` 僅限 Apple Silicon Mac；Strata 在 Windows/Linux 上的推論、Unbound v2.1 權重及 Linux 模型推論尚未在本機實測；原始碼 CI 受 GitHub 帳單／額度限制未執行，本機測試（Rust 511、TS 全套、DSH 60）與遠端 CI 分開記錄。Mac 2.5.1 原包保留，三平台 `latest.json` 統一對齊至 2.5.1。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.1-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.1-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.1-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.1-WIN-LINUX.txt) · [驗收紀錄](VERIFICATION-2.5.1-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.5.txt) · [驗收紀錄](VERIFICATION-2.5.1-WIN-LINUX.md)
 
 ## Windows / Linux 2.5.0
 
 Windows/Linux 2.5.0 已完成本機安裝、對話頁「超級權限」全鏈路與原生 CUDA 工具往返驗收：對話頁輸入框右側（`[附件]` 與 `[停止]` / `[傳送]` 旁）上線對話級 `[超級權限]` 獨立按鈕（`54px` 等高對齊，支援閒置與 `產生中...` 即時切換），開啟前強制彈出後果擔責確認視窗（`使用者須對一切後果負全部責任`）並常駐警示橫幅與一鍵 `[退出超級權限]` 入口；依 `sessionId` 嚴格記憶體隔離（新建或切換對話預設關閉），開啟後解鎖原生 `run_shell_command`（Windows 採用 `PowerShell -NoProfile -NonInteractive -ExecutionPolicy Bypass` 與標準磁碟機路徑正規化、Linux 採用 `bash`）、`write_any_file` 與 `remove_path`（內建 `/`、`~`、Windows `C:\Windows`·`C:\Users`·`C:\Program Files` 及 Linux `/usr`·`/etc`·`/home` 系統根目錄防誤刪硬保護），同步解除本對話 `system` / `network` 目錄與指令白名單及逐次確認彈窗。Windows x64 覆蓋安裝（13,994 項檔案一致）、超級權限彈窗/對話隔離/PowerShell 執行/系統根目錄攔截、`Unsloth b12651` CUDA 12.8 自檢與原生 GGUF Q2 工具往返驗收通過；Linux Debian/AppImage 在 WSL2 Ubuntu 22.04 安裝啟動（14,020 項資源）與 ext4 包內 DSH 宿主校驗通過。`Atomic Engine` 冷專家串流與 `oMLX 0.8.3` 僅限 Apple Silicon Mac；Strata 在 Windows/Linux 上的推論、Unbound v2.1 權重及 Linux 模型推論尚未在本機實測；原始碼 CI 受 GitHub 帳單／額度限制未執行，本機測試（Rust 508、TS 全套、DSH 60）與遠端 CI 分開記錄。Mac 2.5.0 原包保留，三平台 `latest.json` 統一對齊至 2.5.0。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.0-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.0-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.0-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.0-WIN-LINUX.txt) · [驗收紀錄](VERIFICATION-2.5.0-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.5.txt) · [驗收紀錄](VERIFICATION-2.5.0-WIN-LINUX.md)
 
 ## Windows / Linux 2.4.9
 
 Windows/Linux 2.4.9 已完成本機安裝、引擎升級與多配置掛載驗收：跨平台獨立 `inkling-gguf` 升級至 `Unsloth b12651-mix-c7059d6`（Windows CUDA 12.8 / Vulkan、Linux Vulkan），同時相容 `inkling2` 與主線 `inkling2_loop` 並解鎖 `Q8_0` KV 快取；發現頁上線 `nokeepai/Inkling-2-Mini-Unbound-GGUF`（`v2.1` `IQ2_M / IQ3_M / Q4_K_M` + `mmproj-Q8_0` + `DSpark`）、主線 `unsloth/Inkling-2-Mini-GGUF` 與 `RX5950XT/Inkling-2-Mini-Uncensored-Strata`（`SQ-10/15/20` + `Vision.strata`），合併獨立單檔案 `.gguf` 掛載、軟連結外部目錄防環掃描、`.localbrain-reference.json` 路徑載入授權及對話原生看圖統一判定。Windows x64 覆蓋安裝、`Unsloth b12651` CUDA 12.8 探針、原生 GGUF Q2 工具往返、新舊卡片隔離及單檔案 `.gguf` 掛載/移除驗收通過；Linux Debian/AppImage 在 WSL2 Ubuntu 22.04 安裝啟動與 ext4 包內 DSH 宿主校驗通過。`Atomic Engine` 冷專家串流與 `oMLX 0.8.3` 僅限 Apple Silicon Mac；Strata 在 Windows/Linux 上的推論、Unbound v2.1 權重及 Linux 模型推論尚未在本機實測；原始碼 CI 受 GitHub 帳單／額度限制未執行，本機測試（Rust 505、TS 1720+、DSH 60）與遠端 CI 分開記錄。Mac 2.4.9 原包保留，三平台 `latest.json` 統一對齊至 2.4.9。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.9-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.9-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.9-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.4.9-WIN-LINUX.txt) · [驗收紀錄](VERIFICATION-2.4.9-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.5.txt) · [驗收紀錄](VERIFICATION-2.4.9-WIN-LINUX.md)
 
 ## Windows / Linux 2.4.8
 
 Windows/Linux 2.4.8 已完成本機安裝與真實模型目錄介面驗收：徹底解決新上架模型下載完畢仍顯示未完成、重開發現頁錯落到未安裝量化檔位、跨檔位虛報快取位元組與外部模型目錄無法移除的問題。統一量化子目錄（如 `Q2_K_XL/` + 根部共享 `dspark`/`mmproj`）與外部庫辨識、預設聚焦已安裝檔位、依主權重隔離斷點快取，並打通 `managed` / `library` / `reference` 三類來源的移除目標路徑與確認提示，補齊涵蓋全量 `CURATED_MODELS` 的跨配置回歸門禁。Windows x64 安裝核對（13,994 項）、CUDA 執行環境校驗、GGUF Q2 工具往返及本機 `Q2_K_XL` / `Strata SQ-10` 狀態與外部庫移除驗收通過；Linux Debian/AppImage 在 WSL2 Ubuntu 22.04 安裝啟動與 ext4 包內 DSH 宿主校驗通過。Strata 在 Windows/Linux 上的推論及 Linux 模型推論尚未實測；原始碼 CI 受 GitHub 帳單／額度限制未執行，本機測試（Rust 501、TS 1695、DSH 60）與遠端 CI 分開記錄。Mac 2.4.8 已在 Apple Silicon 本機完成實盤建置與安裝驗收並同步上線。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.8-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.8-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.8-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.4.8-WIN-LINUX.txt) · [驗收紀錄](VERIFICATION-2.4.8-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.5.txt) · [驗收紀錄](VERIFICATION-2.4.8-WIN-LINUX.md)
 
 ## Windows / Linux 2.4.7
 
 Windows/Linux 2.4.7 已完成本機安裝驗收，首頁模型統一顯示，移除 PolyStrata 獨立說明卡片，安裝與接入收進「新增模型」。Windows GGUF Q2、CUDA 引擎與工具往返通過；Linux Debian/AppImage 在 WSL2 Ubuntu22.04 安裝啟動、宿主檢查通過。Strata Windows/Linux 推論未實測，Locals 限 Apple Silicon。Python 全套未通過：Mac Locals 測試缺少 locals 依賴，畫布變化斷言連續複測失敗；這兩項不列為已驗證能力。原始碼 CI 因帳單／額度限制未執行，作者已授權先發布已驗證範圍。Mac 原包保留。
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.7-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.7-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.4.7-win-linux/LocalBrain_2.5.5_amd64.AppImage)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage)
 
 
 ## Windows/Linux 2.4.3 · Inkling GGUF 與 DSpark
@@ -70,14 +76,14 @@ Windows x64 與 Linux amd64 現在能下載、啟動並實際生圖與改圖。G
 
 RTX 4070 Laptop 8GB、驅動 546.26 實測（應用內受管鏈路，自動選 Vulkan）：`1024×1024` 十六步文生圖伺服端 32–59 秒、顯存峰值 5.3–7.1 GiB；單參考圖加座標框編輯 72–84 秒、顯存峰值 6.3–7.1 GiB。Ubuntu 22.04 WSL2（32 執行緒 CPU）`512×512` 十六步 190.4 秒；Linux 本批只有 CPU 後端。CUDA 12.8 分支需要 NVIDIA 570.26 以上，本機驅動 546.26 未實測該分支。`--auto-fit` 不是命令列參數，而是引擎依即時可用顯存自動規劃。
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.3.7-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.3.7-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.3.7-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [完整驗收](VERIFICATION-2.3.7-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [完整驗收](VERIFICATION-2.3.7-WIN-LINUX.md)
 
 
 ## 2.3.4 · Mac 生圖與改圖
 
 方寸智匣 2.3.4 提供 Mac、Windows 和 Linux 安裝套件。MiniMax H3-Image 可在 Apple Silicon 與 macOS 26 以上使用。進入「對話 → 本機多媒體工具」即可生圖或編輯參考圖，也可選擇已有的官方提示詞擴寫模型。Mac 實測通過原生 4096×4096 生圖與參考圖編輯。
 
-[發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5) · [SHA-256 校驗檔](SHA256SUMS-2.3.4.txt) · [驗收紀錄](VERIFICATION-2.3.4.md)
+[發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5) · [SHA-256 校驗檔](SHA256SUMS-2.5.5.txt) · [驗收紀錄](VERIFICATION-2.3.4.md)
 
 ## Mac 2.3.3：受管 Splash 1.6.0
 
@@ -89,13 +95,13 @@ Mac 受管 Splash 的新裝基準升至 1.6.0。既有使用者可到「設定 �
 
 Mac 安裝包為 75,350,839 位元組，使用本機臨時簽章，未經 Apple 公證。Windows 和 Linux 正式版為 2.3.2。安裝包的 SHA-256 為 `50755c412ccacccbe1350aab9026aa561b137e8d7c0d161fdce8344adc8d1983`。
 
-[下載 Mac 2.5.5](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg) · [發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5) · [SHA-256 校驗檔](SHA256SUMS-2.3.3-MAC.txt) · [實測範圍](VERIFICATION-2.3.3-MAC.md) · [官方發行說明](https://github.com/incoai/splash/releases/tag/1.6.0)
+[下載 Mac 2.5.5](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg) · [發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5) · [SHA-256 校驗檔](SHA256SUMS-2.5.5.txt) · [實測範圍](VERIFICATION-2.3.3-MAC.md) · [官方發行說明](https://github.com/incoai/splash/releases/tag/1.6.0)
 
 ## Windows / Linux 2.3.2：線上建置與簽章
 
 2026-11-06，原始碼 `b7eb0eb`。Windows x64 NSIS、Linux amd64 Debian 與 AppImage 由 GitHub Actions 線上建置；更新器簽章由本機私鑰對 CI 產物產生。**只完成建置、簽章與雜湊核對，未在 Windows / Linux 上安裝執行**；功能驗收在 macOS 2.3.2 完成。
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.3.2-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.3.2-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.3.2-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [完整驗收](VERIFICATION-2.3.2-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [完整驗收](VERIFICATION-2.3.2-WIN-LINUX.md)
 
 SHA-256：exe `d3ac974d4b912d9aab2a57e2f49cde2ee4ed4dfcc39d4da72d40b28108eaeaab`、deb `bac2cbdaa804dc70057b6418d072593533b00ae108c6c43b7a4f8faf931e3d12`、AppImage `853f0a49e3a78e5bd260ddba5f188d4cdc7cb98ea43e8bc42c59e85ba494ce2b`。
 
@@ -141,7 +147,7 @@ Mac 使用 [Drama 3 的 MLX 4bit 社群轉換版](https://huggingface.co/mlx-com
 
 Mac 端已獨立發布 2.2.9，本批保留其正式安裝資產及更新清單；H3、LTX、Pika 影片後端仍限 Apple Silicon Mac。本批未接入先前調查的新模型，也未升級使用者驅動、模型權重或特殊推理引擎。
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.2.9-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.2.9-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.2.9-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [Verification](VERIFICATION-2.2.9-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [Verification](VERIFICATION-2.2.9-WIN-LINUX.md)
 
 ## Mac 2.2.9：分開顯示安裝狀態與服務連線
 
@@ -183,7 +189,7 @@ Windows安裝版核對五個適用模組從2.2.4遷移並保留回退、既有Qw
 
 H3、LTX、Pika及影片增強仍僅適配Apple Silicon Mac，本批未啟用Windows/Linux影片後端。近期調查的Bonsai、LFM3與低顯示記憶體圖片方案尚未接入，不列為已可用模型。Mac正式下載保持2.2.7，Mac2.2.8六段影片屬獨立候選驗收，不借用為兩平台成績。保留使用者模型、驅動程式、特殊引擎及既有設定。
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.2.8-win-linux/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.2.8-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.2.8-win-linux/LocalBrain_2.5.5_amd64.AppImage) · [Verification](VERIFICATION-2.2.8-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · [Verification](VERIFICATION-2.2.8-WIN-LINUX.md)
 
 ## Mac 2.2.7：選好模型，再選影片功能
 
@@ -247,7 +253,7 @@ Pika H3 Flex目前僅Apple Silicon/MLX適用；Windows/Linux顯示不適用，�
 
 兩平台DSH各53通過，Windows Rust454通過/37略過，前端1650通過/2略過、介面卡14、佇列7通過，Python46檔（44個單元檔375用例及兩個腳本）與安全7項通過。背景任務首輪400毫秒等待失敗，改為有界就緒輪詢與斷言前清理，完整重跑通過。Linux限Ubuntu22.04 WSL2/Xvfb，非裸機GPU或媒體推理。CI限制與發布狀態見驗收。
 
-[Verification](VERIFICATION-2.2.4-WIN-LINUX.md) · [Downloads](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.2.4-win-linux)
+[Verification](VERIFICATION-2.2.4-WIN-LINUX.md) · [Downloads](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5)
 
 以下Mac段落保留首次發布時的獨立驗收範圍，Windows/Linux本批以上文為準。
 
@@ -293,7 +299,7 @@ Mac 2.2.3修復模型啟動時誤報「後端已被移除」的問題。狀態�
 
 設定→執行環境與診斷統一安裝、更新、校驗、回滾、卸載與快取操作，維護結果按元件保存。明確檢查官方更新，模型啟動不更新引擎；Windows/Linux獨立更新通道目前僅支援Trivy，llama.cpp與Prism保留已驗證多資源安裝器，不借用Mac六引擎成績。貼上建立檔案或圖片草稿，手動傳送後讀取；影片與未知二進位僅引用，不宣稱已理解。DSH固定0.2.1-rc.5，Node22.23.4依官方散列準備。Windows安裝版驗證原檔引用、貼上副本建立及刪除、Torch實際校驗回執、既有2B請求及DOCX/Markdown。Linux限WSL2/Xvfb啟動和宿主初始化，不代表裸機GPU、媒體生成或系統剪貼簿實際手勢驗收。Windows Rust445通過/37略過，前端1650通過/2略過，介面卡14、佇列7、兩平台DSH各53通過；Python43檔371用例與兩個腳本分別通過，安全7通過。瀏覽器畫布首輪失敗，單獨重跑通過，保留不穩定性記錄。本批CI帳戶限制及作者例外批准見驗收。
 
-[Verification](VERIFICATION-2.2.2-WIN-LINUX.md) · [Downloads](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.2.2-win-linux)
+[Verification](VERIFICATION-2.2.2-WIN-LINUX.md) · [Downloads](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5)
 
 以下Mac段落保留首次发布时的独立范围，Windows/Linux当前批次以上文为准。
 
@@ -470,7 +476,7 @@ Windows/Linux 2.1.3 已公開發布：Windows修復版及WSL2 Debian已安裝，
 影片示範的是拍攝時的版本；安裝套件與目前功能以本頁正式發行資訊為準。影片以中文講解。
 <!-- evergreen:demos:end -->
 
-## 最新下載 · Windows 2.5.5 · Mac 2.5.5 · Linux 2.5.3
+## 最新下載 · Windows 2.5.5 · Mac 2.5.5 · Linux 2.5.5
 
 以下 2.1.3 為歷史工具接入驗收紀錄。
 
@@ -496,11 +502,11 @@ Windows/Linux 2.1.2 已補齊唯讀資源註冊修正與本版介面改進。Win
 
 | 平台 | 安裝包與狀態 |
 | --- | --- |
-| Apple Silicon Mac 2.5.5 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg) · 實機安裝及 H3-Image 生圖、改圖通過。臨時簽章，未經 Apple 公證。 |
-| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.5_x64-setup.exe) · 2.5.5 · 已覆蓋安裝，讀取開關與 GGUF Q2 工具往返通過。 |
-| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/LocalBrain_2.5.5_amd64.AppImage) · 2.5.3 · WSL2 Ubuntu 22.04 安裝及啟動驗證通過。 |
+| Apple Silicon Mac 2.5.5 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_aarch64.dmg) · 本機建置簽章通過。臨時簽章，未經 Apple 公證。 |
+| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_x64-setup.exe) · 2.5.5 · CI 靜默安裝與 `/health` 啟動驗證通過。 |
+| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.5/LocalBrain_2.5.5_amd64.AppImage) · 2.5.5 · Ubuntu 桌面環境安裝及 `/health` 啟動驗證通過。 |
 
-[發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.3-win-linux) · [SHA-256 校驗檔](SHA256SUMS-2.5.3-WIN-LINUX.txt) · [驗收紀錄](VERIFICATION-2.5.3-WIN-LINUX.md)
+[發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.5) · [SHA-256 校驗檔](SHA256SUMS-2.5.5.txt) · [建置紀錄](BUILD-2.5.5.json)
 
 Mac 拖入「應用程式」；Debian 或 Ubuntu 可執行 `sudo apt install ./LocalBrain_2.5.5_amd64.deb`。
 
