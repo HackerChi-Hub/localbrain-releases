@@ -1,70 +1,70 @@
 {
-  "reviewed_version": "2.4.7",
+  "reviewed_version": "2.5.6",
   "languages": {
     "zh-CN": [
       {
-        "version": "2.4.7",
-        "text": "Windows/Linux 首页模型统一列表，移除 PolyStrata 独立说明；安装和接入收进添加模型，状态仅在运行或出错时显示。"
+        "version": "2.5.6",
+        "text": "2.5.6 全平台（Mac / Windows / Linux）上线 Qwen4-35B-A3B 优选去审查双通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 远程代码、常驻约 20.9 GiB、含 BF16 视觉与内置 MTP）与跨平台 Unsloth Dynamic 同构双分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 档，中英双模正交消融零降智、内嵌跨平台 MTP 且 20B N-gram 免占独显显存）。"
       },
       {
-        "version": "2.4.7",
-        "text": "Mac 2.4.7 在发现页上线 Strata 原生 Inkling 2 Mini（SQ-10/15/20 均带 Vision.strata），修复 `inkling-omlx` 因同款 config.json 抢占并隐藏本地 `.strata` 目录的识别冲突（同步完善 Strata v0.2.20 引擎与原生多子代理并发调度）。"
+        "version": "2.5.5",
+        "text": "2.5.5 全平台（Mac / Windows / Linux）升级 DocFactory 深度文章引擎（新增 article/editorial 现代排版预设、分色段落提示框、斑马纹跨页表头表格与去机器腔深度成文规约，修复 lxml 表格边框崩溃），修复多子代理只读工具名失配以真正打通并发联网检索与文件读取，并为 WebMiner 新增 Bing News / Google News 双 RSS 国际新闻时效源。"
       },
       {
-        "version": "2.4.5",
-        "text": "Mac 2.4.5 修复 Locals 引擎面对 DeepSeek Harness 等大工具集触发 `DFA exceeds 400000 states` 报错（超出预算自动退回非强类型工具语法），并彻底收紧外部模型扫描以隐藏 `_src-*` 过渡目录、松散 LoRA/`mmproj`/草稿/向量小部件与软链底座重复入口，同步修正软链叠层模型体积统计；M5 Pro 7/7 非视觉对照验证 `T7` 双交付 4 轮 `270.7s` 完工。"
+        "version": "2.5.4",
+        "text": "Mac 2.5.4 上线阿里开源 Qwen4-35B-A3B（MLX oQ4e-mtp 原生视觉 + Unsloth 动态 GGUF + 官方 GGUF），新增免 Python 单二进制 mlx-serve 26.12.1 引擎并升级主线 llama.cpp 至 b12977；M5 Pro 64GB 实测 SSD mmap 卸载 20B N-gram 词表让 32.8 GiB 权重仅占 21.0 GiB 空载物理内存（峰值 27.0 GiB），代码生成 77.9–82.0 tok/s、6 题 71 分看图满分零幻觉（89.8–100.7 tok/s）。"
       },
       {
-        "version": "2.4.4",
-        "text": "Mac 2.4.4 新增 Inkling 2 Mini Uncensored · Locals NVFP4 极速通道（24GB 内存可用）：独立安装 Locals 环境并在首次启动自动转换为 NVFP4 + 0.64GB 草稿模型 + AtomicChat 去对齐 LoRA，启用融合核与 GPU 工具语法约束（仅纯文本，保留 oMLX 版用于看图）。"
+        "version": "2.5.3",
+        "text": "Mac 2.5.3 上线 Bonsai 2.5 27B（三值内嵌 MTP，8GB 独显可跑 PTQ1_0）、Inkling Unbound v3.1（融合防死循环微调）、Inkling GSQ-RCO 黎曼校准量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）与混元 Hy4-Flash（Strata 四层卸载含视觉），升级 Prism b12232 与 Sushi 1.8.1，并修复外部挂载单文件/社区微调 Inkling GGUF 缺 DSpark 草稿无法启动的问题。"
       },
       {
-        "version": "2.4.3",
-        "text": "2.4.3 同步流式连接修复：桥接及时转发数据，SSE 保活只在完整帧之间插入；更新长任务超时、各引擎思考预算与输出续写逻辑，速度统计扣除首字等待。Windows/Linux 安装包已通过本地验收；Mac 独立维护。"
+        "version": "2.5.2",
+        "text": "2.5.2 实现本机已有 Codex、Claude Code、Antigravity、Cursor、MCP 等技能与深层记忆启动零点击自动只读挂载（含软链去重、多层目录与多 scope 标签自动归卡），将「技能读取」与「记忆读取」拆分为全局、单卡与来源目录三级独立开关，并全面改为零系统提示预塞的 100% 按需加载机制。"
       }
     ],
     "zh-TW": [
       {
-        "version": "2.4.7",
-        "text": "Windows/Linux 首頁模型統一列表，移除 PolyStrata 獨立說明；安裝與接入收進新增模型，狀態僅在執行或出錯時顯示。"
+        "version": "2.5.6",
+        "text": "2.5.6 全平台（Mac / Windows / Linux）上線 Qwen4-35B-A3B 優選去審查雙通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 遠端程式碼、常駐約 20.9 GiB、含 BF16 視覺與內建 MTP）與跨平台 Unsloth Dynamic 同構雙分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 檔，中英雙模正交消融零降智、內嵌跨平台 MTP 且 20B N-gram 免佔獨顯顯存）。"
       },
       {
-        "version": "2.4.7",
-        "text": "Mac 2.4.7 於發現頁上線 Strata 原生 Inkling 2 Mini（SQ-10/15/20 均附 Vision.strata），修復 `inkling-omlx` 因同款 config.json 搶占並隱藏本機 `.strata` 目錄的辨識衝突（同步完善 Strata v0.2.20 引擎與原生多子代理並行排程）。"
+        "version": "2.5.5",
+        "text": "2.5.5 全平台（Mac / Windows / Linux）升級 DocFactory 深度文章引擎（新增 article/editorial 現代排版預設、分色段落提示框、斑馬紋跨頁表頭表格與去機器腔深度成文規約，修復 lxml 表格邊框崩潰），修復多子代理唯讀工具名失配以真正打通並行聯網檢索與檔案讀取，並為 WebMiner 新增 Bing News / Google News 雙 RSS 國際新聞時效源。"
       },
       {
-        "version": "2.4.5",
-        "text": "Mac 2.4.5 修復 Locals 引擎面對 DeepSeek Harness 等大工具集觸發 `DFA exceeds 400000 states` 報錯（超出預算自動退回非強型別工具語法），並收緊外部模型掃描以隱藏 `_src-*` 過渡目錄、鬆散 LoRA/`mmproj`/草稿/向量小部件與軟連結底座重複入口，同步修正軟連結疊層模型體積統計；M5 Pro 7/7 非視覺對照驗證 `T7` 雙交付 4 輪 `270.7s` 完工。"
+        "version": "2.5.4",
+        "text": "Mac 2.5.4 上線阿里開源 Qwen4-35B-A3B（MLX oQ4e-mtp 原生視覺 + Unsloth 動態 GGUF + 官方 GGUF），新增免 Python 單執行檔 mlx-serve 26.12.1 引擎並升級主線 llama.cpp 至 b12977；M5 Pro 64GB 實測 SSD mmap 卸載 20B N-gram 詞表讓 32.8 GiB 權重僅佔 21.0 GiB 空載實體記憶體（峰值 27.0 GiB），程式碼生成 77.9–82.0 tok/s、6 題 71 分看圖滿分零幻覺（89.8–100.7 tok/s）。"
       },
       {
-        "version": "2.4.4",
-        "text": "Mac 2.4.4 新增 Inkling 2 Mini Uncensored · Locals NVFP4 極速通道（24GB 記憶體可用）：獨立安裝 Locals 環境並於首次啟動自動轉換為 NVFP4 + 0.64GB 草稿模型 + AtomicChat 去對齊 LoRA，啟用融合核與 GPU 工具語法約束（僅純文字，保留 oMLX 版供看圖）。"
+        "version": "2.5.3",
+        "text": "Mac 2.5.3 上線 Bonsai 2.5 27B（三值內嵌 MTP，8GB 獨顯可跑 PTQ1_0）、Inkling Unbound v3.1（融合防死循環微調）、Inkling GSQ-RCO 黎曼校準量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）與混元 Hy4-Flash（Strata 四層卸載含視覺），升級 Prism b12232 與 Sushi 1.8.1，並修復外部掛載單檔案/社群微調 Inkling GGUF 缺 DSpark 草稿無法啟動的問題。"
       },
       {
-        "version": "2.4.3",
-        "text": "2.4.3 同步串流連線修復：橋接即時轉發資料，SSE 保活只在完整幀之間插入；更新長任務逾時、各引擎思考額度與輸出續寫，速度統計扣除首字等待。Windows/Linux 安裝包已通過本機驗收；Mac 獨立維護。"
+        "version": "2.5.2",
+        "text": "2.5.2 實作本機既有 Codex、Claude Code、Antigravity、Cursor、MCP 等技能與深層記憶啟動零點擊自動唯讀掛載（含軟連結去重、多層目錄與多 scope 標籤自動歸卡），將「技能讀取」與「記憶讀取」拆分為全域、單卡與來源目錄三級獨立開關，並全面改為零系統提示預塞的 100% 按需載入機制。"
       }
     ],
     "en": [
       {
-        "version": "2.4.7",
-        "text": "Windows/Linux Home uses a unified model list without the separate PolyStrata explanation card. Installation/connection actions move to Add model; status appears only while active or on error."
+        "version": "2.5.6",
+        "text": "2.5.6 across Mac, Windows, and Linux ships dual best-in-class uncensored Qwen4-35B-A3B packs: native Apple Silicon MLX oQ4e-mtp (dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp, zero Python remote code, ~20.9 GiB resident RAM, BF16 vision + built-in MTP) and cross-platform Unsloth Dynamic 2-shard GGUF (SC117/Qwen4-35B-A3B-abliterated-UD-GGUF across 5 tiers, bilingual dual-mode orthogonal ablation with zero PPL regression, embedded cross-platform MTP, and zero-VRAM SSD N-gram offloading)."
       },
       {
-        "version": "2.4.7",
-        "text": "Mac 2.4.7 adds `Inkling-2-Mini-Strata` (`SQ-10/15/20` with `Vision.strata`) to Discover and fixes `inkling-omlx` shadowing local `.strata` directories alongside Strata v0.2.20 (`76.26 tok/s` 4x concurrency) and native multi-subagent parallelism."
+        "version": "2.5.5",
+        "text": "2.5.5 across Mac, Windows, and Linux upgrades DocFactory article generation & layout (adding modern article/editorial typography presets, color-coded paragraph callouts, zebra tables with repeating headers, anti-listicle editorial writing contracts, and an lxml border fix), fixes subagent read-only MCP tool-name matching to unlock parallel web search & file reading, and adds Bing News + Google News RSS international news feeds to WebMiner."
       },
       {
-        "version": "2.4.5",
-        "text": "Mac 2.4.5 fixes `DFA exceeds 400000 states` when calling Locals from DeepSeek Harness or multi-MCP clients (auto-falling back to untyped tool grammar on large schemas), tightens external model discovery to hide `_src-*` staging dirs, loose LoRA/`mmproj`/draft/embedding helpers and symlink backing-base duplicates while following weight symlinks in size calculation, and completes the matched 7-task M5 Pro non-vision benchmark (`T7` dual HTML+DOCX finished in 4 rounds / `270.7 s`)."
+        "version": "2.5.4",
+        "text": "Mac 2.5.4 integrates Qwen4-35B-A3B (MLX oQ4e-mtp with native vision, Unsloth Dynamic GGUF, and Official GGUF), adds standalone zero-Python mlx-serve 26.12.1 alongside upgrading llama.cpp to b12977; M5 Pro 64GB benchmarks confirm 20B N-gram SSD mmap offloading shrinks 32.8 GiB disk weights to 21.0 GiB idle RAM (27.0 GiB peak), sustaining 77.9–82.0 tok/s on codegen and 71/71 (0 hallucinations, 89.8–100.7 tok/s) on 6-image vision tasks."
       },
       {
-        "version": "2.4.4",
-        "text": "Mac 2.4.4 adds Inkling 2 Mini Uncensored · Locals NVFP4 (fits 24GB Macs): installs an isolated Locals runtime, auto-converts the official weights + AtomicChat abliterated LoRA to NVFP4 + 0.64GB draft model on first launch, and enables fused Metal kernels and GPU typed-tool grammar (text-only; keeps oMLX build for vision)."
+        "version": "2.5.3",
+        "text": "Mac 2.5.3 adds Bonsai 2.5 27B (ternary built-in MTP, PTQ1_0 fitting 8GB GPUs), Inkling Unbound v3.1 (anti-loop tuning + OAS), Inkling GSQ-RCO Riemannian quantization, DeepSeek V4.1 Flash (Sushi 1.8.1 STQ 1.75-bit + 203GB SSD Engram), and Hunyuan Hy4-Flash (Strata 4-tier offloading + vision), upgrades Prism b12232 & Sushi 1.8.1, and fixes external single-file/community Inkling GGUFs failing to launch without a DSpark draft."
       },
       {
-        "version": "2.4.3",
-        "text": "2.4.3 shares streaming fixes: immediate bridge forwarding and SSE keepalive only between complete frames, updated long-task timeouts, engine-specific thinking budgets and continuation, with decode speed excluding time to first token. Windows/Linux packages passed local validation; Mac is maintained independently."
+        "version": "2.5.2",
+        "text": "2.5.2 adds zero-click automatic read-only mounting for existing local Codex, Claude Code, Antigravity, Cursor, and MCP skills & deep memories (with symlink deduplication and multi-scope Skill Card routing), splits Skill reading vs. Memory reading into independent global, per-card, and per-source controls, and enforces 100% on-demand loading with zero upfront system-prompt injection."
       }
     ]
   }
