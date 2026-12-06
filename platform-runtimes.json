@@ -3,24 +3,161 @@
   "profiles": {
     "macos": {
       "architecture": "aarch64",
+      "inkling_omlx": {
+        "minimum_macos": "15.0",
+        "environment": "inkling-omlx-env",
+        "omlx": "0.8.3",
+        "mlx": "0.32.4",
+        "wheel_sha256": "7604c313d387eb4bff0292c114c56dcbe022cefea44dc089e26ae718650adbaf",
+        "model_revision": "3eea042751cd296b7266628a8342c1749242e1fe",
+        "context_window": 16384,
+        "dspark": true,
+        "turboquant_kv_bits": 4
+      },
+      "atomic_engine": {
+        "version": "e110381ae2",
+        "commit": "e110381ae2066d4f5018585263b9b302cd2f4516",
+        "archive_sha256": "93c0c9b7127a12f895a41e975cf35f9706a51e3a7f11c3fd2341e56ba4df07d6",
+        "model_revision": "40886ab636cabb4decf4998224f790b462ab048e",
+        "draft_revision": "309509848b3151419aa26d069eb03db57fd29a00",
+        "dspark": true,
+        "cold_expert_streaming": true,
+        "context_window": 4096
+      },
+      "inkling_gguf": {
+        "version": "b12651-mix-c7059d6",
+        "commit": "d426a3774",
+        "architecture": "aarch64",
+        "dspark": true,
+        "draft_tokens": 3,
+        "model_revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "backend": "Metal",
+        "asset_sha256": [
+          "fb1eb013113962d2e874e5d93b4db912549c38ddc7285acc247b49e1300e1fdd"
+        ]
+      },
+      "inkling_locals": {
+        "minimum_macos": "15.0",
+        "environment": "inkling-locals-env",
+        "source_commit": "40be24966d08938c6236cb146f9691930264141d",
+        "source_sha256": "11ffc07925dfe301331056ceac123081130771de713bb50cce92255fad04bec2",
+        "model_revision": "b85c3cfa615fc413cc9af3379f491b963f3b586a",
+        "adapter_revision": "40886ab636cabb4decf4998224f790b462ab048e",
+        "mlx": "0.32.4",
+        "mlx_lm": "0.32.2",
+        "draft": true,
+        "typed_tools": true,
+        "vision": false
+      },
+      "image_h3": {
+        "minimum_macos": "26.0",
+        "environment": "image-h3-env",
+        "mlx": "0.32.4",
+        "source_commit": "bdc6bd733acfbb7a0916cfd38e7ed68536056b19",
+        "model_revision": "d2e36369b1ea5cfeb90bde50592a509250052172",
+        "steps": 6,
+        "policy": "independent explicit runtime; original prompt; offline generation; no implicit size or precision reduction; app candidate under verification"
+      },
+      "fish_audio": {
+        "environment": "fish-audio-env",
+        "mlx_audio": "0.6.4",
+        "mlx": "0.32.4",
+        "model_revision": "2b0c8028998533972e77359cce56b8bf1c5d6d4a",
+        "policy": "independent explicit installation; native long-form generation; versioned segment regeneration"
+      },
       "language_engines": [
         "mlx",
         "llama.cpp",
         "splash",
         "sushi"
       ],
-      "special_runtime": "Splash baseline 1.6.0 / Metal / M3+ macOS26.4+; Sushi baseline 1.2.4 / Apple Silicon macOS26.2+; explicit official-release upgrades with protocol probes and rollback; independent of CUDA",
+      "special_runtime": "Splash baseline 1.7.0 / Metal / M3+ macOS26.4+; Sushi baseline 1.8.1 / Apple Silicon macOS26.2+; explicit official-release upgrades with protocol probes and rollback; independent of CUDA",
       "required_resources": [
+        "inkling_server.py",
+        "inkling_locals_server.py",
+        "inkling_locals_runtime_recipe.json",
+        "image_gguf_server.py",
+        "qwen_image_turbo_recipe.json",
+        "flux_3_image_klein_recipe.json",
+        "image_h3_server.py",
+        "image_h3_policy.json",
+        "image_h3_runtime_recipe.json",
         "splash_server.py",
+        "speech_projects.py",
+        "fish_audio_runtime_recipe.json",
         "splash_bridge.py",
-        "splash_install_runner.py"
+        "splash_install_runner.py",
+        "video_optional.py",
+        "pika_memory_profile.json",
+        "video_recipe_worker.py",
+        "video_recipe_manifest.json",
+        "video_resolution_policy.json",
+        "video_asset_manifest.json",
+        "video_library_prepare.py",
+        "video_pika_h3_bridge.py",
+        "pika_h3_worker.py",
+        "prepare_pika_h3.py",
+        "pika_h3_recipe.json",
+        "pika_h3_constraints.txt",
+        "pika_h3_flex_convert.py",
+        "PIKA_PHOSPHENE_LICENSE.txt",
+        "PIKA_NOTICE.txt"
       ],
       "polystrata": null,
+      "pika_h3": {
+        "engine_revision": "bef6d03c5545fe9dc38400ad2c52edd958e3b2d4",
+        "source_sha256": "561b45cf8ca6387060bc7235b2c876a16ca7087995bb4d8134ec631c7cbdaa38",
+        "minimum_macos": "26",
+        "architecture": "aarch64",
+        "environment": "pika-h3-env",
+        "steps": 6,
+        "frames": 124,
+        "modes": [
+          "text",
+          "first-frame"
+        ],
+        "status": "released baseline; opt-in extension candidate under local verification",
+        "optional_extensions": {
+          "frames": [
+            124,
+            362
+          ],
+          "alignment": 32,
+          "max_pixels": 1048576,
+          "max_side": 1344,
+          "modes": [
+            "text",
+            "first-frame",
+            "first-last-frame"
+          ],
+          "video_decode_dtypes": [
+            "float32",
+            "float16"
+          ],
+          "policy": "off by default; original 124-frame recipe preserved; per-request memory refusal"
+        }
+      },
+      "video_recipes": {
+        "platform": "macos-aarch64",
+        "mlx": "0.32.4",
+        "ltx_pipelines_mlx": "0.18.0",
+        "h3_revision": "bef6d03c5545fe9dc38400ad2c52edd958e3b2d4",
+        "ltx_revision": "747b30ef10e92a011e85b2aa0f6c4ee86ced5218",
+        "asset_manifest": "src-tauri/resources/video_asset_manifest.json",
+        "policy": "Discover optional capabilities share one selected library with chat; explicit pinned downloads and independent runtime setup; reuse validated files and converted H3; uninstall only owned adapter files; preserve shared models, outputs and logs; no Pika download or eviction of running backends"
+      },
+      "video_optional_assets": {
+        "pruna_decoder_sha256": "891ec5f0680acea9acbdd651c9756a26c5d3298480224356cf5ea86071846f79",
+        "pruna_decoder_bytes": 690025680,
+        "mlx_serve_baseline": "26.12.2",
+        "mlx_serve_archive_sha256": "1a51266901f533323d1167437d9bbc1c26b1b83beb55b8c3347eee6b11c01689",
+        "policy": "explicit optional download to user-chosen directory; no automatic base-weight replacement"
+      },
       "sushi": {
-        "version": "1.2.4",
-        "commit": "0bc61aa690cadfed63637997f86b5de641d6645c",
-        "url": "https://github.com/beamivalice/sushi/releases/download/v1.2.4/sushi-bin-macos-arm64.tar.gz",
-        "sha256": "1b00a0203b7855d8c841427b27977c4f9890af457143fc76131ebb436fd7d903",
+        "version": "1.8.1",
+        "commit": "b7b7975cc017acba1b4c0877d65543c4c5a4a381",
+        "url": "https://github.com/beamivalice/sushi/releases/download/v1.8.1/sushi-bin-macos-arm64.tar.gz",
+        "sha256": "01a2110d6f6bf664bc1598a37fd35337b0486cc44bd29c674ad89eb481f139f6",
         "minimum_macos": "26.2",
         "update_policy": "explicit managed release only; never update at model start",
         "default_context": 32768,
@@ -32,12 +169,12 @@
           "archive_sha256": "ee39ad5967e95c2a07f04dbcbde96b1a0c916ba376096db5d2f498b7727a5d1d"
         },
         "trivy": {
-          "version": "0.75.0",
-          "archive_sha256": "4a77108cccf8e55c8d6823e1e759939a622277e66cd0daa3c1fc621ed69e4568"
+          "version": "0.76.2",
+          "archive_sha256": "ae7ea358326960406b703c77b2ac490190797d80b306b5b50c2a27221da0a5b8"
         },
         "splash": {
-          "version": "1.6.0",
-          "archive_sha256": "da3aef0a581491b0eb4c1168bda07f520e5ca8368764abff426d95ac1c77e5c4"
+          "version": "1.7.0",
+          "archive_sha256": "5cbb1a6708443383c08262bca7c3d8261109caf74238fdafca063435074b586d"
         }
       },
       "python_archive": {
@@ -48,10 +185,10 @@
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "embedded_dsh": {
-        "version": "0.2.1-rc.5",
-        "node": "22.23.4",
+        "version": "0.2.2-rc.3",
+        "node": "24.22.3",
         "policy": "fixed SDK lockfile; updates with reviewed Mac application package only",
-        "verification": "VERIFICATION-2.2.2-MAC.md"
+        "verification": "docs/VERIFICATION_2.2.2_RUNTIME_UPDATES.md"
       }
     },
     "windows": {
@@ -60,8 +197,11 @@
         "llama.cpp",
         "polystrata"
       ],
-      "special_runtime": "PolyStrata NVIDIA CUDA / native Windows .venv and PE engine",
+      "special_runtime": "PolyStrata NVIDIA CUDA / native Windows .venv and PE engine; GGUF image engine picks CUDA 12.8 (driver >= 570.26) / Vulkan / CPU per driver, receipt records the backend",
       "required_resources": [
+        "image_gguf_server.py",
+        "qwen_image_turbo_recipe.json",
+        "flux_3_image_klein_recipe.json",
         "polystrata_server.py",
         "install_polystrata_windows.py",
         "polystrata_windows_recipe.json"
@@ -69,6 +209,10 @@
       "polystrata": {
         "commit": "e190c1a3bb0eca96b5a50eab172927898ec7ca44",
         "release": "v0.1.44.1-poly.6",
+        "compatible_engine_versions": [
+          "0.1.44.1",
+          "0.1.45"
+        ],
         "validated_cuda": "12.9",
         "prebuilt_cuda13_min_driver": "580",
         "model_revision": "5bc3e238d916f48a861bac2f8a1990a0e9b7e98d",
@@ -79,6 +223,38 @@
           "minimum_driver": "528.33",
           "runtime_sha256": "a4ed0618b92d2326f2b7f5fa1de836c10513c51ffd2056659598a025b09c7aca"
         }
+      },
+      "managed_utilities": {
+        "adb": {
+          "version": "37.0.1",
+          "archive_sha256": "45f4d63113e895ebde0c90f194099a4676b6ac653bd28d54314a9e022bbc1a99"
+        },
+        "trivy": {
+          "version": "0.76.2",
+          "archive_sha256": "691f737a7e5566a673c3a74dab9160552ec32101e953b659e5c77443d16dddb6"
+        }
+      },
+      "python_archive": {
+        "version": "3.12.13",
+        "release": "20260623",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260623/cpython-3.12.13%2B20260623-x86_64-pc-windows-msvc-install_only.tar.gz",
+        "sha256": "c6af85bb83d5158c9ff71f50dfad467853d1cd236f932b144e87e26e2ea2a83e",
+        "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
+      },
+      "inkling_gguf": {
+        "status": "source candidate; upgraded to b12651-mix-c7059d6 (dual GGUF/DSpark layout + quantized K/V banded attention + fused CUDA depth-mix)",
+        "version": "b12651-mix-c7059d6",
+        "commit": "d426a3774",
+        "architecture": "x86_64",
+        "dspark": true,
+        "draft_tokens": 3,
+        "model_revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "backend": "cuda12 when NVIDIA driver >=570.26; otherwise Vulkan",
+        "asset_sha256": [
+          "8caec3aa32128c6e7fab70875188f53ca745515105704d8c421644acfef1dedc",
+          "04e03d38b542f02c8dff8185d05356213d7a81b08f2addc38d6b9b60ae259bc7",
+          "fe20366827d357c00797eebb58244dddab7fd9a348d70090c3871004c320f38d"
+        ]
       }
     },
     "linux": {
@@ -87,16 +263,53 @@
         "llama.cpp",
         "polystrata"
       ],
-      "special_runtime": "PolyStrata NVIDIA CUDA / native Linux .venv and ELF engine; WSL GPU test recorded separately",
+      "special_runtime": "PolyStrata NVIDIA CUDA / native Linux .venv and ELF engine; WSL GPU test recorded separately; GGUF image engine uses a CPU build compiled on Ubuntu 22.04 (glibc 2.35) because upstream Linux prebuilts require glibc 2.43",
       "required_resources": [
+        "image_gguf_server.py",
+        "qwen_image_turbo_recipe.json",
+        "flux_3_image_klein_recipe.json",
         "polystrata_server.py"
       ],
       "polystrata": {
         "commit": "e190c1a3bb0eca96b5a50eab172927898ec7ca44",
         "release": "v0.1.44.1-poly.6",
+        "compatible_engine_versions": [
+          "0.1.44.1",
+          "0.1.45"
+        ],
         "validated_cuda": "12.9",
         "prebuilt_cuda13_min_driver": "580",
         "model_revision": "5bc3e238d916f48a861bac2f8a1990a0e9b7e98d"
+      },
+      "managed_utilities": {
+        "adb": {
+          "version": "37.0.1",
+          "archive_sha256": "d230f13842f60f782a8645f9c813f8f845bf36089ea7289f28c48f17979313f1"
+        },
+        "trivy": {
+          "version": "0.76.2",
+          "archive_sha256": "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf"
+        }
+      },
+      "python_archive": {
+        "version": "3.12.13",
+        "release": "20260623",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260623/cpython-3.12.13%2B20260623-x86_64-unknown-linux-gnu-install_only.tar.gz",
+        "sha256": "9fa869d69be54f6b8eeae64272fbd9bb0646e0e1a8da9d80e51ba5a3bee48930",
+        "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
+      },
+      "inkling_gguf": {
+        "status": "source candidate; upgraded to b12651-mix-c7059d6 (dual GGUF/DSpark layout + quantized K/V banded attention)",
+        "version": "b12651-mix-c7059d6",
+        "commit": "d426a3774",
+        "architecture": "x86_64",
+        "dspark": true,
+        "draft_tokens": 3,
+        "model_revision": "8078d149286eec7193795413b9e0643da6d11fa1",
+        "backend": "Vulkan; Ubuntu22.04 ABI probe passed; inference pending",
+        "asset_sha256": [
+          "6087f9aebc5e95316584b91149f9329d8b491058542c417e765522b9d100b163"
+        ]
       }
     }
   }

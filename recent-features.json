@@ -1,7 +1,11 @@
 {
-  "reviewed_version": "2.5.6",
+  "reviewed_version": "2.5.7",
   "languages": {
     "zh-CN": [
+      {
+        "version": "2.5.7",
+        "text": "2.5.7 全平台（Mac / Windows / Linux）正式上线 MiniCPM5-15B-A2.5B 官方 DSpark 加速版（M5 Pro 实测 117.4–122.8 tok/s）与去审查版、MiniCPM5-1B 极速端侧 GGUF（0.69 GB）、MiniCPM5-2B Apple 原生 MLX（1.43 GB）、Google MedGemma 2（26B-A4B MoE / E4B 医学多模态，非临床科研用）及 AtomicChat Qwen4-35B-A3B 单文件去审查 GGUF（24.0–44.6 GB），同步升级 mlx-serve 26.12.2 与 llama.cpp b13024 并修复 *-DSpark.gguf 附属权重识别。"
+      },
       {
         "version": "2.5.6",
         "text": "2.5.6 全平台（Mac / Windows / Linux）上线 Qwen4-35B-A3B 优选去审查双通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 远程代码、常驻约 20.9 GiB、含 BF16 视觉与内置 MTP）与跨平台 Unsloth Dynamic 同构双分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 档，中英双模正交消融零降智、内嵌跨平台 MTP 且 20B N-gram 免占独显显存）。"
@@ -17,13 +21,13 @@
       {
         "version": "2.5.3",
         "text": "Mac 2.5.3 上线 Bonsai 2.5 27B（三值内嵌 MTP，8GB 独显可跑 PTQ1_0）、Inkling Unbound v3.1（融合防死循环微调）、Inkling GSQ-RCO 黎曼校准量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）与混元 Hy4-Flash（Strata 四层卸载含视觉），升级 Prism b12232 与 Sushi 1.8.1，并修复外部挂载单文件/社区微调 Inkling GGUF 缺 DSpark 草稿无法启动的问题。"
-      },
-      {
-        "version": "2.5.2",
-        "text": "2.5.2 实现本机已有 Codex、Claude Code、Antigravity、Cursor、MCP 等技能与深层记忆启动零点击自动只读挂载（含软链去重、多层目录与多 scope 标签自动归卡），将「技能读取」与「记忆读取」拆分为全局、单卡与来源目录三级独立开关，并全面改为零系统提示预塞的 100% 按需加载机制。"
       }
     ],
     "zh-TW": [
+      {
+        "version": "2.5.7",
+        "text": "2.5.7 全平台（Mac / Windows / Linux）正式上線 MiniCPM5-15B-A2.5B 官方 DSpark 加速版（M5 Pro 實測 117.4–122.8 tok/s）與去審查版、MiniCPM5-1B 極速端側 GGUF（0.69 GB）、MiniCPM5-2B Apple 原生 MLX（1.43 GB）、Google MedGemma 2（26B-A4B MoE / E4B 醫學多模態，非臨床科研用）及 AtomicChat Qwen4-35B-A3B 單檔案去審查 GGUF（24.0–44.6 GB），同步升級 mlx-serve 26.12.2 與 llama.cpp b13024 並修復 *-DSpark.gguf 附屬權重識別。"
+      },
       {
         "version": "2.5.6",
         "text": "2.5.6 全平台（Mac / Windows / Linux）上線 Qwen4-35B-A3B 優選去審查雙通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 遠端程式碼、常駐約 20.9 GiB、含 BF16 視覺與內建 MTP）與跨平台 Unsloth Dynamic 同構雙分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 檔，中英雙模正交消融零降智、內嵌跨平台 MTP 且 20B N-gram 免佔獨顯顯存）。"
@@ -39,13 +43,13 @@
       {
         "version": "2.5.3",
         "text": "Mac 2.5.3 上線 Bonsai 2.5 27B（三值內嵌 MTP，8GB 獨顯可跑 PTQ1_0）、Inkling Unbound v3.1（融合防死循環微調）、Inkling GSQ-RCO 黎曼校準量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）與混元 Hy4-Flash（Strata 四層卸載含視覺），升級 Prism b12232 與 Sushi 1.8.1，並修復外部掛載單檔案/社群微調 Inkling GGUF 缺 DSpark 草稿無法啟動的問題。"
-      },
-      {
-        "version": "2.5.2",
-        "text": "2.5.2 實作本機既有 Codex、Claude Code、Antigravity、Cursor、MCP 等技能與深層記憶啟動零點擊自動唯讀掛載（含軟連結去重、多層目錄與多 scope 標籤自動歸卡），將「技能讀取」與「記憶讀取」拆分為全域、單卡與來源目錄三級獨立開關，並全面改為零系統提示預塞的 100% 按需載入機制。"
       }
     ],
     "en": [
+      {
+        "version": "2.5.7",
+        "text": "2.5.7 across Mac, Windows, and Linux ships MiniCPM5-15B-A2.5B (Official + DSpark reaching 117.4–122.8 tok/s on M5 Pro, plus Uncensored AD GGUF), MiniCPM5-1B GGUF (0.69 GB), MiniCPM5-2B native Apple MLX (1.43 GB), Google MedGemma 2 (26B-A4B MoE & E4B medical multimodal VLMs for non-clinical research), and AtomicChat single-file Qwen4-35B-A3B Uncensored GGUF (24.0–44.6 GB), while upgrading mlx-serve to 26.12.2, upgrading llama.cpp to b13024, and fixing suffixed *-DSpark.gguf draft classification."
+      },
       {
         "version": "2.5.6",
         "text": "2.5.6 across Mac, Windows, and Linux ships dual best-in-class uncensored Qwen4-35B-A3B packs: native Apple Silicon MLX oQ4e-mtp (dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp, zero Python remote code, ~20.9 GiB resident RAM, BF16 vision + built-in MTP) and cross-platform Unsloth Dynamic 2-shard GGUF (SC117/Qwen4-35B-A3B-abliterated-UD-GGUF across 5 tiers, bilingual dual-mode orthogonal ablation with zero PPL regression, embedded cross-platform MTP, and zero-VRAM SSD N-gram offloading)."
@@ -61,10 +65,6 @@
       {
         "version": "2.5.3",
         "text": "Mac 2.5.3 adds Bonsai 2.5 27B (ternary built-in MTP, PTQ1_0 fitting 8GB GPUs), Inkling Unbound v3.1 (anti-loop tuning + OAS), Inkling GSQ-RCO Riemannian quantization, DeepSeek V4.1 Flash (Sushi 1.8.1 STQ 1.75-bit + 203GB SSD Engram), and Hunyuan Hy4-Flash (Strata 4-tier offloading + vision), upgrades Prism b12232 & Sushi 1.8.1, and fixes external single-file/community Inkling GGUFs failing to launch without a DSpark draft."
-      },
-      {
-        "version": "2.5.2",
-        "text": "2.5.2 adds zero-click automatic read-only mounting for existing local Codex, Claude Code, Antigravity, Cursor, and MCP skills & deep memories (with symlink deduplication and multi-scope Skill Card routing), splits Skill reading vs. Memory reading into independent global, per-card, and per-source controls, and enforces 100% on-demand loading with zero upfront system-prompt injection."
       }
     ]
   }
