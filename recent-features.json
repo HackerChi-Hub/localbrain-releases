@@ -1,7 +1,11 @@
 {
-  "reviewed_version": "2.5.7",
+  "reviewed_version": "2.5.8",
   "languages": {
     "zh-CN": [
+      {
+        "version": "2.5.8",
+        "text": "2.5.8 全平台（Mac / Windows / Linux）全面升级智能体内核至 DeepSeek Harness 0.3.0-rc.1（Node.js 24.24.0 LTS，支持前缀缓存无损提醒注入与旧版会话零重放恢复）并同步升级 llama.cpp b13171、mlx-serve 26.12.3、Sushi 1.9.3（解锁 qwen4_moe 并排除 38.15 GiB SSD N-gram 虚占内存）、Splash 1.8.1、Prism b12368 与 Trivy 0.77.0；正式上线 Cohere Transcribe 2（2B / 450M Nano 零幻觉极速语音识别）、Nanbeige4.3-3B（2.14 GB 端侧推理）、Swift-Qwen4-35B-A3B（GGUF + MLX oQ4e-mtp 低思考开销双版）、Qwen4 Unbound v1.4、Qwen4 Sushi STQ 4bpw/3bpw 与 ACE-Music-V1-Flash（8bit/4bit 本地音乐生成），并刷新 unsloth/Qwen4 1207 MTP 修订版。"
+      },
       {
         "version": "2.5.7",
         "text": "2.5.7 全平台（Mac / Windows / Linux）正式上线 MiniCPM5-15B-A2.5B 官方 DSpark 加速版（M5 Pro 实测 117.4–122.8 tok/s）与去审查版、MiniCPM5-1B 极速端侧 GGUF（0.69 GB）、MiniCPM5-2B Apple 原生 MLX（1.43 GB）、Google MedGemma 2（26B-A4B MoE / E4B 医学多模态，非临床科研用）及 AtomicChat Qwen4-35B-A3B 单文件去审查 GGUF（24.0–44.6 GB），同步升级 mlx-serve 26.12.2 与 llama.cpp b13024 并修复 *-DSpark.gguf 附属权重识别。"
@@ -17,13 +21,13 @@
       {
         "version": "2.5.4",
         "text": "Mac 2.5.4 上线阿里开源 Qwen4-35B-A3B（MLX oQ4e-mtp 原生视觉 + Unsloth 动态 GGUF + 官方 GGUF），新增免 Python 单二进制 mlx-serve 26.12.1 引擎并升级主线 llama.cpp 至 b12977；M5 Pro 64GB 实测 SSD mmap 卸载 20B N-gram 词表让 32.8 GiB 权重仅占 21.0 GiB 空载物理内存（峰值 27.0 GiB），代码生成 77.9–82.0 tok/s、6 题 71 分看图满分零幻觉（89.8–100.7 tok/s）。"
-      },
-      {
-        "version": "2.5.3",
-        "text": "Mac 2.5.3 上线 Bonsai 2.5 27B（三值内嵌 MTP，8GB 独显可跑 PTQ1_0）、Inkling Unbound v3.1（融合防死循环微调）、Inkling GSQ-RCO 黎曼校准量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）与混元 Hy4-Flash（Strata 四层卸载含视觉），升级 Prism b12232 与 Sushi 1.8.1，并修复外部挂载单文件/社区微调 Inkling GGUF 缺 DSpark 草稿无法启动的问题。"
       }
     ],
     "zh-TW": [
+      {
+        "version": "2.5.8",
+        "text": "2.5.8 全平台（Mac / Windows / Linux）全面升級智能體核心至 DeepSeek Harness 0.3.0-rc.1（Node.js 24.24.0 LTS，支援前綴快取無損提醒注入與舊版工作階段零重放恢復）並同步升級 llama.cpp b13171、mlx-serve 26.12.3、Sushi 1.9.3（解鎖 qwen4_moe 並排除 38.15 GiB SSD N-gram 虛佔記憶體）、Splash 1.8.1、Prism b12368 與 Trivy 0.77.0；正式上線 Cohere Transcribe 2（2B / 450M Nano 零幻覺極速語音識別）、Nanbeige4.3-3B（2.14 GB 端側推論）、Swift-Qwen4-35B-A3B（GGUF + MLX oQ4e-mtp 低思考開銷雙版）、Qwen4 Unbound v1.4、Qwen4 Sushi STQ 4bpw/3bpw 與 ACE-Music-V1-Flash（8bit/4bit 本地音樂生成），並重新整理 unsloth/Qwen4 1207 MTP 修訂版。"
+      },
       {
         "version": "2.5.7",
         "text": "2.5.7 全平台（Mac / Windows / Linux）正式上線 MiniCPM5-15B-A2.5B 官方 DSpark 加速版（M5 Pro 實測 117.4–122.8 tok/s）與去審查版、MiniCPM5-1B 極速端側 GGUF（0.69 GB）、MiniCPM5-2B Apple 原生 MLX（1.43 GB）、Google MedGemma 2（26B-A4B MoE / E4B 醫學多模態，非臨床科研用）及 AtomicChat Qwen4-35B-A3B 單檔案去審查 GGUF（24.0–44.6 GB），同步升級 mlx-serve 26.12.2 與 llama.cpp b13024 並修復 *-DSpark.gguf 附屬權重識別。"
@@ -39,13 +43,13 @@
       {
         "version": "2.5.4",
         "text": "Mac 2.5.4 上線阿里開源 Qwen4-35B-A3B（MLX oQ4e-mtp 原生視覺 + Unsloth 動態 GGUF + 官方 GGUF），新增免 Python 單執行檔 mlx-serve 26.12.1 引擎並升級主線 llama.cpp 至 b12977；M5 Pro 64GB 實測 SSD mmap 卸載 20B N-gram 詞表讓 32.8 GiB 權重僅佔 21.0 GiB 空載實體記憶體（峰值 27.0 GiB），程式碼生成 77.9–82.0 tok/s、6 題 71 分看圖滿分零幻覺（89.8–100.7 tok/s）。"
-      },
-      {
-        "version": "2.5.3",
-        "text": "Mac 2.5.3 上線 Bonsai 2.5 27B（三值內嵌 MTP，8GB 獨顯可跑 PTQ1_0）、Inkling Unbound v3.1（融合防死循環微調）、Inkling GSQ-RCO 黎曼校準量化、DeepSeek V4.1 Flash（Sushi 1.8.1 STQ 1.75 位 + 203GB SSD Engram）與混元 Hy4-Flash（Strata 四層卸載含視覺），升級 Prism b12232 與 Sushi 1.8.1，並修復外部掛載單檔案/社群微調 Inkling GGUF 缺 DSpark 草稿無法啟動的問題。"
       }
     ],
     "en": [
+      {
+        "version": "2.5.8",
+        "text": "2.5.8 across Mac, Windows, and Linux upgrades the embedded agent core to DeepSeek Harness 0.3.0-rc.1 on Node.js 24.24.0 LTS (prefix-cache-friendly mid-turn reminders and zero-replay crash recovery across legacy checkpoints) alongside llama.cpp b13171, mlx-serve 26.12.3, Sushi 1.9.3 (unlocking qwen4_moe while excluding 38.15 GiB SSD-only N-gram shards from RAM accounting), Splash 1.8.1, Prism b12368, and Trivy 0.77.0; officially ships Cohere Transcribe 2 (2B / 450M Nano zero-hallucination MLX ASR), Nanbeige4.3-3B (2.14 GB edge reasoning GGUF), Swift-Qwen4-35B-A3B (GGUF + MLX oQ4e-mtp low-thinking-overhead packs), Qwen4 Unbound v1.4, Qwen4 Sushi STQ 4bpw/3bpw, and ACE-Music-V1-Flash (8bit/4bit local music generation), while refreshing unsloth/Qwen4 to the 1207 MTP revision."
+      },
       {
         "version": "2.5.7",
         "text": "2.5.7 across Mac, Windows, and Linux ships MiniCPM5-15B-A2.5B (Official + DSpark reaching 117.4–122.8 tok/s on M5 Pro, plus Uncensored AD GGUF), MiniCPM5-1B GGUF (0.69 GB), MiniCPM5-2B native Apple MLX (1.43 GB), Google MedGemma 2 (26B-A4B MoE & E4B medical multimodal VLMs for non-clinical research), and AtomicChat single-file Qwen4-35B-A3B Uncensored GGUF (24.0–44.6 GB), while upgrading mlx-serve to 26.12.2, upgrading llama.cpp to b13024, and fixing suffixed *-DSpark.gguf draft classification."
@@ -61,10 +65,6 @@
       {
         "version": "2.5.4",
         "text": "Mac 2.5.4 integrates Qwen4-35B-A3B (MLX oQ4e-mtp with native vision, Unsloth Dynamic GGUF, and Official GGUF), adds standalone zero-Python mlx-serve 26.12.1 alongside upgrading llama.cpp to b12977; M5 Pro 64GB benchmarks confirm 20B N-gram SSD mmap offloading shrinks 32.8 GiB disk weights to 21.0 GiB idle RAM (27.0 GiB peak), sustaining 77.9–82.0 tok/s on codegen and 71/71 (0 hallucinations, 89.8–100.7 tok/s) on 6-image vision tasks."
-      },
-      {
-        "version": "2.5.3",
-        "text": "Mac 2.5.3 adds Bonsai 2.5 27B (ternary built-in MTP, PTQ1_0 fitting 8GB GPUs), Inkling Unbound v3.1 (anti-loop tuning + OAS), Inkling GSQ-RCO Riemannian quantization, DeepSeek V4.1 Flash (Sushi 1.8.1 STQ 1.75-bit + 203GB SSD Engram), and Hunyuan Hy4-Flash (Strata 4-tier offloading + vision), upgrades Prism b12232 & Sushi 1.8.1, and fixes external single-file/community Inkling GGUFs failing to launch without a DSpark draft."
       }
     ]
   }

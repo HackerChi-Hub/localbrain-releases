@@ -71,7 +71,7 @@
         "splash",
         "sushi"
       ],
-      "special_runtime": "Splash baseline 1.7.0 / Metal / M3+ macOS26.4+; Sushi baseline 1.8.1 / Apple Silicon macOS26.2+; explicit official-release upgrades with protocol probes and rollback; independent of CUDA",
+      "special_runtime": "Splash baseline 1.8.1 / Metal / M3+ macOS26.4+; Sushi baseline 1.9.3 / Apple Silicon macOS26.2+; explicit official-release upgrades with protocol probes and rollback; independent of CUDA",
       "required_resources": [
         "inkling_server.py",
         "inkling_locals_server.py",
@@ -149,15 +149,15 @@
       "video_optional_assets": {
         "pruna_decoder_sha256": "891ec5f0680acea9acbdd651c9756a26c5d3298480224356cf5ea86071846f79",
         "pruna_decoder_bytes": 690025680,
-        "mlx_serve_baseline": "26.12.2",
-        "mlx_serve_archive_sha256": "1a51266901f533323d1167437d9bbc1c26b1b83beb55b8c3347eee6b11c01689",
+        "mlx_serve_baseline": "26.12.3",
+        "mlx_serve_archive_sha256": "e50c47e6a0929af277bfd253fcca515332a48a55d23217db6aeb691c4347af0e",
         "policy": "explicit optional download to user-chosen directory; no automatic base-weight replacement"
       },
       "sushi": {
-        "version": "1.8.1",
-        "commit": "b7b7975cc017acba1b4c0877d65543c4c5a4a381",
-        "url": "https://github.com/beamivalice/sushi/releases/download/v1.8.1/sushi-bin-macos-arm64.tar.gz",
-        "sha256": "01a2110d6f6bf664bc1598a37fd35337b0486cc44bd29c674ad89eb481f139f6",
+        "version": "1.9.3",
+        "commit": "5aa963c36ec6d62e69f2e68b371fc3bd7f89fc9f",
+        "url": "https://github.com/beamivalice/sushi/releases/download/v1.9.3/sushi-bin-macos-arm64.tar.gz",
+        "sha256": "b1780ef2999130b7317cddf474e4f6e9b7552a1593fafc7f795d9138bd972fe0",
         "minimum_macos": "26.2",
         "update_policy": "explicit managed release only; never update at model start",
         "default_context": 32768,
@@ -169,12 +169,12 @@
           "archive_sha256": "ee39ad5967e95c2a07f04dbcbde96b1a0c916ba376096db5d2f498b7727a5d1d"
         },
         "trivy": {
-          "version": "0.76.2",
-          "archive_sha256": "ae7ea358326960406b703c77b2ac490190797d80b306b5b50c2a27221da0a5b8"
+          "version": "0.77.0",
+          "archive_sha256": "83a0ed9b360e31c07b9bdfed3dadea01136f83fbe3b7f6f57112b2aa033783c5"
         },
         "splash": {
-          "version": "1.7.0",
-          "archive_sha256": "5cbb1a6708443383c08262bca7c3d8261109caf74238fdafca063435074b586d"
+          "version": "1.8.1",
+          "archive_sha256": "a0870c23da7f04941a1ebccdbd3ac6bbe9a7baf2eb5b0d4a6f5f03a4393d08a9"
         }
       },
       "python_archive": {
@@ -185,8 +185,8 @@
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "embedded_dsh": {
-        "version": "0.2.2-rc.3",
-        "node": "24.22.3",
+        "version": "0.3.0-rc.1",
+        "node": "24.24.0",
         "policy": "fixed SDK lockfile; updates with reviewed Mac application package only",
         "verification": "docs/VERIFICATION_2.2.2_RUNTIME_UPDATES.md"
       }
@@ -230,8 +230,8 @@
           "archive_sha256": "45f4d63113e895ebde0c90f194099a4676b6ac653bd28d54314a9e022bbc1a99"
         },
         "trivy": {
-          "version": "0.76.2",
-          "archive_sha256": "691f737a7e5566a673c3a74dab9160552ec32101e953b659e5c77443d16dddb6"
+          "version": "0.77.0",
+          "archive_sha256": "a9edb7f1fa8cc1617368dc9012a949448f37e0649f3995028bf15d0915115ceb"
         }
       },
       "python_archive": {
@@ -287,8 +287,8 @@
           "archive_sha256": "d230f13842f60f782a8645f9c813f8f845bf36089ea7289f28c48f17979313f1"
         },
         "trivy": {
-          "version": "0.76.2",
-          "archive_sha256": "bc0fc726e017b8927a62b2d3531d7a84ee01769daf5c99ed866dced54089fdbf"
+          "version": "0.77.0",
+          "archive_sha256": "c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6"
         }
       },
       "python_archive": {

@@ -21,59 +21,65 @@ Run supported local models, work with authorized files, and manage speech, image
 - **2.5.4** · Mac 2.5.4 integrates Qwen4-35B-A3B (MLX oQ4e-mtp with native vision, Unsloth Dynamic GGUF, and Official GGUF), adds standalone zero-Python mlx-serve 26.12.1 alongside upgrading llama.cpp to b12977; M5 Pro 64GB benchmarks confirm 20B N-gram SSD mmap offloading shrinks 32.8 GiB disk weights to 21.0 GiB idle RAM (27.0 GiB peak), sustaining 77.9–82.0 tok/s on codegen and 71/71 (0 hallucinations, 89.8–100.7 tok/s) on 6-image vision tasks.
 <!-- recent-features:end -->
 
+## 2.5.8 · Unified Mac / Windows / Linux Release
+
+2.5.8 upgrades the embedded agent core across all desktop platforms to `DeepSeek Harness 0.3.0-rc.1` on `Node.js 24.24.0 LTS` (split session-store/persistence services, `dsh-tool-registry-native`, prefix-cache-friendly `<system-reminder>` mid-turn rule deltas, and zero-replay crash recovery across legacy checkpoints), alongside five managed runtimes and the offline security scanner (`llama.cpp b13171`, `mlx-serve 26.12.3`, `Sushi 1.9.3` unlocking `qwen4_moe` while excluding `38.15 GiB` SSD-direct N-gram shards from RAM accounting, `Splash 1.8.1`, `PrismML prism-b12368-cefef7c`, and `Trivy 0.77.0`); officially ships `Cohere Transcribe 2` (`2B` / `450M Nano` zero-hallucination Apple MLX ASR), `Nanbeige/Nanbeige4.3-3B-GGUF` (`2.14 GB` edge reasoning), low-thinking-overhead `Swift-Qwen4-35B-A3B` (`ukisai` GGUF + `mlx-community` MLX `oQ4e-mtp`), `nokeepai/Qwen4-35B-A3B-Unbound-GGUF` (`Unbound v1.4` including `RCO-IQ3`), `beamster/Qwen4-35B-A3B-Sushi-STQ-4bpw` (plus `3bpw`), and `mlx-community/ACE-Music-V1-Flash-8bit` (plus `4bit` local music generation), while refreshing `unsloth/Qwen4-35B-A3B-GGUF` to its `1207` MTP revision.
+
+[Mac DMG (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Windows x64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256 Checksums](SHA256SUMS-2.5.8.txt) · [Build Record](BUILD-2.5.8.json)
+
 ## 2.5.7 · Unified Mac / Windows / Linux Release
 
 2.5.7 officially ships the `MiniCPM5` edge agent suite across all desktop platforms (`openbmb/MiniCPM5-15B-A2.5B-GGUF` with official `DSpark` reaching `117.4–122.8 tok/s` on M5 Pro 64GB, `AtomicChat/MiniCPM5-15B-A2.5B-Uncensored-GGUF` across 5 tiers, `0.69 GB` `MiniCPM5-1B-GGUF`, and `1.43 GB` native Apple `MiniCPM5-2B-MLX`), alongside Google `MedGemma 2` (`26B-A4B MoE` & `E4B` medical multimodal VLMs for non-clinical research) and single-file `AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF` (`24.0–44.6 GB` across 6 tiers + embedded MTP + BF16 vision), while upgrading `mlx-serve` to `26.12.2`, upgrading `llama.cpp` to `b13024`, and fixing suffixed `*-DSpark.gguf` auxiliary draft classification.
 
-[Mac DMG (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Windows x64 (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64 (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage amd64 (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256 Checksums](SHA256SUMS-2.5.7.txt) · [Build Record](BUILD-2.5.7.json)
+[Mac DMG (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Windows x64 (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64 (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage amd64 (2.5.7)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256 Checksums](SHA256SUMS-2.5.8.txt) · [Build Record](BUILD-2.5.7.json)
 
 ## 2.5.6 · Unified Mac / Windows / Linux Release
 
 2.5.6 ships dual best-in-class uncensored `Qwen4-35B-A3B` packs across all desktop platforms: native Apple Silicon MLX `oQ4e-mtp` (`dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp`, served directly by standalone native `mlx-serve 26.12.1` with zero Python remote-code execution, ~`20.9 GiB` resident RAM via SSD N-gram `mmap`, BF16 native vision, and built-in MTP draft head) and cross-platform Unsloth Dynamic 2-shard GGUF (`SC117/Qwen4-35B-A3B-abliterated-UD-GGUF` across 5 tiers + stock `mmproj-BF16`, bilingual dual-mode orthogonal ablation with zero PPL regression, embedded cross-platform MTP, and zero-VRAM Shard 2 SSD N-gram offloading).
 
-[Mac DMG (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Windows x64 (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64 (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage amd64 (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256 Checksums](SHA256SUMS-2.5.7.txt) · [Build Record](BUILD-2.5.6.json)
+[Mac DMG (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Windows x64 (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64 (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage amd64 (2.5.6)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256 Checksums](SHA256SUMS-2.5.8.txt) · [Build Record](BUILD-2.5.6.json)
 
 ## 2.5.5 · Unified Mac / Windows / Linux Release
 
 2.5.5 upgrades the DocFactory editorial typography & prose engine across all desktop platforms (default `article` / `editorial` presets, left-accented variant callouts, repeating padded zebra tables, anti-listicle prose rules, and `lxml` border fixes), fixes parallel subagent read-only tool allowlist mismatches for multi-worker web search & file reading, and adds dual Bing News + Google News RSS real-time channels in built-in `WebMiner`—alongside 2.5.4's `Qwen4-35B-A3B` catalog (`MLX oQ4e-mtp` + Unsloth / Official GGUF), `mlx-serve 26.12.1`, and `llama.cpp b12977`.
 
-[Mac DMG (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Windows x64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage amd64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256 Checksums](SHA256SUMS-2.5.7.txt) · [Build Record](BUILD-2.5.6.json)
+[Mac DMG (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Windows x64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage amd64 (2.5.5)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256 Checksums](SHA256SUMS-2.5.8.txt) · [Build Record](BUILD-2.5.6.json)
 
 ## Windows / Linux 2.5.3 · External Inkling GGUF launch fix
 
 An external single-file Inkling GGUF can now start without DSpark draft weights. Managed packages and incomplete drafts still undergo integrity checks. Windows passed an Inkling Q2 tool round trip and a launch and prompt check with a standalone model file. Both Linux packages passed startup on WSL2 Ubuntu 22.04. Linux bare-metal GPU and new-model inference remain untested.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.7.txt)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.3-win-linux/SHA256SUMS-2.5.8.txt)
 
 ## Windows / Linux 2.5.1
 
 Windows/Linux 2.5.1 passed local installation, Skill Cards + Unified Long-Term Memory verification, and native CUDA tool round-trip checks: upgrades *Skills & Memory* into a unified Skill Card workbench led by a pinned built-in **Personal Long-Term Memory (`personal-memory`)** core card alongside bundled task Skill Cards and custom cards under `card_memories/<card>/*.md`; loads per-card and pinned personal memories on demand (`1800`-char budget) with pure-CPU hybrid ASCII + CJK 2-gram/3-gram BM25 search (`0 MB` VRAM); adds `/remember` chat shortcuts and `localbrain_skill_remember` (`500`-char cap, SHA-256 deduplicated, atomic per-note writes without bumping `policy.revision`) with a **Pending Skill Card Memories** quarantine queue after web reads; and supports read-only cross-Agent discovery/import from Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, DSH, Cursor (`.mdc`), Windsurf, Cline, Continue, and MCP `memory.jsonl`. Windows x64 installation (13,994 files matched), Skill Card memory write / web quarantine approval / unspaced Chinese BM25 recall, `Unsloth b12651` CUDA 12.8 verification, and native GGUF Q2 tool round trips passed; Debian/AppImage installation, startup (14,020 resources) and ext4 native DSH host checks passed on WSL2 Ubuntu 22.04. `Atomic Engine` cold-expert streaming and `oMLX 0.8.3` remain Apple Silicon Mac only; Strata inference on Windows/Linux, Unbound v2.1 weight inference and Linux model inference remain untested locally; source CI could not run due to GitHub billing/spending limits, and local checks (Rust 511, TS full suite, DSH 60) are recorded separately from remote CI. Mac 2.5.1 packages are preserved and `latest.json` now unifies all three platforms at 2.5.1.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.7.txt) · [Verification](VERIFICATION-2.5.1-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.8.txt) · [Verification](VERIFICATION-2.5.1-WIN-LINUX.md)
 
 ## Windows / Linux 2.5.0
 
 Windows/Linux 2.5.0 passed local installation, Chat Super-Permission UI/execution/isolation/guard verification, and native CUDA tool round-trip checks: adds the `54px`-aligned composer `[Super Mode]` toggle right beside `[Attach]` and `[Stop]` / `[Send]` (clickable both idle and live mid-run during `Generating...`), guarded by a mandatory full-responsibility confirmation modal (`the user assumes full responsibility for all actions and consequences`), persistent active warning banner, and one-click exit. Strictly isolated in memory by `sessionId` (OFF on new or other chats), enabling it unlocks native `run_shell_command` (`PowerShell -NoProfile -NonInteractive -ExecutionPolicy Bypass` with normalized drive paths on Windows, `bash` on Linux), `write_any_file`, and `remove_path` (with hard OS root guards for `/`, `~`, Windows `C:\Windows`·`C:\Users`·`C:\Program Files`, and Linux `/usr`·`/etc`·`/home`), while lifting `system` / `network` path & command allowlists and per-call prompts for that session. Windows x64 installation (13,994 files matched), Super-Permission modal/isolation/PowerShell execution/OS root blocking, `Unsloth b12651` CUDA 12.8 verification, and native GGUF Q2 tool round trips passed; Debian/AppImage installation, startup (14,020 resources) and ext4 native DSH host checks passed on WSL2 Ubuntu 22.04. `Atomic Engine` cold-expert streaming and `oMLX 0.8.3` remain Apple Silicon Mac only; Strata inference on Windows/Linux, Unbound v2.1 weight inference and Linux model inference remain untested locally; source CI could not run due to GitHub billing/spending limits, and local checks (Rust 508, TS full suite, DSH 60) are recorded separately from remote CI. Mac 2.5.0 packages are preserved and `latest.json` now unifies all three platforms at 2.5.0.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.7.txt) · [Verification](VERIFICATION-2.5.0-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.8.txt) · [Verification](VERIFICATION-2.5.0-WIN-LINUX.md)
 
 ## Windows / Linux 2.4.9
 
 Windows/Linux 2.4.9 passed local installation, runtime upgrade and multi-layout mount verification: upgrades cross-platform isolated `inkling-gguf` to `Unsloth b12651-mix-c7059d6` (Windows CUDA 12.8 / Vulkan, Linux Vulkan), supporting both `inkling2` and mainline `inkling2_loop` while unlocking `Q8_0` KV caching; adds `nokeepai/Inkling-2-Mini-Unbound-GGUF` (`v2.1` `IQ2_M / IQ3_M / Q4_K_M` + `mmproj-Q8_0` + `DSpark`), mainline `unsloth/Inkling-2-Mini-GGUF`, and `RX5950XT/Inkling-2-Mini-Uncensored-Strata` (`SQ-10/15/20` + `Vision.strata`) to Discover; and folds in standalone single-file `.gguf` mounting, cycle-safe symlinked external-folder scanning, `.localbrain-reference.json` path save/load authorization, and unified native-vision checks. Windows x64 installation, `Unsloth b12651` CUDA 12.8 verification, native GGUF Q2 tool round trips, official vs. Uncensored/Unbound card isolation, and single-file `.gguf` mount/removal checks passed; Debian/AppImage installation, startup and ext4 native DSH host checks passed on WSL2 Ubuntu 22.04. `Atomic Engine` cold-expert streaming and `oMLX 0.8.3` remain Apple Silicon Mac only; Strata inference on Windows/Linux, Unbound v2.1 weight inference and Linux model inference remain untested locally; source CI could not run due to GitHub billing/spending limits, and local checks (Rust 505, TS 1720+, DSH 60) are recorded separately from remote CI. Mac 2.4.9 packages are preserved and `latest.json` now unifies all three platforms at 2.4.9.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.7.txt) · [Verification](VERIFICATION-2.4.9-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.8.txt) · [Verification](VERIFICATION-2.4.9-WIN-LINUX.md)
 
 ## Windows / Linux 2.4.8
 
 Windows/Linux 2.4.8 passed local installation and real-model UI verification, resolving newly added models still showing incomplete after download, landing on uninstalled quant tiers when reopening Discover, leaking sibling cache byte counts, and failing to manage or remove external folders. It unifies nested quant (`Q2_K_XL/` + shared root `dspark`/`mmproj`) and external library matching, auto-focuses already-installed tiers, isolates resumable cache counts by primary weight, unifies `managed` / `library` / `reference` removal targets and prompts, and adds catalog-wide cross-layout regression gates across all `CURATED_MODELS`. Windows x64 installation (`13,994` files matched), CUDA runtime verification, native GGUF Q2 tool round trips, and isolated UI checks against local `Q2_K_XL` / `Strata SQ-10` folders and external library deletion passed; Debian/AppImage installation, startup and ext4 native DSH host checks passed on WSL2 Ubuntu 22.04. Strata inference on Windows/Linux and Linux model inference remain untested; source CI could not run due to GitHub billing/spending limits, and local checks (Rust 501, TS 1695, DSH 60) are recorded separately from remote CI. Mac 2.4.8 has also passed native Apple Silicon build, real-disk verification, and release publication.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.7.txt) · [Verification](VERIFICATION-2.4.8-WIN-LINUX.md)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [SHA-256](SHA256SUMS-2.5.8.txt) · [Verification](VERIFICATION-2.4.8-WIN-LINUX.md)
 
 ## Windows / Linux 2.4.7
 
 Windows/Linux 2.4.7 passed local installation checks. Home now uses one model list without the separate PolyStrata explanation card; installation and connection actions are under Add model. Windows GGUF Q2, CUDA runtime and tool round trips passed; Debian/AppImage installation, startup and host checks passed on WSL2 Ubuntu22.04. Strata inference on Windows/Linux is untested; Locals remains Apple Silicon only. The full Python suite did not pass: Mac Locals tests lack the locals dependency, and the canvas-change assertion failed repeated runs. These are excluded from validated claims. Source CI could not run due to GitHub billing/spending limits; the author authorized publishing the validated scope first. Existing Mac packages are preserved.
 
-[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage)
+[Windows x64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian amd64](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage)
 
 
 ## Windows/Linux 2.4.3 · Inkling GGUF and DSpark
@@ -88,14 +94,14 @@ Windows x64 and Linux amd64 can now download, launch, generate and edit images. 
 
 Measured on an RTX 4070 Laptop 8 GB with driver 546.26 through the app's managed path (Vulkan): a 16-step `1024×1024` generation took 32–59 s with a 5.3–7.1 GiB VRAM peak; a single-reference box edit took 72–84 s with a 6.3–7.1 GiB peak. Ubuntu 22.04 WSL2 (32-thread CPU) took 190.4 s for `512×512`; Linux is CPU-only in this batch. The CUDA 12.8 branch needs NVIDIA 570.26+ and was not verified locally on 546.26. `--auto-fit` is not a CLI flag; it is the engine planning from live free VRAM.
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [Full verification](VERIFICATION-2.3.7-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [Full verification](VERIFICATION-2.3.7-WIN-LINUX.md)
 
 
 ## 2.3.4 · Mac image generation and editing
 
 LocalBrain 2.3.4 has packages for Mac, Windows and Linux. MiniMax H3-Image runs on Apple Silicon with macOS 26 or later. Use Chat → Local Multimedia Tools to generate images, edit reference images or select an existing official prompt expander. Mac testing covered native 4096×4096 generation and reference editing.
 
-[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.8) · [SHA-256 checksums](SHA256SUMS-2.5.7.txt) · [Verification](VERIFICATION-2.3.4.md)
+[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.8) · [SHA-256 checksums](SHA256SUMS-2.5.8.txt) · [Verification](VERIFICATION-2.3.4.md)
 
 ## Mac 2.3.3: managed Splash 1.6.0
 
@@ -107,13 +113,13 @@ The installed app ran an existing Qwen3.8-27B-4bit model with a 256K serving win
 
 The Mac DMG is 75,350,839 bytes, ad-hoc signed and not Apple-notarized. Windows and Linux remain at 2.3.2. SHA-256 `50755c412ccacccbe1350aab9026aa561b137e8d7c0d161fdce8344adc8d1983`.
 
-[Download Mac 2.5.8](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.8) · [SHA-256 file](SHA256SUMS-2.5.7.txt) · [Verification scope](VERIFICATION-2.3.3-MAC.md) · [Upstream release notes](https://github.com/incoai/splash/releases/tag/1.6.0)
+[Download Mac 2.5.8](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · [Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.8) · [SHA-256 file](SHA256SUMS-2.5.8.txt) · [Verification scope](VERIFICATION-2.3.3-MAC.md) · [Upstream release notes](https://github.com/incoai/splash/releases/tag/1.6.0)
 
 ## Windows / Linux 2.3.2: built in CI and signed
 
 2026-11-06, source `b7eb0eb`. The Windows x64 NSIS installer and the Linux amd64 Debian and AppImage packages were built by GitHub Actions; updater signatures were generated locally over those CI artifacts. **Only the build, signing and hash checks were done — none of them was installed or run on Windows or Linux.** Functional verification was done on macOS 2.3.2.
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [Full verification](VERIFICATION-2.3.2-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [Full verification](VERIFICATION-2.3.2-WIN-LINUX.md)
 
 SHA-256: exe `d3ac974d4b912d9aab2a57e2f49cde2ee4ed4dfcc39d4da72d40b28108eaeaab`, deb `bac2cbdaa804dc70057b6418d072593533b00ae108c6c43b7a4f8faf931e3d12`, AppImage `853f0a49e3a78e5bd260ddba5f188d4cdc7cb98ea43e8bc42c59e85ba494ce2b`.
 
@@ -159,7 +165,7 @@ The runtime page reloads inventory after maintenance, on entry and when the wind
 
 Mac 2.2.9 was published independently during this build; its installation assets and updater manifest are preserved. H3, LTX and Pika video backends remain Apple Silicon Mac only. Newly researched models are not integrated in this batch, and user drivers, model weights and special inference engines are not upgraded.
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [Verification](VERIFICATION-2.2.9-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [Verification](VERIFICATION-2.2.9-WIN-LINUX.md)
 
 ## Mac 2.2.9: separate installed components from service connectivity
 
@@ -201,7 +207,7 @@ Installed Windows checks cover migration of five supported modules from2.2.4 wit
 
 H3, LTX, Pika and video enhancements remain Apple Silicon Mac only; this batch adds no Windows/Linux video backend. Newly researched Bonsai, LFM3 and low-VRAM image options are not integrated. The public Mac release stays at2.2.7; six videos generated in the Mac2.2.8 candidate are separate evidence. Existing user models, drivers, special engines and configuration are preserved.
 
-[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · [Verification](VERIFICATION-2.2.8-WIN-LINUX.md)
+[Windows](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · [Verification](VERIFICATION-2.2.8-WIN-LINUX.md)
 
 ## Mac 2.2.7: choose a model, then its video capabilities
 
@@ -367,7 +373,7 @@ Cached models completed representative real chat, document and media calls. Inde
 
 A missing Windows Lib/site-packages lookup made verified image environments appear partially installed. This release fixes detection while preserving Linux/macOS layouts, existing runtimes, models, CUDA and drivers. The native Windows package recognizes existing Torch/Diffusers as installed and offers no reinstall action. Both image pipelines and Torchvision import successfully and CUDA is available; actual image generation was not tested. Windows and WSL2 Debian are installed; Debian/AppImage resources and WSL2+Xvfb startup were checked. Mac retains 2.1.6. Source CI billing limits and this batch publication status are recorded in verification; standalone Harness 8K overflow remains unresolved.
 
-[Verification](VERIFICATION-2.1.7-WIN-LINUX.md) · [Windows/Linux downloads](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.7)
+[Verification](VERIFICATION-2.1.7-WIN-LINUX.md) · [Windows/Linux downloads](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.8)
 
 ## Windows / Linux 2.1.6 released
 
@@ -488,7 +494,7 @@ These are historical samples from 2026-10-20. Use the latest-downloads section f
 These videos show the versions available when recorded. Use the current release information on this page for downloads and capabilities. Narration is in Chinese.
 <!-- evergreen:demos:end -->
 
-## Latest downloads · Windows 2.5.8 · Mac 2.5.8 · Linux 2.5.7
+## Latest downloads · Windows 2.5.8 · Mac 2.5.8 · Linux 2.5.8
 
 The following 2.1.3 tool-integration checks are historical.
 
@@ -516,11 +522,11 @@ The author approved this Windows/Linux 2.1.2 release exception. The source GitHu
 | --- | --- |
 | Apple Silicon Mac 2.5.8 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_aarch64.dmg) · Locally built and signed. Ad-hoc signed, without Apple notarization. |
 | Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_x64-setup.exe) · 2.5.8 · CI silent-install and `/health` startup smoke tests passed. |
-| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.7/LocalBrain_2.5.7_amd64.AppImage) · 2.5.7 · Ubuntu desktop package install and `/health` startup smoke tests passed. |
+| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/LocalBrain_2.5.8_amd64.AppImage) · 2.5.8 · Ubuntu desktop package install and `/health` startup smoke tests passed. |
 
-[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.8) · [SHA-256 checksums](SHA256SUMS-2.5.7.txt) · [Build record](BUILD-2.5.6.json)
+[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.5.8) · [SHA-256 checksums](SHA256SUMS-2.5.8.txt) · [Build record](BUILD-2.5.8.json)
 
-Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.5.7_amd64.deb`.
+Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.5.8_amd64.deb`.
 
 The following Windows 2.0.1 and earlier paragraphs retain their original historical status. Current platform versions are listed in the download table above.
 
@@ -599,8 +605,8 @@ Local inference does not require sending conversations to the cloud; downloads, 
 | --- | --- |
 | Mac DMG | `47723f13f004cc70ad7ae02845ad9658f8dde6c581997bc19ded08b4bb1e276e` |
 | Windows installer | `d042d18f032977621fd3cd5f76744c2eba3ac8d262b0124c86b35d033487622d` |
-| Linux AppImage | `7e9c5e8c9b185ad434b83e974dd90239604759bebe61ac9dbd487f5afbc82407` |
-| Linux Debian | `42c4a5654453474c6b24f1f29fb5d951d080de9229b7f4bcb0ace7b53bdf99ee` |
+| Linux AppImage | `44dbbd26df8e01992c009af4dec18f370335914d326489bbd2997015029b3f3f` |
+| Linux Debian | `1bb92c05fa35d28427a6ec4605f9866b4bfea2a5442f1d5bd9906e757bce619a` |
 
 This repository provides installers and documentation, not development source. Proprietary software, © HyphenTech.
 
