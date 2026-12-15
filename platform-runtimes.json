@@ -6,9 +6,9 @@
       "inkling_omlx": {
         "minimum_macos": "15.0",
         "environment": "inkling-omlx-env",
-        "omlx": "0.8.3",
-        "mlx": "0.32.4",
-        "wheel_sha256": "7604c313d387eb4bff0292c114c56dcbe022cefea44dc089e26ae718650adbaf",
+        "omlx": "0.8.5",
+        "mlx": "0.32.5",
+        "wheel_sha256": "97b89298d279ee1cad8b501cea2da539cce828d95f7faace339030a921a907cf",
         "model_revision": "3eea042751cd296b7266628a8342c1749242e1fe",
         "context_window": 16384,
         "dspark": true,
@@ -71,7 +71,7 @@
         "splash",
         "sushi"
       ],
-      "special_runtime": "Splash baseline 1.8.1 / Metal / M3+ macOS26.4+; Sushi baseline 1.9.3 / Apple Silicon macOS26.2+; explicit official-release upgrades with protocol probes and rollback; independent of CUDA",
+      "special_runtime": "Splash baseline 1.8.2 / Metal / M3+ macOS26.4+; Sushi baseline 1.9.3 / Apple Silicon macOS26.2+; explicit official-release upgrades with protocol probes and rollback; independent of CUDA",
       "required_resources": [
         "inkling_server.py",
         "inkling_locals_server.py",
@@ -149,8 +149,8 @@
       "video_optional_assets": {
         "pruna_decoder_sha256": "891ec5f0680acea9acbdd651c9756a26c5d3298480224356cf5ea86071846f79",
         "pruna_decoder_bytes": 690025680,
-        "mlx_serve_baseline": "26.12.3",
-        "mlx_serve_archive_sha256": "e50c47e6a0929af277bfd253fcca515332a48a55d23217db6aeb691c4347af0e",
+        "mlx_serve_baseline": "26.12.4",
+        "mlx_serve_archive_sha256": "6af05dfbe960ebcc3a172fa1fcd4662fc9b3471bb8bd031da125eaaa748ca2fa",
         "policy": "explicit optional download to user-chosen directory; no automatic base-weight replacement"
       },
       "sushi": {
@@ -165,30 +165,37 @@
       },
       "managed_utilities": {
         "adb": {
-          "version": "37.0.1",
-          "archive_sha256": "ee39ad5967e95c2a07f04dbcbde96b1a0c916ba376096db5d2f498b7727a5d1d"
+          "version": "37.0.3",
+          "archive_sha256": "df21339b9371fef9b19264404338dc686f59a88a1dce634b963da344909001d6"
         },
         "trivy": {
           "version": "0.77.0",
           "archive_sha256": "83a0ed9b360e31c07b9bdfed3dadea01136f83fbe3b7f6f57112b2aa033783c5"
         },
         "splash": {
-          "version": "1.8.1",
-          "archive_sha256": "a0870c23da7f04941a1ebccdbd3ac6bbe9a7baf2eb5b0d4a6f5f03a4393d08a9"
+          "version": "1.8.2",
+          "archive_sha256": "8c4c9fa83cec4aebeaea3a4e2a2d393b8c47b720511ccd51a563008aac50ecbd"
         }
       },
       "python_archive": {
-        "version": "3.12.13",
-        "release": "20260623",
-        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260623/cpython-3.12.13%2B20260623-aarch64-apple-darwin-install_only.tar.gz",
-        "sha256": "3724aa4dafb5f7b6c2cf98e89914e4248dc6bd2fe40407df4a2d73de99615f16",
+        "version": "3.12.16",
+        "release": "20261211",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-aarch64-apple-darwin-install_only.tar.gz",
+        "sha256": "d23c2f686408b109ed02e3ad3aa23cbd7dcc2da2cc98b52a7992f1b368a74d97",
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "embedded_dsh": {
-        "version": "0.3.0-rc.1",
+        "version": "0.3.0-rc.2",
         "node": "24.24.0",
         "policy": "fixed SDK lockfile; updates with reviewed Mac application package only",
         "verification": "docs/VERIFICATION_2.2.2_RUNTIME_UPDATES.md"
+      },
+      "base_environment": {
+        "mlx": "0.32.5",
+        "mlx_lm": "0.32.2",
+        "mlx_audio": "0.6.11",
+        "transformers": "5.20.2",
+        "numpy": "2.4.6"
       }
     },
     "windows": {
@@ -226,8 +233,8 @@
       },
       "managed_utilities": {
         "adb": {
-          "version": "37.0.1",
-          "archive_sha256": "45f4d63113e895ebde0c90f194099a4676b6ac653bd28d54314a9e022bbc1a99"
+          "version": "37.0.3",
+          "archive_sha256": "89d108360a3bf2924d3bea837239edaccc22fd6ff5befd3787c4348a9fe4f09d"
         },
         "trivy": {
           "version": "0.77.0",
@@ -235,10 +242,10 @@
         }
       },
       "python_archive": {
-        "version": "3.12.13",
-        "release": "20260623",
-        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260623/cpython-3.12.13%2B20260623-x86_64-pc-windows-msvc-install_only.tar.gz",
-        "sha256": "c6af85bb83d5158c9ff71f50dfad467853d1cd236f932b144e87e26e2ea2a83e",
+        "version": "3.12.16",
+        "release": "20261211",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
+        "sha256": "f9dad5bbd14035202bf9598e2032ac15d3036b6ab3e1acaaa13d3f9986168b82",
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "inkling_gguf": {
@@ -283,8 +290,8 @@
       },
       "managed_utilities": {
         "adb": {
-          "version": "37.0.1",
-          "archive_sha256": "d230f13842f60f782a8645f9c813f8f845bf36089ea7289f28c48f17979313f1"
+          "version": "37.0.3",
+          "archive_sha256": "214548146cadb2ca3508143d8a1d4be4c59de5bb837253e3ede89ed74cf450d1"
         },
         "trivy": {
           "version": "0.77.0",
@@ -292,10 +299,10 @@
         }
       },
       "python_archive": {
-        "version": "3.12.13",
-        "release": "20260623",
-        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260623/cpython-3.12.13%2B20260623-x86_64-unknown-linux-gnu-install_only.tar.gz",
-        "sha256": "9fa869d69be54f6b8eeae64272fbd9bb0646e0e1a8da9d80e51ba5a3bee48930",
+        "version": "3.12.16",
+        "release": "20261211",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
+        "sha256": "cd959f38722c05b785b263c2514ef9fae32ee0f216de415986e673d6af73dda7",
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "inkling_gguf": {

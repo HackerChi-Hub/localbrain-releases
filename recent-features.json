@@ -1,70 +1,70 @@
 {
-  "reviewed_version": "2.5.8",
+  "reviewed_version": "2.5.9",
   "languages": {
     "zh-CN": [
       {
-        "version": "2.5.8",
-        "text": "2.5.8 全平台（Mac / Windows / Linux）全面升级智能体内核至 DeepSeek Harness 0.3.0-rc.1（Node.js 24.24.0 LTS，支持前缀缓存无损提醒注入与旧版会话零重放恢复）并同步升级 llama.cpp b13171、mlx-serve 26.12.3、Sushi 1.9.3（解锁 qwen4_moe 并排除 38.15 GiB SSD N-gram 虚占内存）、Splash 1.8.1、Prism b12368 与 Trivy 0.77.0；正式上线 Cohere Transcribe 2（2B / 450M Nano 零幻觉极速语音识别）、Nanbeige4.3-3B（2.14 GB 端侧推理）、Swift-Qwen4-35B-A3B（GGUF + MLX oQ4e-mtp 低思考开销双版）、Qwen4 Unbound v1.4、Qwen4 Sushi STQ 4bpw/3bpw 与 ACE-Music-V1-Flash（8bit/4bit 本地音乐生成），并刷新 unsloth/Qwen4 1207 MTP 修订版。"
+        "version": "2.5.9",
+        "text": "内置 DeepSeek Harness 升至 0.3.0-rc.2，保留上一版会话恢复兼容性。无需另外安装 dsh。"
       },
       {
-        "version": "2.5.7",
-        "text": "2.5.7 全平台（Mac / Windows / Linux）正式上线 MiniCPM5-15B-A2.5B 官方 DSpark 加速版（M5 Pro 实测 117.4–122.8 tok/s）与去审查版、MiniCPM5-1B 极速端侧 GGUF（0.69 GB）、MiniCPM5-2B Apple 原生 MLX（1.43 GB）、Google MedGemma 2（26B-A4B MoE / E4B 医学多模态，非临床科研用）及 AtomicChat Qwen4-35B-A3B 单文件去审查 GGUF（24.0–44.6 GB），同步升级 mlx-serve 26.12.2 与 llama.cpp b13024 并修复 *-DSpark.gguf 附属权重识别。"
+        "version": "2.5.9",
+        "text": "Mac 的 mlx-serve 安装基线升至 26.12.4，纳入 M5 系列上 Qwen4 在长提示词复用前缀时读取错误缓存的修复。"
       },
       {
-        "version": "2.5.6",
-        "text": "2.5.6 全平台（Mac / Windows / Linux）上线 Qwen4-35B-A3B 优选去审查双通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 远程代码、常驻约 20.9 GiB、含 BF16 视觉与内置 MTP）与跨平台 Unsloth Dynamic 同构双分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 档，中英双模正交消融零降智、内嵌跨平台 MTP 且 20B N-gram 免占独显显存）。"
+        "version": "2.5.9",
+        "text": "更新 Mac 和 Windows 的 llama.cpp 安装基线至 b13304，Mac 的 Splash 升至 1.8.2。已安装的引擎仍由用户选择更新。"
       },
       {
-        "version": "2.5.5",
-        "text": "2.5.5 全平台（Mac / Windows / Linux）升级 DocFactory 深度文章引擎（新增 article/editorial 现代排版预设、分色段落提示框、斑马纹跨页表头表格与去机器腔深度成文规约，修复 lxml 表格边框崩溃），修复多子代理只读工具名失配以真正打通并发联网检索与文件读取，并为 WebMiner 新增 Bing News / Google News 双 RSS 国际新闻时效源。"
+        "version": "2.5.9",
+        "text": "修正 Mac 基础环境中语言与语音依赖的版本冲突，统一使用 MLX 0.32.5、mlx-audio 0.6.11 和 Transformers 5.20.2。"
       },
       {
-        "version": "2.5.4",
-        "text": "Mac 2.5.4 上线阿里开源 Qwen4-35B-A3B（MLX oQ4e-mtp 原生视觉 + Unsloth 动态 GGUF + 官方 GGUF），新增免 Python 单二进制 mlx-serve 26.12.1 引擎并升级主线 llama.cpp 至 b12977；M5 Pro 64GB 实测 SSD mmap 卸载 20B N-gram 词表让 32.8 GiB 权重仅占 21.0 GiB 空载物理内存（峰值 27.0 GiB），代码生成 77.9–82.0 tok/s、6 题 71 分看图满分零幻觉（89.8–100.7 tok/s）。"
+        "version": "2.5.9",
+        "text": "运行环境管理显示受管 Python 的实测版本。上次官方检查超过 24 小时后会提醒重新检查，避免把旧结果当成最新状态。"
       }
     ],
     "zh-TW": [
       {
-        "version": "2.5.8",
-        "text": "2.5.8 全平台（Mac / Windows / Linux）全面升級智能體核心至 DeepSeek Harness 0.3.0-rc.1（Node.js 24.24.0 LTS，支援前綴快取無損提醒注入與舊版工作階段零重放恢復）並同步升級 llama.cpp b13171、mlx-serve 26.12.3、Sushi 1.9.3（解鎖 qwen4_moe 並排除 38.15 GiB SSD N-gram 虛佔記憶體）、Splash 1.8.1、Prism b12368 與 Trivy 0.77.0；正式上線 Cohere Transcribe 2（2B / 450M Nano 零幻覺極速語音識別）、Nanbeige4.3-3B（2.14 GB 端側推論）、Swift-Qwen4-35B-A3B（GGUF + MLX oQ4e-mtp 低思考開銷雙版）、Qwen4 Unbound v1.4、Qwen4 Sushi STQ 4bpw/3bpw 與 ACE-Music-V1-Flash（8bit/4bit 本地音樂生成），並重新整理 unsloth/Qwen4 1207 MTP 修訂版。"
+        "version": "2.5.9",
+        "text": "內建 DeepSeek Harness 升至 0.3.0-rc.2，保留上一版的工作階段復原相容性。無須另裝 dsh。"
       },
       {
-        "version": "2.5.7",
-        "text": "2.5.7 全平台（Mac / Windows / Linux）正式上線 MiniCPM5-15B-A2.5B 官方 DSpark 加速版（M5 Pro 實測 117.4–122.8 tok/s）與去審查版、MiniCPM5-1B 極速端側 GGUF（0.69 GB）、MiniCPM5-2B Apple 原生 MLX（1.43 GB）、Google MedGemma 2（26B-A4B MoE / E4B 醫學多模態，非臨床科研用）及 AtomicChat Qwen4-35B-A3B 單檔案去審查 GGUF（24.0–44.6 GB），同步升級 mlx-serve 26.12.2 與 llama.cpp b13024 並修復 *-DSpark.gguf 附屬權重識別。"
+        "version": "2.5.9",
+        "text": "Mac 的 mlx-serve 安裝基準升至 26.12.4，修正 M5 系列上 Qwen4 在長提示詞重用前綴時讀取錯誤快取的問題。"
       },
       {
-        "version": "2.5.6",
-        "text": "2.5.6 全平台（Mac / Windows / Linux）上線 Qwen4-35B-A3B 優選去審查雙通道整包：Apple Silicon 原生 MLX oQ4e-mtp（dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp，免 Python 遠端程式碼、常駐約 20.9 GiB、含 BF16 視覺與內建 MTP）與跨平台 Unsloth Dynamic 同構雙分片 GGUF（SC117/Qwen4-35B-A3B-abliterated-UD-GGUF 全 5 檔，中英雙模正交消融零降智、內嵌跨平台 MTP 且 20B N-gram 免佔獨顯顯存）。"
+        "version": "2.5.9",
+        "text": "Mac 與 Windows 的 llama.cpp 安裝基準更新至 b13304，Mac 的 Splash 升至 1.8.2。已安裝的引擎仍由使用者選擇更新。"
       },
       {
-        "version": "2.5.5",
-        "text": "2.5.5 全平台（Mac / Windows / Linux）升級 DocFactory 深度文章引擎（新增 article/editorial 現代排版預設、分色段落提示框、斑馬紋跨頁表頭表格與去機器腔深度成文規約，修復 lxml 表格邊框崩潰），修復多子代理唯讀工具名失配以真正打通並行聯網檢索與檔案讀取，並為 WebMiner 新增 Bing News / Google News 雙 RSS 國際新聞時效源。"
+        "version": "2.5.9",
+        "text": "修正 Mac 基礎環境中語言與語音套件的版本衝突，統一使用 MLX 0.32.5、mlx-audio 0.6.11 與 Transformers 5.20.2。"
       },
       {
-        "version": "2.5.4",
-        "text": "Mac 2.5.4 上線阿里開源 Qwen4-35B-A3B（MLX oQ4e-mtp 原生視覺 + Unsloth 動態 GGUF + 官方 GGUF），新增免 Python 單執行檔 mlx-serve 26.12.1 引擎並升級主線 llama.cpp 至 b12977；M5 Pro 64GB 實測 SSD mmap 卸載 20B N-gram 詞表讓 32.8 GiB 權重僅佔 21.0 GiB 空載實體記憶體（峰值 27.0 GiB），程式碼生成 77.9–82.0 tok/s、6 題 71 分看圖滿分零幻覺（89.8–100.7 tok/s）。"
+        "version": "2.5.9",
+        "text": "執行環境管理顯示受管 Python 的實測版本。上次官方檢查超過 24 小時後會提醒重新檢查，避免誤用過期資訊。"
       }
     ],
     "en": [
       {
-        "version": "2.5.8",
-        "text": "2.5.8 across Mac, Windows, and Linux upgrades the embedded agent core to DeepSeek Harness 0.3.0-rc.1 on Node.js 24.24.0 LTS (prefix-cache-friendly mid-turn reminders and zero-replay crash recovery across legacy checkpoints) alongside llama.cpp b13171, mlx-serve 26.12.3, Sushi 1.9.3 (unlocking qwen4_moe while excluding 38.15 GiB SSD-only N-gram shards from RAM accounting), Splash 1.8.1, Prism b12368, and Trivy 0.77.0; officially ships Cohere Transcribe 2 (2B / 450M Nano zero-hallucination MLX ASR), Nanbeige4.3-3B (2.14 GB edge reasoning GGUF), Swift-Qwen4-35B-A3B (GGUF + MLX oQ4e-mtp low-thinking-overhead packs), Qwen4 Unbound v1.4, Qwen4 Sushi STQ 4bpw/3bpw, and ACE-Music-V1-Flash (8bit/4bit local music generation), while refreshing unsloth/Qwen4 to the 1207 MTP revision."
+        "version": "2.5.9",
+        "text": "The built-in DeepSeek Harness moves to 0.3.0-rc.2 and retains support for restoring sessions from the previous release. No separate dsh installation is needed."
       },
       {
-        "version": "2.5.7",
-        "text": "2.5.7 across Mac, Windows, and Linux ships MiniCPM5-15B-A2.5B (Official + DSpark reaching 117.4–122.8 tok/s on M5 Pro, plus Uncensored AD GGUF), MiniCPM5-1B GGUF (0.69 GB), MiniCPM5-2B native Apple MLX (1.43 GB), Google MedGemma 2 (26B-A4B MoE & E4B medical multimodal VLMs for non-clinical research), and AtomicChat single-file Qwen4-35B-A3B Uncensored GGUF (24.0–44.6 GB), while upgrading mlx-serve to 26.12.2, upgrading llama.cpp to b13024, and fixing suffixed *-DSpark.gguf draft classification."
+        "version": "2.5.9",
+        "text": "New Mac installations use mlx-serve 26.12.4, which fixes a Qwen4 cache read error on M5 Macs when long prompts reuse a cached prefix."
       },
       {
-        "version": "2.5.6",
-        "text": "2.5.6 across Mac, Windows, and Linux ships dual best-in-class uncensored Qwen4-35B-A3B packs: native Apple Silicon MLX oQ4e-mtp (dsif2012/Qwen4-35B-A3B-Uncensored-oQ4e-mtp, zero Python remote code, ~20.9 GiB resident RAM, BF16 vision + built-in MTP) and cross-platform Unsloth Dynamic 2-shard GGUF (SC117/Qwen4-35B-A3B-abliterated-UD-GGUF across 5 tiers, bilingual dual-mode orthogonal ablation with zero PPL regression, embedded cross-platform MTP, and zero-VRAM SSD N-gram offloading)."
+        "version": "2.5.9",
+        "text": "The installer now offers llama.cpp b13304 on Mac and Windows, and Splash 1.8.2 on Mac. Existing engines stay in place until you choose to update them."
       },
       {
-        "version": "2.5.5",
-        "text": "2.5.5 across Mac, Windows, and Linux upgrades DocFactory article generation & layout (adding modern article/editorial typography presets, color-coded paragraph callouts, zebra tables with repeating headers, anti-listicle editorial writing contracts, and an lxml border fix), fixes subagent read-only MCP tool-name matching to unlock parallel web search & file reading, and adds Bing News + Google News RSS international news feeds to WebMiner."
+        "version": "2.5.9",
+        "text": "The Mac base environment resolves conflicting language and speech dependencies by pairing MLX 0.32.5 and mlx-audio 0.6.11 with Transformers 5.20.2."
       },
       {
-        "version": "2.5.4",
-        "text": "Mac 2.5.4 integrates Qwen4-35B-A3B (MLX oQ4e-mtp with native vision, Unsloth Dynamic GGUF, and Official GGUF), adds standalone zero-Python mlx-serve 26.12.1 alongside upgrading llama.cpp to b12977; M5 Pro 64GB benchmarks confirm 20B N-gram SSD mmap offloading shrinks 32.8 GiB disk weights to 21.0 GiB idle RAM (27.0 GiB peak), sustaining 77.9–82.0 tok/s on codegen and 71/71 (0 hallucinations, 89.8–100.7 tok/s) on 6-image vision tasks."
+        "version": "2.5.9",
+        "text": "Runtime management reports the installed Python version and prompts you to check again when upstream results are more than 24 hours old."
       }
     ]
   }

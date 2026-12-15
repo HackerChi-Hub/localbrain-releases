@@ -1,10 +1,14 @@
 # 各平台运行环境维护
 
+## 2.5.9 环境维护
+
+Inkling 独立 oMLX 使用 0.8.5、MLX 0.32.5、Transformers 5.25.0，保留旧版 0.8.3 的识别和版本校验。三端新装 Python 使用 3.12.16（20261211），ADB 使用 37.0.3。Mac 与 Windows 的 llama.cpp 基线为 b13304，Linux 保持独立安装方式。Mac 的 mlx-serve 26.12.4 和 Splash 1.8.2 仍需用户显式更新。主环境固定 MLX 0.32.5、mlx-lm 0.32.2、mlx-audio 0.6.11、Transformers 5.20.2 和 NumPy 2.4.6。Fish、LTX 和 Pika 采用独立配方。DSH 的 21 个直接依赖精确锁定至 0.3.0-rc.2，Node 保持 24.24.0。
+
 运行环境合同真源是 [platform-runtimes.json](platform-runtimes.json)。应用版本升级不代表所有平台的特殊引擎都升级或通过验收。
 
 | 平台 | 特殊语言运行环境 | 维护与发布边界 |
 | --- | --- | --- |
-| Mac Apple Silicon | MLX、llama.cpp Metal、Splash 1.6.0 | Mac 2.3.3 更新受管 Splash 基线，已有用户可独立升级、回滚并沿用模型权重。详见 [Mac 2.3.3 验收](VERIFICATION-2.3.3-MAC.md)。 |
+| Mac Apple Silicon | MLX、llama.cpp Metal、Splash 1.8.2、Sushi 1.9.3 | Splash 与 Sushi 受管组件通过「运行环境与诊断」安装或升级，既有 1.3.1 / 1.6.0 与 Sushi 1.2.4 基线回执继续有效。显式升级会校验官方归档和服务协议，保留前一版本供回滚。 |
 | Windows x64 | llama.cpp、PolyStrata NVIDIA CUDA | Windows 原生 `.venv/Scripts/python.exe` 与 `engine-poly/strata-poly.exe`，不使用 Linux/WSL 的文件。 |
 | Linux x64 | llama.cpp、PolyStrata NVIDIA CUDA | Linux 原生 `.venv/bin/python` 与 ELF `engine-poly/strata-poly`，单独构建及验收；WSL2 实测须标注，不能冒充裸机测试。 |
 
