@@ -16,16 +16,16 @@
 <!-- recent-features:start -->
 ## 近期新增与改进（最近 5 项）
 
+- **2.7.1** · 对话栏升级为「免按键实时语音操控」：macOS 走零依赖原生 CoreAudio 自适应 VAD（后台操控其他桌面软件同样持续监听，600ms 预缓冲不吞字，停顿 1.1 秒自动本地转写并执行），Win/Linux 同步支持 Web Audio 连续 VAD。
+- **2.7.1** · 默认「自由直说 · 说完即发」并支持一键切换唤醒词过滤（方寸/智匣）与仅填输入框；运行中直接喊「停止 / 别动 / 取消」即时中止任务并收回桌面操控权，补齐 macOS Hardened Runtime 麦克风 Entitlements 权限声明。
 - **2.7.0** · Mac / Win / Linux 三端原生融入「桌面操控（Computer Use）」引擎（macOS AXUIElement、Windows UIAutomation 与 Linux X11），秉承「MCP 优先 + 桌面操控兜底」架构，自动锁定业务窗口并对密码框底层物理脱敏。
 - **2.7.0** · 支持按对话隔离的「安全预演（Dry-Run 截图靶心零键鼠注入）」与「真实操控（Live）」，内置不可由模型伪造的宿主级高危动作原生弹窗确认（拦截删除、发送、支付等）及双击 Esc 毫秒级物理急停。
-- **2.7.0** · 对话输入栏新增一键「语音指令」按钮，前端重采样 16kHz PCM WAV 直通本机 Whisper / Cohere 离线语音识别后端，实现「动嘴下令 → 本地转写 → 桌面实操」全离线闭环。
 - **2.6.1** · 全平台上新 Meta Muse-Glimmer-1.5-30B 四大精选分支（官方 QAD GGUF、AtomicChat 去审查、Unsloth 动态校准与 Apple 原生 MLX），跨平台 llama.cpp 基线升至 b13530 并支持 DFlash-2 草稿加速。
-- **2.6.1** · 重构跨引擎工具调用兼容层（tool-protocol.mjs）：支持扁平化工具名无歧义别名还原、五种文本协议按 Schema 安全转标 OpenAI tool_calls 与多轮历史净化。
 <!-- recent-features:end -->
 
 ## 2.5.9 · 三平台下载
 
-[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_x64-setup.exe) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · [SHA-256 校验值](SHA256SUMS-2.7.0.txt) · [发行说明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.0)
+[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_x64-setup.exe) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · [SHA-256 校验值](SHA256SUMS-2.7.0.txt) · [发行说明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.1)
 
 Mac 的 Sushi 安装基线升至 1.9.3。Mac 已从 DMG 安装并通过本机启动检查。Windows x64 在持续集成环境中完成静默安装和启动检查。Linux amd64 在 Ubuntu 虚拟显示环境中完成 Debian 包安装和 AppImage 解包启动检查。Windows 与 Linux 未覆盖实体显卡推理。
 
@@ -35,7 +35,7 @@ Mac 的 Sushi 安装基线升至 1.9.3。Mac 已从 DMG 安装并通过本机启
 
 2.5.8 全平台全面升级嵌入式智能体内核至 `DeepSeek Harness 0.3.0-rc.1`（捆绑 `Node.js 24.24.0 LTS` 安全补丁版，接入独立会话存储与原生工具注册表、支持前缀缓存无损 `<system-reminder>` 动态规则注入与旧版检查点零重放恢复），同步升级五大受管推理运行时与安全扫描器（`llama.cpp b13171`、`mlx-serve 26.12.3`、`Sushi 1.9.3` 解锁 `qwen4_moe` 并排除 `38.15 GiB` 纯 SSD N-gram 词表虚占内存、`Splash 1.8.1`、`PrismML prism-b12368-cefef7c` 与 `Trivy 0.77.0`）；正式随包上线 `Cohere Transcribe 2`（`2B` / `450M Nano` 零幻觉极速 Apple MLX 语音识别）、`Nanbeige/Nanbeige4.3-3B-GGUF`（`2.14 GB` 端侧推理）、`Swift-Qwen4-35B-A3B` 低思考开销双版（`ukisai` GGUF + `mlx-community` MLX `oQ4e-mtp`）、`nokeepai/Qwen4-35B-A3B-Unbound-GGUF`（`Unbound v1.4` 含 `RCO-IQ3`）、`beamster/Qwen4-35B-A3B-Sushi-STQ-4bpw`（及 `3bpw`）与 `mlx-community/ACE-Music-V1-Flash-8bit`（及 `4bit` 本地音乐生成），并刷新 `unsloth/Qwen4-35B-A3B-GGUF` `1207` 新版 MTP 修订。
 
-[Mac DMG (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_aarch64.dmg) · [Windows x64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_x64-setup.exe) · [Debian amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [AppImage amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · [SHA-256 校验](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/SHA256SUMS-2.7.0.txt) · [构建记录](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/BUILD-2.5.8.json)
+[Mac DMG (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_aarch64.dmg) · [Windows x64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_x64-setup.exe) · [Debian amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [AppImage amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · [SHA-256 校验](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/SHA256SUMS-2.7.0.txt) · [构建记录](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/BUILD-2.5.8.json)
 
 ## 2.5.7 · Mac / Windows / Linux 三平台同步发版
 
@@ -165,7 +165,7 @@ Mac 使用 [Drama 3 的 MLX 4bit 社区转换版](https://huggingface.co/mlx-com
 
 [下载最新版](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest) · [完整验收](https://github.com/HackerChi-Hub/localbrain-releases/blob/main/VERIFICATION-2.3.0-MAC.md)
 
-安装包75,327,316字节，约75.3MB。SHA-256：`d5c6b4b758afceaba506ccdadd189b81e3eb750badaaace4a7b1f2362af32666`。本次同时提供 Windows/Linux 2.3.2 在线构建包（见上方小节，未在对应平台安装运行）；2.2.9 原包与分平台清单保留。现有模型、环境、数据与任务不作改动。下方旧文、旧图及各版记录保留其原日期与验收范围，当前下载以本节和下载表为准。
+安装包75,327,316字节，约75.3MB。SHA-256：`995b4dec30c1f185ff635286ee13aeee4076dab195266cd7a3c53418f4bc2ad6`。本次同时提供 Windows/Linux 2.3.2 在线构建包（见上方小节，未在对应平台安装运行）；2.2.9 原包与分平台清单保留。现有模型、环境、数据与任务不作改动。下方旧文、旧图及各版记录保留其原日期与验收范围，当前下载以本节和下载表为准。
 
 ## Windows / Linux 2.2.9：已安装和容器离线分开显示
 
@@ -337,7 +337,7 @@ Mac 2.2.3修复模型启动时误报“后端已被移除”的问题。状态�
 
 Mac 2.2.2 已完成本机安装验收并正式发布。作者于2026-10-31批准本轮源码CI计费限制例外；本地检查通过，不冒称远端CI通过。安装版已验证统一按钮、六个独立引擎升级、数据库结果反馈和 Trivy 双向回滚；已有 Splash 1.5 模型完成普通回复与图片理解。图片、文本和视频可粘贴到对话，手动发送后才读取，视频目前只引用位置。内嵌 Harness 适配到 0.2.1-rc.5。Mac 本地签名、未 Apple 公证；Windows/Linux 保持 2.2.1，由作者另行打包。
 
-[Mac 2.7.0 详细验收](VERIFICATION-2.2.2-MAC.md)。以下旧版段落保留当时的范围，当前平台状态以下载表为准。
+[Mac 2.7.1 详细验收](VERIFICATION-2.2.2-MAC.md)。以下旧版段落保留当时的范围，当前平台状态以下载表为准。
 
 
 
@@ -506,7 +506,7 @@ Windows/Linux 2.1.3 已公开发布：Windows 修复版及 WSL2 Debian 已安装
 视频演示的是拍摄时的版本；安装包与当前功能以本页正式发行信息为准。视频为中文讲解。
 <!-- evergreen:demos:end -->
 
-## 最新下载 · Windows 2.7.0 · Mac 2.7.0 · Linux 2.7.0
+## 最新下载 · Windows 2.7.1 · Mac 2.7.1 · Linux 2.7.0
 
 以下 2.1.3 为历史工具接入验收记录。
 
@@ -532,11 +532,11 @@ Windows/Linux 2.1.2 已补齐只读资源注册修复和本版界面改进。Win
 
 | 平台 | 安装包与状态 |
 | --- | --- |
-| Apple Silicon Mac 2.7.0 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_aarch64.dmg) · 本机构建签名通过。临时签名，未经 Apple 公证。 |
-| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_x64-setup.exe) · 2.7.0 · CI 静默安装与 `/health` 启动校验通过。 |
+| Apple Silicon Mac 2.7.1 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_aarch64.dmg) · 本机构建签名通过。临时签名，未经 Apple 公证。 |
+| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.1/LocalBrain_2.7.1_x64-setup.exe) · 2.7.1 · CI 静默安装与 `/health` 启动校验通过。 |
 | Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · 2.7.0 · Ubuntu 桌面环境安装与 `/health` 启动校验通过。 |
 
-[发行说明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.0) · [SHA-256 校验文件](SHA256SUMS-2.7.0.txt) · [构建记录](BUILD-2.5.9.json)
+[发行说明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.1) · [SHA-256 校验文件](SHA256SUMS-2.7.0.txt) · [构建记录](BUILD-2.5.9.json)
 
 Mac 拖入「应用程序」；Debian 或 Ubuntu 可运行 `sudo apt install ./LocalBrain_2.7.0_amd64.deb`。
 
@@ -615,8 +615,8 @@ Mac支持已集成MLX、Metal llama.cpp、Splash与Prism；Windows使用适配ll
 
 | 文件 | 散列 |
 | --- | --- |
-| Mac DMG | `d5c6b4b758afceaba506ccdadd189b81e3eb750badaaace4a7b1f2362af32666` |
-| Windows安装程序 | `72e3a3645cea000dfe1d9d51fd07a28b441c3bbfccdb2f808aca67346f4eb2cf` |
+| Mac DMG | `995b4dec30c1f185ff635286ee13aeee4076dab195266cd7a3c53418f4bc2ad6` |
+| Windows安装程序 | `83e67220510c0141a148146f614a939f4206b7ba63bb216f1ed909b79c125f70` |
 | Linux AppImage | `bfcdeb6ae1ec45f67faa2b4d93b4e68e22a81401071aefb562c75c5d98898517` |
 | Linux Debian包 | `e9a931772474b7b985ed3d46e3389a53a3267d9993aab71ebcda7bffe518ad25` |
 
