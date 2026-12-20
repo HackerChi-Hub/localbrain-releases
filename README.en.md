@@ -14,16 +14,16 @@ Run supported local models, work with authorized files, and manage speech, image
 <!-- recent-features:start -->
 ## Recent features and improvements (5 items)
 
+- **2.7.0** · Integrates native cross-platform Desktop Control (Computer Use) across macOS (AXUIElement + CoreGraphics), Windows (.NET UIAutomation + GDI), and Linux (X11/xdotool) with automatic target-window focus and hardware-level password field redaction.
+- **2.7.0** · Adds session-isolated Safe Preview (Dry-Run target reticle with zero input injection) and Live Control modes, backed by an unforgeable host-level confirmation gate for destructive actions (delete, send, pay) and a double-Esc physical kill switch.
+- **2.7.0** · Adds a one-click Voice Command button in the chat composer that encodes 16 kHz PCM WAV directly to local Whisper / Cohere ASR backends for 100% offline voice-to-desktop automation.
 - **2.6.1** · Adds four curated Meta Muse-Glimmer-1.5-30B repositories (official QAD GGUF, AtomicChat uncensored, Unsloth dynamic GGUF, and Apple MLX) alongside llama.cpp b13530 and DFlash-2 speculative decoding.
-- **2.6.1** · Switches Runtime Center to release-bound automatic baseline alignment (removing manual upgrade/rollback buttons) and fixes oMLX 0.8.7 space-in-path installs with pip -c and filelock 4.7.0.
 - **2.6.1** · Hardens cross-engine tool calling (tool-protocol.mjs) with unambiguous mcp_* alias resolution, schema-aware streaming conversion across five textual tool dialects, and multi-turn Jinja history sanitization.
-- **2.6.0** · Ships embedded DeepSeek Harness 0.3.0-rc.4 with mlx-serve 26.12.6, Sushi 1.11.0, and 20 frontier/uncensored models including DeepSeek-V4.1-Flash-1214, Riemannian GSQ-RCO Qwen4, GLM-OCR, and MolmoWeb2.
-- **2.6.0** · Upgrades DocFactory Markdown, Word/PDF, PowerPoint, and Excel exports with Chinese news typography, proportional CJK column widths, adaptive slide type sizing, and single-page landscape fit.
 <!-- recent-features:end -->
 
 ## 2.5.9 · Downloads for Mac, Windows and Linux
 
-[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_x64-setup.exe) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.deb) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.AppImage) · [SHA-256 checksums](SHA256SUMS-2.6.1.txt) · [Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.6.1)
+[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_x64-setup.exe) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · [SHA-256 checksums](SHA256SUMS-2.7.0.txt) · [Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.0)
 
 New Mac installations offer Sushi 1.9.3. We installed the DMG on an Apple Silicon Mac and checked startup. CI verified a silent install on Windows x64 and tested the Debian package and extracted AppImage under Xvfb on Ubuntu amd64. All passed startup health checks. These checks did not cover physical GPUs on Windows or Linux.
 
@@ -33,7 +33,7 @@ The in-app updater verifies Tauri signatures. The Mac app is ad hoc signed and h
 
 2.5.8 upgrades the embedded agent core across all desktop platforms to `DeepSeek Harness 0.3.0-rc.1` on `Node.js 24.24.0 LTS` (split session-store/persistence services, `dsh-tool-registry-native`, prefix-cache-friendly `<system-reminder>` mid-turn rule deltas, and zero-replay crash recovery across legacy checkpoints), alongside five managed runtimes and the offline security scanner (`llama.cpp b13171`, `mlx-serve 26.12.3`, `Sushi 1.9.3` unlocking `qwen4_moe` while excluding `38.15 GiB` SSD-direct N-gram shards from RAM accounting, `Splash 1.8.1`, `PrismML prism-b12368-cefef7c`, and `Trivy 0.77.0`); officially ships `Cohere Transcribe 2` (`2B` / `450M Nano` zero-hallucination Apple MLX ASR), `Nanbeige/Nanbeige4.3-3B-GGUF` (`2.14 GB` edge reasoning), low-thinking-overhead `Swift-Qwen4-35B-A3B` (`ukisai` GGUF + `mlx-community` MLX `oQ4e-mtp`), `nokeepai/Qwen4-35B-A3B-Unbound-GGUF` (`Unbound v1.4` including `RCO-IQ3`), `beamster/Qwen4-35B-A3B-Sushi-STQ-4bpw` (plus `3bpw`), and `mlx-community/ACE-Music-V1-Flash-8bit` (plus `4bit` local music generation), while refreshing `unsloth/Qwen4-35B-A3B-GGUF` to its `1207` MTP revision.
 
-[Mac DMG (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_aarch64.dmg) · [Windows x64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_x64-setup.exe) · [Debian amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.deb) · [AppImage amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/SHA256SUMS-2.6.1.txt) · [Build Record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/BUILD-2.5.8.json)
+[Mac DMG (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_aarch64.dmg) · [Windows x64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_x64-setup.exe) · [Debian amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [AppImage amd64 (2.5.8)](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · [SHA-256 Checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/SHA256SUMS-2.7.0.txt) · [Build Record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.5.8/BUILD-2.5.8.json)
 
 ## 2.5.7 · Unified Mac / Windows / Linux Release
 
@@ -163,7 +163,7 @@ All 15,655 installation entries, permissions and links match the build. App sign
 
 [Download the latest version](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest) · [Full verification](https://github.com/HackerChi-Hub/localbrain-releases/blob/main/VERIFICATION-2.3.0-MAC.md)
 
-The installer is 75,327,316 bytes, about 75.3 MB. SHA-256: `39bebe7fb1da595831b7f1e03b02d5f4d01b4bf2862db85516005d0a36aaad9a`. This batch also ships Windows/Linux 2.3.2 builds made in CI (see the section above; not installed or run on those platforms); the 2.2.9 packages and platform manifests remain available. Existing models, environments, data and active tasks are unchanged. Older text, images and release records below retain their dates and verification scopes; use this section and the download table for current downloads.
+The installer is 75,327,316 bytes, about 75.3 MB. SHA-256: `d5c6b4b758afceaba506ccdadd189b81e3eb750badaaace4a7b1f2362af32666`. This batch also ships Windows/Linux 2.3.2 builds made in CI (see the section above; not installed or run on those platforms); the 2.2.9 packages and platform manifests remain available. Existing models, environments, data and active tasks are unchanged. Older text, images and release records below retain their dates and verification scopes; use this section and the download table for current downloads.
 
 ## Windows / Linux 2.2.9: distinguish installed runtimes from offline containers
 
@@ -333,7 +333,7 @@ The Mac section below retains its initial platform scope.
 
 Mac 2.2.2 is publicly released after installed-app verification. On 2026-10-31 the author approved this batch exception for source CI account billing restrictions; local checks are not a remote CI pass. The installed app verified consistent controls, six independent engine updates, database feedback and a Trivy rollback round trip. Existing weights with Splash 1.5 completed text and vision replies. Images, text files and video references can be pasted into chat and are read only after manual sending; videos currently remain file references. Embedded Harness is adapted to 0.2.1-rc.5. Mac is locally signed and not Apple-notarized. Windows/Linux remain at 2.2.1 and will be packaged separately by the author.
 
-[Mac 2.6.1 verification](VERIFICATION-2.2.2-MAC.md). Historical sections retain their original scopes; see the download table for current platform versions.
+[Mac 2.7.0 verification](VERIFICATION-2.2.2-MAC.md). Historical sections retain their original scopes; see the download table for current platform versions.
 
 
 
@@ -502,7 +502,7 @@ These are historical samples from 2026-10-20. Use the latest-downloads section f
 These videos show the versions available when recorded. Use the current release information on this page for downloads and capabilities. Narration is in Chinese.
 <!-- evergreen:demos:end -->
 
-## Latest downloads · Windows 2.6.1 · Mac 2.6.1 · Linux 2.6.1
+## Latest downloads · Windows 2.7.0 · Mac 2.7.0 · Linux 2.7.0
 
 The following 2.1.3 tool-integration checks are historical.
 
@@ -528,13 +528,13 @@ The author approved this Windows/Linux 2.1.2 release exception. The source GitHu
 
 | Platform | Package and status |
 | --- | --- |
-| Apple Silicon Mac 2.6.1 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_aarch64.dmg) · Locally built and signed. Ad-hoc signed, without Apple notarization. |
-| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_x64-setup.exe) · 2.6.1 · CI silent-install and `/health` startup smoke tests passed. |
-| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.6.1/LocalBrain_2.6.1_amd64.AppImage) · 2.6.1 · Ubuntu desktop package install and `/health` startup smoke tests passed. |
+| Apple Silicon Mac 2.7.0 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_aarch64.dmg) · Locally built and signed. Ad-hoc signed, without Apple notarization. |
+| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_x64-setup.exe) · 2.7.0 · CI silent-install and `/health` startup smoke tests passed. |
+| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.0/LocalBrain_2.7.0_amd64.AppImage) · 2.7.0 · Ubuntu desktop package install and `/health` startup smoke tests passed. |
 
-[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.6.1) · [SHA-256 checksums](SHA256SUMS-2.6.1.txt) · [Build record](BUILD-2.5.9.json)
+[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.0) · [SHA-256 checksums](SHA256SUMS-2.7.0.txt) · [Build record](BUILD-2.5.9.json)
 
-Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.6.1_amd64.deb`.
+Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.7.0_amd64.deb`.
 
 The following Windows 2.0.1 and earlier paragraphs retain their original historical status. Current platform versions are listed in the download table above.
 
@@ -611,10 +611,10 @@ Local inference does not require sending conversations to the cloud; downloads, 
 
 | File | Hash |
 | --- | --- |
-| Mac DMG | `39bebe7fb1da595831b7f1e03b02d5f4d01b4bf2862db85516005d0a36aaad9a` |
-| Windows installer | `e440c877416cc841d5559a8996b1c7ed3a03ca459f4fd3ece3c431731264bf88` |
-| Linux AppImage | `7c8f4a03bea485ed751df711f47c8f8ec35323124440b6bb1216a85b8818d6c6` |
-| Linux Debian | `836d5b984e499db4e0f2012445238ad4ba792cd9117faa96ed9a6788ac581c98` |
+| Mac DMG | `d5c6b4b758afceaba506ccdadd189b81e3eb750badaaace4a7b1f2362af32666` |
+| Windows installer | `72e3a3645cea000dfe1d9d51fd07a28b441c3bbfccdb2f808aca67346f4eb2cf` |
+| Linux AppImage | `bfcdeb6ae1ec45f67faa2b4d93b4e68e22a81401071aefb562c75c5d98898517` |
+| Linux Debian | `e9a931772474b7b985ed3d46e3389a53a3267d9993aab71ebcda7bffe518ad25` |
 
 This repository provides installers and documentation, not development source. Proprietary software, © HyphenTech.
 

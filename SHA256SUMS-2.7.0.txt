@@ -1,0 +1,4 @@
+d5c6b4b758afceaba506ccdadd189b81e3eb750badaaace4a7b1f2362af32666  LocalBrain_2.7.0_aarch64.dmg
+72e3a3645cea000dfe1d9d51fd07a28b441c3bbfccdb2f808aca67346f4eb2cf  LocalBrain_2.7.0_x64-setup.exe
+e9a931772474b7b985ed3d46e3389a53a3267d9993aab71ebcda7bffe518ad25  LocalBrain_2.7.0_amd64.deb
+bfcdeb6ae1ec45f67faa2b4d93b4e68e22a81401071aefb562c75c5d98898517  LocalBrain_2.7.0_amd64.AppImage
