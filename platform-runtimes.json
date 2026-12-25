@@ -5,10 +5,10 @@
       "architecture": "aarch64",
       "inkling_omlx": {
         "minimum_macos": "15.0",
-        "environment": "inkling-omlx-env",
-        "omlx": "0.8.5",
+        "environment": "inkling-omlx/v0.8.7",
+        "omlx": "0.8.7",
         "mlx": "0.32.5",
-        "wheel_sha256": "97b89298d279ee1cad8b501cea2da539cce828d95f7faace339030a921a907cf",
+        "wheel_sha256": "f00d4d61cf995a8061d133d40c0ccc5e19b9ed0ebf36522d0ef053ee1f4be58c",
         "model_revision": "3eea042751cd296b7266628a8342c1749242e1fe",
         "context_window": 16384,
         "dspark": true,
@@ -38,9 +38,9 @@
       },
       "inkling_locals": {
         "minimum_macos": "15.0",
-        "environment": "inkling-locals-env",
-        "source_commit": "40be24966d08938c6236cb146f9691930264141d",
-        "source_sha256": "11ffc07925dfe301331056ceac123081130771de713bb50cce92255fad04bec2",
+        "environment": "inkling-locals/c428bc42",
+        "source_commit": "c428bc42130b8cb516556331237730f4a6192e07",
+        "source_sha256": "dbefb466185a2479888db380451643329fc45c3192b17686178012b24d9cfc09",
         "model_revision": "b85c3cfa615fc413cc9af3379f491b963f3b586a",
         "adapter_revision": "40886ab636cabb4decf4998224f790b462ab048e",
         "mlx": "0.32.4",
@@ -71,7 +71,7 @@
         "splash",
         "sushi"
       ],
-      "special_runtime": "Splash baseline 1.8.2 / Metal / M3+ macOS26.4+; Sushi baseline 1.9.3 / Apple Silicon macOS26.2+; explicit official-release upgrades with protocol probes and rollback; independent of CUDA",
+      "special_runtime": "Splash baseline 1.8.2 / Metal / M3+ macOS26.4+; Sushi baseline 1.11.0 / Apple Silicon macOS26.2+; explicit official-release & validated-baseline upgrades with protocol probes, multi-version rollback and missing-slot self-healing; independent of CUDA",
       "required_resources": [
         "inkling_server.py",
         "inkling_locals_server.py",
@@ -149,15 +149,15 @@
       "video_optional_assets": {
         "pruna_decoder_sha256": "891ec5f0680acea9acbdd651c9756a26c5d3298480224356cf5ea86071846f79",
         "pruna_decoder_bytes": 690025680,
-        "mlx_serve_baseline": "26.12.4",
-        "mlx_serve_archive_sha256": "6af05dfbe960ebcc3a172fa1fcd4662fc9b3471bb8bd031da125eaaa748ca2fa",
+        "mlx_serve_baseline": "26.12.6",
+        "mlx_serve_archive_sha256": "0fc4cddd1fdb2ec8735685be384a15e49909de6186fb05c8b172ffdd93635fdf",
         "policy": "explicit optional download to user-chosen directory; no automatic base-weight replacement"
       },
       "sushi": {
-        "version": "1.9.3",
-        "commit": "5aa963c36ec6d62e69f2e68b371fc3bd7f89fc9f",
-        "url": "https://github.com/beamivalice/sushi/releases/download/v1.9.3/sushi-bin-macos-arm64.tar.gz",
-        "sha256": "b1780ef2999130b7317cddf474e4f6e9b7552a1593fafc7f795d9138bd972fe0",
+        "version": "1.11.0",
+        "commit": "850b88767",
+        "url": "https://github.com/beamivalice/sushi/releases/download/v1.11.0/sushi-bin-macos-arm64.tar.gz",
+        "sha256": "87c55423151bb0cb275d2c514141ae6fb59eb2773b08857b3af667aea0bf44c8",
         "minimum_macos": "26.2",
         "update_policy": "explicit managed release only; never update at model start",
         "default_context": 32768,
@@ -179,13 +179,13 @@
       },
       "python_archive": {
         "version": "3.12.16",
-        "release": "20261211",
-        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-aarch64-apple-darwin-install_only.tar.gz",
-        "sha256": "d23c2f686408b109ed02e3ad3aa23cbd7dcc2da2cc98b52a7992f1b368a74d97",
+        "release": "20261215",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-apple-darwin-install_only.tar.gz",
+        "sha256": "8f49cf65aeaf5f9e412ba809c8fd298bdd062e51995dcbe68fc566d70495ead4",
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "embedded_dsh": {
-        "version": "0.3.0-rc.2",
+        "version": "0.3.0-rc.4",
         "node": "24.24.0",
         "policy": "fixed SDK lockfile; updates with reviewed Mac application package only",
         "verification": "docs/VERIFICATION_2.2.2_RUNTIME_UPDATES.md"
@@ -243,9 +243,9 @@
       },
       "python_archive": {
         "version": "3.12.16",
-        "release": "20261211",
-        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-x86_64-pc-windows-msvc-install_only.tar.gz",
-        "sha256": "f9dad5bbd14035202bf9598e2032ac15d3036b6ab3e1acaaa13d3f9986168b82",
+        "release": "20261215",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only.tar.gz",
+        "sha256": "b5bd28026facbca690b9bd546d98e638a1fa9351298de0896f0d31073c4e7a81",
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "inkling_gguf": {
@@ -300,9 +300,9 @@
       },
       "python_archive": {
         "version": "3.12.16",
-        "release": "20261211",
-        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-x86_64-unknown-linux-gnu-install_only.tar.gz",
-        "sha256": "cd959f38722c05b785b263c2514ef9fae32ee0f216de415986e673d6af73dda7",
+        "release": "20261215",
+        "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
+        "sha256": "bcf13b51a5db1de95ae4e72498c0d46f14dd79a7fee55b58cb7f4166687b9093",
         "policy": "fixed archive; explicit install only; verified cache and HTTP Range resume"
       },
       "inkling_gguf": {

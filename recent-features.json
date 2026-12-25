@@ -1,70 +1,70 @@
 {
-  "reviewed_version": "2.5.9",
+  "reviewed_version": "2.7.3",
   "languages": {
     "zh-CN": [
       {
-        "version": "2.5.9",
-        "text": "内置 DeepSeek Harness 升至 0.3.0-rc.2，保留上一版会话恢复兼容性。无需另外安装 dsh。"
+        "version": "2.7.3",
+        "text": "实时语音操控升级为「Apple 离线神经核（ANE · Speech.framework）零显存流式秒出字 + 本地 Whisper/Qwen3-ASR 零 ffmpeg 内存直传」物理隔离双擎：边说边流式出字、停顿 0.5 秒极速定稿，神经核模式下自动关停空闲 Whisper 归还 1.6 GB 显存与 Metal GPU 带宽，彻底消除连续语音积压变慢。"
       },
       {
-        "version": "2.5.9",
-        "text": "Mac 的 mlx-serve 安装基线升至 26.12.4，纳入 M5 系列上 Qwen4 在长提示词复用前缀时读取错误缓存的修复。"
+        "version": "2.7.3",
+        "text": "HyphenControl 全面升级大段文字与表格「内存算好 → 剪贴板整块原子瞬贴并无损还原」机制（新增 paste_table_block 二维公式矩阵秒贴与 >=24 字长文/多行代码自动瞬贴），并补齐 macOS 窗口按钮 AXSubrole 区分与宿主主窗口 AppKit 主线程安全最小化至 Dock（后台语音与任务全程不断流）。"
       },
       {
-        "version": "2.5.9",
-        "text": "更新 Mac 和 Windows 的 llama.cpp 安装基线至 b13304，Mac 的 Splash 升至 1.8.2。已安装的引擎仍由用户选择更新。"
+        "version": "2.7.2",
+        "text": "桌面操控引擎正式升级为「HyphenControl（hyphen-control-v2）」：支持文字优先免截图增量 Diff、单轮多步连招宏（含平滑拖拽与连续画笔手绘）、按应用 PID 后台无焦点真并行（M5 Pro 实测 3 应用 11 步仅 147 ms 且 0 px 抢物理鼠标）以及 11 ms 免大模型极速直通反射。"
       },
       {
-        "version": "2.5.9",
-        "text": "修正 Mac 基础环境中语言与语音依赖的版本冲突，统一使用 MLX 0.32.5、mlx-audio 0.6.11 和 Transformers 5.20.2。"
+        "version": "2.7.2",
+        "text": "全平台上新腾讯混元原生桌面 GUI 操控旗舰 UI-Mate 27B（OSWorld-Verified 77.0%）与轻量版 UI-Mate 9B 等 16 款前沿模型，受管运行时同步升级至 llama.cpp b13708 与 oMLX 0.8.9，并全面精修对话弹窗、回执卡片与模型标签排版。"
       },
       {
-        "version": "2.5.9",
-        "text": "运行环境管理显示受管 Python 的实测版本。上次官方检查超过 24 小时后会提醒重新检查，避免把旧结果当成最新状态。"
+        "version": "2.7.0",
+        "text": "Mac / Win / Linux 三端秉承「MCP 优先 + HyphenControl 破壁兜底」双核协同：支持按对话隔离的安全预演（Dry-Run 靶心零键鼠注入）、密码框底层物理脱敏、宿主级高危动作硬熔断与双击 Esc 物理急停。"
       }
     ],
     "zh-TW": [
       {
-        "version": "2.5.9",
-        "text": "內建 DeepSeek Harness 升至 0.3.0-rc.2，保留上一版的工作階段復原相容性。無須另裝 dsh。"
+        "version": "2.7.3",
+        "text": "即時語音操控升級為「Apple 離線神經核（ANE · Speech.framework）零顯存串流秒出字 + 本機 Whisper/Qwen3-ASR 零 ffmpeg 記憶體直傳」實體隔離雙擎：邊說邊串流出字、停頓 0.5 秒極速定稿，神經核模式下自動關停閒置 Whisper 歸還 1.6 GB 記憶體與 Metal GPU 頻寬，徹底消除連續語音積壓變慢。"
       },
       {
-        "version": "2.5.9",
-        "text": "Mac 的 mlx-serve 安裝基準升至 26.12.4，修正 M5 系列上 Qwen4 在長提示詞重用前綴時讀取錯誤快取的問題。"
+        "version": "2.7.3",
+        "text": "HyphenControl 全面升級大段文字與表格「記憶體算好 → 剪貼簿整塊原子瞬貼並無損還原」機制（新增 paste_table_block 二維公式矩陣秒貼與 >=24 字長文/多行程式碼自動瞬貼），並補齊 macOS 視窗按鈕 AXSubrole 區分與宿主主視窗 AppKit 主執行緒安全最小化至 Dock（背景語音與任務全程不斷流）。"
       },
       {
-        "version": "2.5.9",
-        "text": "Mac 與 Windows 的 llama.cpp 安裝基準更新至 b13304，Mac 的 Splash 升至 1.8.2。已安裝的引擎仍由使用者選擇更新。"
+        "version": "2.7.2",
+        "text": "桌面操控引擎正式升級為「HyphenControl（hyphen-control-v2）」：支援文字優先免截圖增量 Diff、單輪多步連招巨集（含平滑拖曳與連續畫筆手繪）、按應用 PID 背景無焦點真並行（M5 Pro 實測 3 應用 11 步僅 147 ms 且 0 px 搶實體滑鼠）以及 11 ms 免大模型極速直通反射。"
       },
       {
-        "version": "2.5.9",
-        "text": "修正 Mac 基礎環境中語言與語音套件的版本衝突，統一使用 MLX 0.32.5、mlx-audio 0.6.11 與 Transformers 5.20.2。"
+        "version": "2.7.2",
+        "text": "全平台上新騰訊混元原生桌面 GUI 操控旗艦 UI-Mate 27B（OSWorld-Verified 77.0%）與輕量版 UI-Mate 9B 等 16 款前沿模型，受管執行環境同步升級至 llama.cpp b13708 與 oMLX 0.8.9，並全面精修對話彈窗、回執卡片與模型標籤排版。"
       },
       {
-        "version": "2.5.9",
-        "text": "執行環境管理顯示受管 Python 的實測版本。上次官方檢查超過 24 小時後會提醒重新檢查，避免誤用過期資訊。"
+        "version": "2.7.0",
+        "text": "Mac / Win / Linux 三端秉持「MCP 優先 + HyphenControl 破壁兜底」雙核協同：支援依對話隔離的安全預演（Dry-Run 靶心零鍵鼠注入）、密碼框底層物理去識別化、宿主級高危動作硬熔斷與連按兩次 Esc 物理急停。"
       }
     ],
     "en": [
       {
-        "version": "2.5.9",
-        "text": "The built-in DeepSeek Harness moves to 0.3.0-rc.2 and retains support for restoring sessions from the previous release. No separate dsh installation is needed."
+        "version": "2.7.3",
+        "text": "Upgrades hands-free voice control to physically isolated dual engines: on-device Apple Neural Engine streaming dictation (Speech.framework, 0 MB VRAM, live partial words, 0.5s pause endpointing in 35-85ms, automatically stopping idle Whisper to free 1.6 GB unified memory and Metal bandwidth) plus zero-ffmpeg in-memory PCM transcription for local Whisper/Qwen3-ASR."
       },
       {
-        "version": "2.5.9",
-        "text": "New Mac installations use mlx-serve 26.12.4, which fixes a Qwen4 cache read error on M5 Macs when long prompts reuse a cached prefix."
+        "version": "2.7.3",
+        "text": "Adds atomic clipboard block injection with automatic clipboard restoration to HyphenControl for both spreadsheets (paste_table_block 2D formula/TSV matrices) and long-form text/code (>=24 chars or multi-line), alongside AXSubrole traffic-light disambiguation and main-thread safe Dock minimization that preserves active voice and background tasks."
       },
       {
-        "version": "2.5.9",
-        "text": "The installer now offers llama.cpp b13304 on Mac and Windows, and Splash 1.8.2 on Mac. Existing engines stay in place until you choose to update them."
+        "version": "2.7.2",
+        "text": "Upgrades and rebrands native Desktop Control to HyphenControl (hyphen-control-v2): adds words-before-pictures incremental AX Diff, single-call multi-step batch macros (with smooth drag and vector draw_path), per-PID focusless background parallelism (147 ms across 3 apps / 11 actions with 0 px mouse interference on M5 Pro), and an 11 ms zero-LLM direct reflex lane."
       },
       {
-        "version": "2.5.9",
-        "text": "The Mac base environment resolves conflicting language and speech dependencies by pairing MLX 0.32.5 and mlx-audio 0.6.11 with Transformers 5.20.2."
+        "version": "2.7.2",
+        "text": "Adds 16 new curated models led by Tencent HY Frontier's native GUI agent UI-Mate 27B (77.0% on OSWorld-Verified) and lightweight UI-Mate 9B, bumps bound runtimes to llama.cpp b13708 and oMLX 0.8.9, and refines UI typography and non-wrapping capsule layouts."
       },
       {
-        "version": "2.5.9",
-        "text": "Runtime management reports the installed Python version and prompts you to check again when upstream results are more than 24 hours old."
+        "version": "2.7.0",
+        "text": "Combines MCP-First programmatic tools with HyphenControl across macOS, Windows, and Linux—featuring session-isolated Dry-Run reticle previews, hardware-level password field redaction, unforgeable host confirmation for destructive actions, and a double-Esc kill switch."
       }
     ]
   }
