@@ -32,6 +32,12 @@ export function validateReadme(text, manifest) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const root = process.cwd();
   const manifest = JSON.parse(readFileSync(path.join(root, 'readme-protection.json')));
-  for (const [file, rules] of Object.entries(manifest.files)) validateReadme(readFileSync(path.join(root, file),'utf8'), rules);
+  for (const [file, rules] of Object.entries(manifest.files)) {
+    const resolved = path.resolve(root, file);
+    if (resolved !== path.join(root, file) || (resolved + path.sep).indexOf(root + path.sep) !== 0) {
+      throw Error(`非法文件路径：${file}`);
+    }
+    validateReadme(readFileSync(resolved, 'utf8'), rules);
+  }
   console.log('长期介绍与传播内容完整，近期功能紧跟介绍且只有 5 项');
 }
