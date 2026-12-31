@@ -1,7 +1,11 @@
 {
-  "reviewed_version": "2.7.6",
+  "reviewed_version": "2.7.7",
   "languages": {
     "zh-CN": [
+      {
+        "version": "2.7.7",
+        "text": "Apple Silicon（M1–M5 · macOS 15+）正式接入受管 OXIL 0.3.13 + libmlx 0.33.0 自包含 Direct Metal 4 极速推理引擎：支持 TQ4 1M 超长上下文、HYPIC NVMe 增量前缀拼接与 HYPREX 只读专家分层，主页支持对已装 Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 零拷贝一键「OXIL 极速启动」，并上新 Swift-Qwen4 MLX 4bit、Qwen4 oQ2.5e、NemoChonk 95B OXIL FITQ-MTP 与 Mistral 5 OXIL Lite 四款榜单旗舰包。"
+      },
       {
         "version": "2.7.6",
         "text": "全面重构为 ChatGPT / Claude 风格的扁平无凸出梯度框架（微差底色侧栏、无框平铺三级梯度选中态、全站一体式嵌入式分段选项卡与零重黑投影卡片），并将外观主题精选收敛为「极简纯白（默认）/ 极简纯黑 / 暗黑黑客 / 复古极客（老式 CRT 磷光绿）」四套四字主题。"
@@ -17,13 +21,13 @@
       {
         "version": "2.7.3",
         "text": "实时语音操控升级为「Apple 离线神经核（ANE · Speech.framework）零显存流式秒出字 + 本地 Whisper/Qwen3-ASR 零 ffmpeg 内存直传」物理隔离双擎，并新增 HyphenControl 大段文字/表格整块剪贴板原子秒贴与宿主窗口安全最小化不断流。"
-      },
-      {
-        "version": "2.7.2",
-        "text": "桌面操控引擎正式升级为「HyphenControl（hyphen-control-v2）」：支持文字优先免截图增量 Diff、单轮多步连招宏、按应用 PID 后台无焦点真并行（M5 Pro 实测 3 应用 11 步仅 147 ms）与 11 ms 直通反射，并上新腾讯 UI-Mate 27B/9B 等 16 款模型。"
       }
     ],
     "zh-TW": [
+      {
+        "version": "2.7.7",
+        "text": "Apple Silicon（M1–M5 · macOS 15+）正式接入受管 OXIL 0.3.13 + libmlx 0.33.0 自包含 Direct Metal 4 極速推論引擎：支援 TQ4 1M 超長上下文、HYPIC NVMe 增量前綴拼接與 HYPREX 唯讀專家分層，主頁支援對已裝 Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 零拷貝一鍵「OXIL 極速啟動」，並上新 Swift-Qwen4 MLX 4bit、Qwen4 oQ2.5e、NemoChonk 95B OXIL FITQ-MTP 與 Mistral 5 OXIL Lite 四款榜單旗艦包。"
+      },
       {
         "version": "2.7.6",
         "text": "全面重構為 ChatGPT / Claude 風格的扁平無凸出梯度框架（微差底色側欄、無框平鋪三級梯度選中態、全站一體式嵌入式分段分頁槽與零重黑投影卡片），並將外觀主題精選收斂為「極簡純白（預設）/ 極簡純黑 / 暗黑駭客 / 復古極客（老式 CRT 磷光綠）」四套四字主題。"
@@ -39,13 +43,13 @@
       {
         "version": "2.7.3",
         "text": "即時語音操控升級為「Apple 離線神經核（ANE · Speech.framework）零顯存串流秒出字 + 本機 Whisper/Qwen3-ASR 零 ffmpeg 記憶體直傳」實體隔離雙擎，並新增 HyphenControl 大段文字/表格整塊剪貼簿原子秒貼與宿主視窗安全最小化不斷流。"
-      },
-      {
-        "version": "2.7.2",
-        "text": "桌面操控引擎正式升級為「HyphenControl（hyphen-control-v2）」：支援文字優先免截圖增量 Diff、單輪多步連招巨集、依應用 PID 背景無焦點真並行（M5 Pro 實測 3 應用 11 步僅 147 ms）與 11 ms 直通反射，並上新騰訊 UI-Mate 27B/9B 等 16 款模型。"
       }
     ],
     "en": [
+      {
+        "version": "2.7.7",
+        "text": "Integrates the self-contained managed OXIL 0.3.13 + libmlx 0.33.0 Direct Metal 4 inference engine for Apple Silicon (M1–M5, macOS 15+) with TQ4 1M context, HYPIC NVMe prefix stitching, HYPREX read-only MoE tiering, one-click zero-copy 'Start with OXIL' acceleration on existing Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 weights, and 4 leaderboard flagship packs (Swift-Qwen4 MLX 4bit, Qwen4 oQ2.5e, NemoChonk 95B OXIL FITQ-MTP, and Mistral 5 OXIL Lite)."
+      },
       {
         "version": "2.7.6",
         "text": "Rebuilds the desktop shell around a flat, stepped-hierarchy ChatGPT / Claude-style framework (distinct sidebar rail, borderless flat navigation states, unified segmented tab tracks, and zero heavy dark card shadows) while consolidating themes into 4 curated presets: Pure Light (default), Pure Dark, Dark Hacker, and Retro Geek (classic CRT phosphor green)."
@@ -61,10 +65,6 @@
       {
         "version": "2.7.3",
         "text": "Upgrades hands-free voice control to physically isolated Apple Neural Engine streaming dictation (0 MB VRAM, 35-85ms finalization) plus zero-ffmpeg in-memory Whisper/Qwen3-ASR, and adds atomic clipboard block injection (paste_table_block / paste_text_block) and safe main-thread Dock minimization."
-      },
-      {
-        "version": "2.7.2",
-        "text": "Rebrands and upgrades native desktop control to HyphenControl (hyphen-control-v2) with words-before-pictures diffs, single-turn batch macros, per-PID focusless background parallelism (147 ms for 3 apps / 11 actions on M5 Pro), and an 11 ms zero-LLM reflex lane, plus 16 new models including Tencent UI-Mate 27B/9B."
       }
     ]
   }
