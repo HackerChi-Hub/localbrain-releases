@@ -71,7 +71,7 @@
         "splash",
         "sushi"
       ],
-      "special_runtime": "Splash baseline 1.8.2 / Metal / M3+ macOS26.4+; Sushi baseline 1.11.0 / Apple Silicon macOS26.2+; explicit official-release & validated-baseline upgrades with protocol probes, multi-version rollback and missing-slot self-healing; independent of CUDA",
+      "special_runtime": "Splash baseline 1.9.3 / Metal / M3+ macOS26.4+; Sushi baseline 1.11.2 / Apple Silicon macOS26.2+; explicit official-release & validated-baseline upgrades with protocol probes, multi-version rollback and missing-slot self-healing; independent of CUDA",
       "required_resources": [
         "inkling_server.py",
         "inkling_locals_server.py",
@@ -154,10 +154,10 @@
         "policy": "explicit optional download to user-chosen directory; no automatic base-weight replacement"
       },
       "sushi": {
-        "version": "1.11.0",
-        "commit": "850b88767",
-        "url": "https://github.com/beamivalice/sushi/releases/download/v1.11.0/sushi-bin-macos-arm64.tar.gz",
-        "sha256": "87c55423151bb0cb275d2c514141ae6fb59eb2773b08857b3af667aea0bf44c8",
+        "version": "1.11.2",
+        "commit": "v1.11.2",
+        "url": "https://github.com/beamivalice/sushi/releases/download/v1.11.2/sushi-bin-macos-arm64.tar.gz",
+        "sha256": "c2ca20192ddb20eb2917ee4469984d9231edc72054732ef9be3ae68cea81b4c5",
         "minimum_macos": "26.2",
         "update_policy": "explicit managed release only; never update at model start",
         "default_context": 32768,
@@ -173,8 +173,8 @@
           "archive_sha256": "83a0ed9b360e31c07b9bdfed3dadea01136f83fbe3b7f6f57112b2aa033783c5"
         },
         "splash": {
-          "version": "1.8.2",
-          "archive_sha256": "8c4c9fa83cec4aebeaea3a4e2a2d393b8c47b720511ccd51a563008aac50ecbd"
+          "version": "1.9.3",
+          "archive_sha256": "d6af21edb269290b286c270b1e5f9e866561f49c56eb65f7e15e3ed6d1b19756"
         }
       },
       "python_archive": {
@@ -193,7 +193,8 @@
       "base_environment": {
         "mlx": "0.32.5",
         "mlx_lm": "0.32.2",
-        "mlx_audio": "0.6.11",
+        "mlx_vlm": "0.8.6",
+        "mlx_audio": "0.6.13",
         "transformers": "5.20.2",
         "numpy": "2.4.6"
       }
