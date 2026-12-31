@@ -14,16 +14,16 @@ Run supported local models, work with authorized files, and manage speech, image
 <!-- recent-features:start -->
 ## Recent features and improvements (5 items)
 
+- **2.7.7** · Integrates the self-contained managed OXIL 0.3.13 + libmlx 0.33.0 Direct Metal 4 inference engine for Apple Silicon (M1–M5, macOS 15+) with TQ4 1M context, HYPIC NVMe prefix stitching, HYPREX read-only MoE tiering, one-click zero-copy 'Start with OXIL' acceleration on existing Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 weights, and 4 leaderboard flagship packs (Swift-Qwen4 MLX 4bit, Qwen4 oQ2.5e, NemoChonk 95B OXIL FITQ-MTP, and Mistral 5 OXIL Lite).
 - **2.7.6** · Rebuilds the desktop shell around a flat, stepped-hierarchy ChatGPT / Claude-style framework (distinct sidebar rail, borderless flat navigation states, unified segmented tab tracks, and zero heavy dark card shadows) while consolidating themes into 4 curated presets: Pure Light (default), Pure Dark, Dark Hacker, and Retro Geek (classic CRT phosphor green).
 - **2.7.5** · Upgrades managed runtimes across platforms to llama.cpp b13813, Splash 1.9.3, Sushi 1.11.2, PrismML prism-b12397, stable-diffusion.cpp master-1352, and mlx-vlm 0.8.6 / mlx-audio 0.6.13; adds 7 new frontier models led by OpenBMB MiniCPM-o 5.5 (auto-mounted vision/ projector), Muse-Glimmer 1.5 Ora (10.76 GB w/ DFlash-2), Agent-Venus 35B, and Qwen4 Heretic v3, plus DocFactory's cyber_hacker output theme.
 - **2.7.4** · Fixes false-positive "Installed" model badges caused by generic sharded safetensors filenames (model-00001.safetensors, diffusion_pytorch_model-*-of-*.safetensors, etc.) and missing category isolation between audio/image/video and text/vision models.
 - **2.7.3** · Upgrades hands-free voice control to physically isolated Apple Neural Engine streaming dictation (0 MB VRAM, 35-85ms finalization) plus zero-ffmpeg in-memory Whisper/Qwen3-ASR, and adds atomic clipboard block injection (paste_table_block / paste_text_block) and safe main-thread Dock minimization.
-- **2.7.2** · Rebrands and upgrades native desktop control to HyphenControl (hyphen-control-v2) with words-before-pictures diffs, single-turn batch macros, per-PID focusless background parallelism (147 ms for 3 apps / 11 actions on M5 Pro), and an 11 ms zero-LLM reflex lane, plus 16 new models including Tencent UI-Mate 27B/9B.
 <!-- recent-features:end -->
 
 ## 2.7.6 · Unified Downloads for Mac, Windows and Linux
 
-[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Build record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json) · [Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.6)
+[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Build record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json) · [Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7)
 
 The Apple Silicon Mac 2.7.6 DMG (`83,272,285` bytes) is preserved (ad-hoc signed, without Apple notarization). Windows x64 2.7.6 (`45,321,453` bytes) passed local installation (`14,893` files matched), packaged Node `24.24.0` DSH host initialization, the 2.7.6 flat stepped UI & 4 curated themes, frontier catalog, `Unsloth b12651` CUDA 12.8 runtime verification, and a native `Inkling-2-Mini-GGUF` `Q2_K_XL` tool round trip (no Authenticode signature). Linux amd64 2.7.6 (Debian `125,241,562` bytes / AppImage `198,060,536` bytes) passed Debian install (`14,920` resources), Debian & AppImage (`14,919` resources) Xvfb startup health checks, and ext4 packaged DSH host initialization on WSL2 Ubuntu 22.04; bare-metal Linux GPU and Linux model inference remain untested locally. `MLX`, `oMLX`, `Splash`, `Sushi`, `Atomic Engine`, and `Apple Neural Engine` remain Apple Silicon Mac only.
 
@@ -163,7 +163,7 @@ All 15,655 installation entries, permissions and links match the build. App sign
 
 [Download the latest version](https://github.com/HackerChi-Hub/localbrain-releases/releases/latest) · [Full verification](https://github.com/HackerChi-Hub/localbrain-releases/blob/main/VERIFICATION-2.3.0-MAC.md)
 
-The installer is 75,327,316 bytes, about 75.3 MB. SHA-256: `e0d25f2788b85168dae954880e72bb822660d954311dc0323e9985cc2d7497eb`. This batch also ships Windows/Linux 2.3.2 builds made in CI (see the section above; not installed or run on those platforms); the 2.2.9 packages and platform manifests remain available. Existing models, environments, data and active tasks are unchanged. Older text, images and release records below retain their dates and verification scopes; use this section and the download table for current downloads.
+The installer is 75,327,316 bytes, about 75.3 MB. SHA-256: `666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318`. This batch also ships Windows/Linux 2.3.2 builds made in CI (see the section above; not installed or run on those platforms); the 2.2.9 packages and platform manifests remain available. Existing models, environments, data and active tasks are unchanged. Older text, images and release records below retain their dates and verification scopes; use this section and the download table for current downloads.
 
 ## Windows / Linux 2.2.9: distinguish installed runtimes from offline containers
 
@@ -333,7 +333,7 @@ The Mac section below retains its initial platform scope.
 
 Mac 2.2.2 is publicly released after installed-app verification. On 2026-10-31 the author approved this batch exception for source CI account billing restrictions; local checks are not a remote CI pass. The installed app verified consistent controls, six independent engine updates, database feedback and a Trivy rollback round trip. Existing weights with Splash 1.5 completed text and vision replies. Images, text files and video references can be pasted into chat and are read only after manual sending; videos currently remain file references. Embedded Harness is adapted to 0.2.1-rc.5. Mac is locally signed and not Apple-notarized. Windows/Linux remain at 2.2.1 and will be packaged separately by the author.
 
-[Mac 2.7.6 verification](VERIFICATION-2.2.2-MAC.md). Historical sections retain their original scopes; see the download table for current platform versions.
+[Mac 2.7.7 verification](VERIFICATION-2.2.2-MAC.md). Historical sections retain their original scopes; see the download table for current platform versions.
 
 
 
@@ -502,7 +502,7 @@ These are historical samples from 2026-10-20. Use the latest-downloads section f
 These videos show the versions available when recorded. Use the current release information on this page for downloads and capabilities. Narration is in Chinese.
 <!-- evergreen:demos:end -->
 
-## Latest downloads · Windows 2.7.6 · Mac 2.7.6 · Linux 2.7.6
+## Latest downloads · Windows 2.7.6 · Mac 2.7.7 · Linux 2.7.6
 
 The following 2.1.3 tool-integration checks are historical.
 
@@ -528,11 +528,11 @@ The author approved this Windows/Linux 2.1.2 release exception. The source GitHu
 
 | Platform | Package and status |
 | --- | --- |
-| Apple Silicon Mac 2.7.6 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_aarch64.dmg) · Locally built and signed. Ad-hoc signed, without Apple notarization. |
+| Apple Silicon Mac 2.7.7 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · Locally built and signed. Ad-hoc signed, without Apple notarization. |
 | Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · 2.7.6 · Local install (`14,893` files matched), 4-theme flat UI, DSH host, `Unsloth b12651` CUDA 12.8 & native GGUF Q2 tool round trip passed; no Authenticode signature. |
 | Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · 2.7.6 · WSL2 Ubuntu 22.04 install, Xvfb startup & ext4 DSH host checks passed; bare-metal GPU & model inference untested. |
 
-[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.6) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Build record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json)
+[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Build record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json)
 
 Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.7.6_amd64.deb`.
 
@@ -611,7 +611,7 @@ Local inference does not require sending conversations to the cloud; downloads, 
 
 | File | Hash |
 | --- | --- |
-| Mac DMG | `e0d25f2788b85168dae954880e72bb822660d954311dc0323e9985cc2d7497eb` |
+| Mac DMG | `666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318` |
 | Windows installer | `a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173` |
 | Linux AppImage | `589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b` |
 | Linux Debian | `58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2` |
