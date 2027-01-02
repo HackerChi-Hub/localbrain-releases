@@ -14,20 +14,20 @@ Run supported local models, work with authorized files, and manage speech, image
 <!-- recent-features:start -->
 ## Recent features and improvements (5 items)
 
+- **2.7.8** · The new CTF practice panel supports local HTTP and SOCKS5 proxies. The optional HTB Assistant 1.0.1 uses a local language model to detect and prefill supported Academy and Sherlocks text questions. You review and submit answers yourself.
 - **2.7.7** · Integrates the self-contained managed OXIL 0.3.13 + libmlx 0.33.0 Direct Metal 4 inference engine for Apple Silicon (M1–M5, macOS 15+) with TQ4 1M context, HYPIC NVMe prefix stitching, HYPREX read-only MoE tiering, one-click zero-copy 'Start with OXIL' acceleration on existing Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 weights, and 4 leaderboard flagship packs (Swift-Qwen4 MLX 4bit, Qwen4 oQ2.5e, NemoChonk 95B OXIL FITQ-MTP, and Mistral 5 OXIL Lite).
 - **2.7.6** · Rebuilds the desktop shell around a flat, stepped-hierarchy ChatGPT / Claude-style framework (distinct sidebar rail, borderless flat navigation states, unified segmented tab tracks, and zero heavy dark card shadows) while consolidating themes into 4 curated presets: Pure Light (default), Pure Dark, Dark Hacker, and Retro Geek (classic CRT phosphor green).
 - **2.7.5** · Upgrades managed runtimes across platforms to llama.cpp b13813, Splash 1.9.3, Sushi 1.11.2, PrismML prism-b12397, stable-diffusion.cpp master-1352, and mlx-vlm 0.8.6 / mlx-audio 0.6.13; adds 7 new frontier models led by OpenBMB MiniCPM-o 5.5 (auto-mounted vision/ projector), Muse-Glimmer 1.5 Ora (10.76 GB w/ DFlash-2), Agent-Venus 35B, and Qwen4 Heretic v3, plus DocFactory's cyber_hacker output theme.
 - **2.7.4** · Fixes false-positive "Installed" model badges caused by generic sharded safetensors filenames (model-00001.safetensors, diffusion_pytorch_model-*-of-*.safetensors, etc.) and missing category isolation between audio/image/video and text/vision models.
-- **2.7.3** · Upgrades hands-free voice control to physically isolated Apple Neural Engine streaming dictation (0 MB VRAM, 35-85ms finalization) plus zero-ffmpeg in-memory Whisper/Qwen3-ASR, and adds atomic clipboard block injection (paste_table_block / paste_text_block) and safe main-thread Dock minimization.
 <!-- recent-features:end -->
 
-## Mac 2.7.7 · OXIL Direct Metal 4 Engine & 4 Leaderboard Flagship Models (Windows / Linux on 2.7.6)
+## 2.7.8 · CTF practice and local question detection
 
-[Mac 2.7.7 DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · [Windows 2.7.6 EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [Linux 2.7.6 DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [Linux 2.7.6 AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [2.7.6 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [2.7.6 build record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json) · [v2.7.7 release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7)
+[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_x64-setup.exe) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.AppImage) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.deb) · [SHA-256](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/SHA256SUMS-2.7.8.txt)
 
-Apple Silicon Mac 2.7.7 (`LocalBrain_2.7.7_aarch64.dmg`, `82,024,253` bytes, SHA-256: `666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318`, ad-hoc signed, without Apple notarization) integrates the self-contained managed **`OXIL 0.3.13 + libmlx 0.33.0`** Direct Metal 4 inference engine for Apple Silicon (`M1–M5`, `macOS 15+`): adds `TQ4` 1M context, `HYPIC` NVMe incremental prefix stitching, `HYPREX` read-only MoE tiering, one-click zero-copy **`Start with OXIL`** on installed `Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2` weights, and 4 leaderboard flagship packs (**`ukisai/Swift-Qwen4-35B-A3B-MLX-4bit`**, **`mlx-community/Qwen4-35B-A3B-oQ2.5e-mtp`**, **`oxil-engine/NemoChonk-Nano-95B-A7B-OXIL-Q2.5-FITQ-MTP`** with `Q3-MTP`, and **`oxil-engine/Mistral-5-OXIL-Lite`**). Live verified on an M5 Pro 64 GB against local `Qwen4-35B-A3B-oQ4e-mtp`: `15.70 s` cold load, `21.76 GiB` resident RAM, `70.6–73.65 tok/s` Chinese decode (`77.8%` native MTP acceptance), and `172.4 ms` Turn-2 cached TTFT.
+Choose HTB or Academy under **Network Security → CTF practice**, open the extension folder and load the unpacked `htb-assistant` directory in Chrome. Start a local model, refresh the exercise page and scroll to the questions. In signed-in Chrome on Mac, Qwen4 prefilled 14 fields across two sections. Review and submit answers yourself. We did not test grading. Missing logs can leave fields blank. TryHackMe supports manual entry. The extension does not cover CTF Live. Browser behavior on Windows and Linux remains untested.
 
-Windows x64 2.7.6 (`45,321,453` bytes, SHA-256: `a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173`) and Linux amd64 2.7.6 (Debian `125,241,562` bytes / AppImage `198,060,536` bytes) continue serving from `v2.7.6` (`OXIL`, `MLX`, `oMLX`, `Splash`, `Sushi`, `Atomic Engine`, and `Apple Neural Engine` remain Apple Silicon Mac only). The in-app updater verifies Tauri signatures: `latest-darwin-aarch64.json` and `latest.json` now serve `2.7.7`, while `latest-windows-x86_64.json` and `latest-linux-x86_64.json` remain on `2.7.6`.
+[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.8) · [SHA-256](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/SHA256SUMS-2.7.8.txt) · [BUILD](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/BUILD-2.7.8.json)
 
 ## 2.5.8 · Unified Mac / Windows / Linux Release
 
@@ -502,7 +502,7 @@ These are historical samples from 2026-10-20. Use the latest-downloads section f
 These videos show the versions available when recorded. Use the current release information on this page for downloads and capabilities. Narration is in Chinese.
 <!-- evergreen:demos:end -->
 
-## Latest downloads · Windows 2.7.6 · Mac 2.7.7 · Linux 2.7.6
+## Latest downloads · Windows 2.7.8 · Mac 2.7.8 · Linux 2.7.8
 
 The following 2.1.3 tool-integration checks are historical.
 
@@ -528,13 +528,13 @@ The author approved this Windows/Linux 2.1.2 release exception. The source GitHu
 
 | Platform | Package and status |
 | --- | --- |
-| Apple Silicon Mac 2.7.7 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · Locally built and signed. Ad-hoc signed, without Apple notarization. |
-| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · 2.7.6 · Local install (`14,893` files matched), 4-theme flat UI, DSH host, `Unsloth b12651` CUDA 12.8 & native GGUF Q2 tool round trip passed; no Authenticode signature. |
-| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · 2.7.6 · WSL2 Ubuntu 22.04 install, Xvfb startup & ext4 DSH host checks passed; bare-metal GPU & model inference untested. |
+| Apple Silicon Mac 2.7.8 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_aarch64.dmg) · Locally built and signed. Ad-hoc signed, without Apple notarization. |
+| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_x64-setup.exe) · 2.7.8 · Installed on Windows CI. The application window and local service passed startup checks. No Authenticode signature. |
+| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.AppImage) · 2.7.8 · On Ubuntu CI, the installed Debian package and extracted AppImage both passed startup checks. No bare-metal test. |
 
-[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7) · [SHA-256 checksums](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [Build record](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json)
+[Release notes](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.8) · [SHA-256](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/SHA256SUMS-2.7.8.txt) · [BUILD](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/BUILD-2.7.8.json)
 
-Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.7.6_amd64.deb`.
+Drag the Mac app into Applications. On Debian or Ubuntu, use `sudo apt install ./LocalBrain_2.7.8_amd64.deb`.
 
 The following Windows 2.0.1 and earlier paragraphs retain their original historical status. Current platform versions are listed in the download table above.
 
@@ -611,10 +611,10 @@ Local inference does not require sending conversations to the cloud; downloads, 
 
 | File | Hash |
 | --- | --- |
-| Mac DMG | `666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318` |
-| Windows installer | `a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173` |
-| Linux AppImage | `589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b` |
-| Linux Debian | `58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2` |
+| Mac DMG | `52ff4e686286f03aac2374097f794b64414a1ced6cb73b2a3a1c29e311ee6c66` |
+| Windows installer | `2a259b6d0ce6bdc418b83d019b6f2ed349e70568361c6f6fdf4c0954e2802fea` |
+| Linux AppImage | `ddbb01e8fa419f0920305d7556e59e1fc3362e7fd40e127bbe7fff951564dc04` |
+| Linux Debian | `4a661f43a929976d541e266630b43f8056363a3142db3222f87d086f0d90fa8e` |
 
 This repository provides installers and documentation, not development source. Proprietary software, © HyphenTech.
 

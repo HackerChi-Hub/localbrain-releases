@@ -1,7 +1,11 @@
 {
-  "reviewed_version": "2.7.7",
+  "reviewed_version": "2.7.8",
   "languages": {
     "zh-CN": [
+      {
+        "version": "2.7.8",
+        "text": "新增 CTF 练习工作台，可用本机 HTTP 或 SOCKS5 代理打开练习平台。可选的 HTB Assistant 1.0.1 使用本机语言模型识别并预填部分 Academy 和 Sherlocks 文本题，由你核对后提交。"
+      },
       {
         "version": "2.7.7",
         "text": "Apple Silicon（M1–M5 · macOS 15+）正式接入受管 OXIL 0.3.13 + libmlx 0.33.0 自包含 Direct Metal 4 极速推理引擎：支持 TQ4 1M 超长上下文、HYPIC NVMe 增量前缀拼接与 HYPREX 只读专家分层，主页支持对已装 Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 零拷贝一键「OXIL 极速启动」，并上新 Swift-Qwen4 MLX 4bit、Qwen4 oQ2.5e、NemoChonk 95B OXIL FITQ-MTP 与 Mistral 5 OXIL Lite 四款榜单旗舰包。"
@@ -17,13 +21,13 @@
       {
         "version": "2.7.4",
         "text": "彻底根治模型发现页通用分片权重（model-00001.safetensors、diffusion_pytorch_model-*-of-*.safetensors 等）与跨类别模型「已安装」误报：补齐 audio/image/video 与 text/vision 类别隔离硬闸、全目录成对防串认测试以及语音操控多语译文。"
-      },
-      {
-        "version": "2.7.3",
-        "text": "实时语音操控升级为「Apple 离线神经核（ANE · Speech.framework）零显存流式秒出字 + 本地 Whisper/Qwen3-ASR 零 ffmpeg 内存直传」物理隔离双擎，并新增 HyphenControl 大段文字/表格整块剪贴板原子秒贴与宿主窗口安全最小化不断流。"
       }
     ],
     "zh-TW": [
+      {
+        "version": "2.7.8",
+        "text": "新增 CTF 練習工作區，可使用本機 HTTP 或 SOCKS5 代理開啟練習平台。選用的 HTB Assistant 1.0.1 透過本機語言模型辨識並預填部分 Academy 和 Sherlocks 文字題，由你核對後提交。"
+      },
       {
         "version": "2.7.7",
         "text": "Apple Silicon（M1–M5 · macOS 15+）正式接入受管 OXIL 0.3.13 + libmlx 0.33.0 自包含 Direct Metal 4 極速推論引擎：支援 TQ4 1M 超長上下文、HYPIC NVMe 增量前綴拼接與 HYPREX 唯讀專家分層，主頁支援對已裝 Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 零拷貝一鍵「OXIL 極速啟動」，並上新 Swift-Qwen4 MLX 4bit、Qwen4 oQ2.5e、NemoChonk 95B OXIL FITQ-MTP 與 Mistral 5 OXIL Lite 四款榜單旗艦包。"
@@ -39,13 +43,13 @@
       {
         "version": "2.7.4",
         "text": "徹底根治模型發現頁通用分片權重（model-00001.safetensors、diffusion_pytorch_model-*-of-*.safetensors 等）與跨類別模型「已安裝」誤報：補齊 audio/image/video 與 text/vision 類別隔離硬閘、全目錄成對防串認測試以及語音操控多語譯文。"
-      },
-      {
-        "version": "2.7.3",
-        "text": "即時語音操控升級為「Apple 離線神經核（ANE · Speech.framework）零顯存串流秒出字 + 本機 Whisper/Qwen3-ASR 零 ffmpeg 記憶體直傳」實體隔離雙擎，並新增 HyphenControl 大段文字/表格整塊剪貼簿原子秒貼與宿主視窗安全最小化不斷流。"
       }
     ],
     "en": [
+      {
+        "version": "2.7.8",
+        "text": "The new CTF practice panel supports local HTTP and SOCKS5 proxies. The optional HTB Assistant 1.0.1 uses a local language model to detect and prefill supported Academy and Sherlocks text questions. You review and submit answers yourself."
+      },
       {
         "version": "2.7.7",
         "text": "Integrates the self-contained managed OXIL 0.3.13 + libmlx 0.33.0 Direct Metal 4 inference engine for Apple Silicon (M1–M5, macOS 15+) with TQ4 1M context, HYPIC NVMe prefix stitching, HYPREX read-only MoE tiering, one-click zero-copy 'Start with OXIL' acceleration on existing Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 weights, and 4 leaderboard flagship packs (Swift-Qwen4 MLX 4bit, Qwen4 oQ2.5e, NemoChonk 95B OXIL FITQ-MTP, and Mistral 5 OXIL Lite)."
@@ -61,10 +65,6 @@
       {
         "version": "2.7.4",
         "text": "Fixes false-positive \"Installed\" model badges caused by generic sharded safetensors filenames (model-00001.safetensors, diffusion_pytorch_model-*-of-*.safetensors, etc.) and missing category isolation between audio/image/video and text/vision models."
-      },
-      {
-        "version": "2.7.3",
-        "text": "Upgrades hands-free voice control to physically isolated Apple Neural Engine streaming dictation (0 MB VRAM, 35-85ms finalization) plus zero-ffmpeg in-memory Whisper/Qwen3-ASR, and adds atomic clipboard block injection (paste_table_block / paste_text_block) and safe main-thread Dock minimization."
       }
     ]
   }

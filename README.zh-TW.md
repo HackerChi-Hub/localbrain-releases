@@ -14,20 +14,20 @@
 <!-- recent-features:start -->
 ## 近期新增與改進（最近 5 項）
 
+- **2.7.8** · 新增 CTF 練習工作區，可使用本機 HTTP 或 SOCKS5 代理開啟練習平台。選用的 HTB Assistant 1.0.1 透過本機語言模型辨識並預填部分 Academy 和 Sherlocks 文字題，由你核對後提交。
 - **2.7.7** · Apple Silicon（M1–M5 · macOS 15+）正式接入受管 OXIL 0.3.13 + libmlx 0.33.0 自包含 Direct Metal 4 極速推論引擎：支援 TQ4 1M 超長上下文、HYPIC NVMe 增量前綴拼接與 HYPREX 唯讀專家分層，主頁支援對已裝 Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2 零拷貝一鍵「OXIL 極速啟動」，並上新 Swift-Qwen4 MLX 4bit、Qwen4 oQ2.5e、NemoChonk 95B OXIL FITQ-MTP 與 Mistral 5 OXIL Lite 四款榜單旗艦包。
 - **2.7.6** · 全面重構為 ChatGPT / Claude 風格的扁平無凸出梯度框架（微差底色側欄、無框平鋪三級梯度選中態、全站一體式嵌入式分段分頁槽與零重黑投影卡片），並將外觀主題精選收斂為「極簡純白（預設）/ 極簡純黑 / 暗黑駭客 / 復古極客（老式 CRT 磷光綠）」四套四字主題。
 - **2.7.5** · 全線升級跨平台受管執行環境至 llama.cpp b13813、Splash 1.9.3、Sushi 1.11.2、PrismML prism-b12397、stable-diffusion.cpp master-1352 及 mlx-vlm 0.8.6 / mlx-audio 0.6.13；上新面壁 MiniCPM-o 5.5 官方全模態、Muse-Glimmer 1.5 Ora（10.76 GB 含 DFlash-2）、Agent-Venus 35B、Qwen4 Heretic v3 等 7 款前沿模型並內建 DocFactory cyber_hacker 預設排版。
 - **2.7.4** · 徹底根治模型發現頁通用分片權重（model-00001.safetensors、diffusion_pytorch_model-*-of-*.safetensors 等）與跨類別模型「已安裝」誤報：補齊 audio/image/video 與 text/vision 類別隔離硬閘、全目錄成對防串認測試以及語音操控多語譯文。
-- **2.7.3** · 即時語音操控升級為「Apple 離線神經核（ANE · Speech.framework）零顯存串流秒出字 + 本機 Whisper/Qwen3-ASR 零 ffmpeg 記憶體直傳」實體隔離雙擎，並新增 HyphenControl 大段文字/表格整塊剪貼簿原子秒貼與宿主視窗安全最小化不斷流。
 <!-- recent-features:end -->
 
-## Mac 2.7.7 · OXIL Metal 4 極速引擎與 4 款榜單旗艦模型（Windows / Linux 維持 2.7.6）
+## 2.7.8 · CTF 練習與本機識題
 
-[Mac 2.7.7 DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · [Windows 2.7.6 EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · [Linux 2.7.6 DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [Linux 2.7.6 AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · [2.7.6 校驗值](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [2.7.6 建置紀錄](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json) · [v2.7.7 發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7)
+[Mac DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_aarch64.dmg) · [Windows EXE](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_x64-setup.exe) · [Linux AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.AppImage) · [Linux DEB](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.deb) · [SHA-256](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/SHA256SUMS-2.7.8.txt)
 
-Apple Silicon Mac 2.7.7（`LocalBrain_2.7.7_aarch64.dmg`，`82,024,253` 位元組，SHA-256：`666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318`，本機臨時簽章、未經 Apple 公證）正式於 Apple Silicon（M1–M5 · macOS 15+）接入受管自包含 **`OXIL 0.3.13 + libmlx 0.33.0`** Direct Metal 4 推論引擎：支援 `TQ4` 1M 上下文、`HYPIC` NVMe 增量前綴快取與 `HYPREX` 唯讀 MoE 專家分層，首頁支援對已裝 `Qwen4 / Mistral 5 / Muse-Glimmer / Gemma 4 / Inkling 2` 零拷貝一鍵 **「OXIL 極速啟動」**，並新增 **`ukisai/Swift-Qwen4-35B-A3B-MLX-4bit`**、**`mlx-community/Qwen4-35B-A3B-oQ2.5e-mtp`**、**`oxil-engine/NemoChonk-Nano-95B-A7B-OXIL-Q2.5-FITQ-MTP`**（含 `Q3-MTP`）與 **`oxil-engine/Mistral-5-OXIL-Lite`** 四款榜單模型；M5 Pro 64 GB 實測復用 `Qwen4-35B-A3B-oQ4e-mtp` 冷啟動 `15.70 s`、常駐 `21.76 GiB`、中文產生 `70.6–73.65 tok/s`（`MTP 77.8%` 接受率）、次輪前綴首字 `172.4 ms`。
+在「網路安全 → CTF 練習」選擇 HTB 或 Academy，顯示擴充功能資料夾並在 Chrome 載入未封裝的 `htb-assistant`。啟動本機模型後，重新整理練習頁面並捲動到題目。Mac 登入實測中，Qwen4 自動預填了兩節共 14 個文字欄位。請逐題核對並自行提交，預填不代表評分通過。缺少日誌時可留空。TryHackMe 支援手動輸入，擴充功能未涵蓋 CTF Live。未驗證 Windows 或 Linux 上的瀏覽器擴充功能。
 
-Windows x64 2.7.6（`45,321,453` 位元組，SHA-256：`a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173`）與 Linux amd64 2.7.6（Debian `125,241,562` 位元組 / AppImage `198,060,536` 位元組）沿用 `v2.7.6` 正式安裝包與各自獨立更新清單（`OXIL / MLX / oMLX / Splash / Sushi / Atomic Engine / Apple Neural Engine` 僅限 Apple Silicon Mac）。應用程式內更新皆驗證 Tauri 簽章：`latest-darwin-aarch64.json` 與 `latest.json` 已升至 `2.7.7`，`latest-windows-x86_64.json` 與 `latest-linux-x86_64.json` 維持 `2.7.6`。
+[發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.8) · [SHA-256](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/SHA256SUMS-2.7.8.txt) · [BUILD](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/BUILD-2.7.8.json)
 
 ## 2.5.8 · Mac / Windows / Linux 三平台同步發行
 
@@ -502,7 +502,7 @@ Windows/Linux 2.1.3 已公開發布：Windows修復版及WSL2 Debian已安裝，
 影片示範的是拍攝時的版本；安裝套件與目前功能以本頁正式發行資訊為準。影片以中文講解。
 <!-- evergreen:demos:end -->
 
-## 最新下載 · Windows 2.7.6 · Mac 2.7.7 · Linux 2.7.6
+## 最新下載 · Windows 2.7.8 · Mac 2.7.8 · Linux 2.7.8
 
 以下 2.1.3 為歷史工具接入驗收紀錄。
 
@@ -528,13 +528,13 @@ Windows/Linux 2.1.2 已補齊唯讀資源註冊修正與本版介面改進。Win
 
 | 平台 | 安裝包與狀態 |
 | --- | --- |
-| Apple Silicon Mac 2.7.7 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.7/LocalBrain_2.7.7_aarch64.dmg) · 本機建置簽章通過。臨時簽章，未經 Apple 公證。 |
-| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_x64-setup.exe) · 2.7.6 · 本機安裝（14,893 項一致）、扁平四主題介面、DSH 宿主、`Unsloth b12651` CUDA 12.8 與原生 GGUF Q2 工具往返驗收通過；未使用 Authenticode 簽章。 |
-| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/LocalBrain_2.7.6_amd64.AppImage) · 2.7.6 · WSL2 Ubuntu 22.04 安裝、Xvfb 啟動與 ext4 DSH 宿主校驗通過；裸機 GPU 與模型推論未實測。 |
+| Apple Silicon Mac 2.7.8 | [DMG](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_aarch64.dmg) · 本機建置簽章通過。臨時簽章，未經 Apple 公證。 |
+| Windows x64 | [Installer](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_x64-setup.exe) · 2.7.8 · Windows CI 已安裝並驗證視窗和本機服務。未做 Authenticode 簽章。 |
+| Linux x64 | [Debian](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.deb) · [AppImage](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/LocalBrain_2.7.8_amd64.AppImage) · 2.7.8 · Ubuntu CI 已安裝 Debian 套件並解壓執行 AppImage，均通過啟動檢查。未在實體機驗證。 |
 
-[發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.7) · [SHA-256 校驗檔](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/SHA256SUMS-2.7.6.txt) · [建置紀錄](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.6/BUILD-2.7.6.json)
+[發行說明](https://github.com/HackerChi-Hub/localbrain-releases/releases/tag/v2.7.8) · [SHA-256](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/SHA256SUMS-2.7.8.txt) · [BUILD](https://github.com/HackerChi-Hub/localbrain-releases/releases/download/v2.7.8/BUILD-2.7.8.json)
 
-Mac 拖入「應用程式」；Debian 或 Ubuntu 可執行 `sudo apt install ./LocalBrain_2.7.6_amd64.deb`。
+Mac 拖入「應用程式」；Debian 或 Ubuntu 可執行 `sudo apt install ./LocalBrain_2.7.8_amd64.deb`。
 
 以下Windows 2.0.1及更早段落保留發布時的歷史狀態；目前平台版本以上方下載表為準。
 
@@ -611,10 +611,10 @@ Mac支援已整合MLX、Metal llama.cpp、Splash與Prism；Windows使用適配ll
 
 | 檔案 | 散列 |
 | --- | --- |
-| Mac DMG | `666db7059ba0ef9b8a3da2cfee2fa930d0199290b987e08e28996d8195247318` |
-| Windows安裝程式 | `a0a873c6b435538203976c5f4fac37c3d6db01240ca06d733a8210f425804173` |
-| Linux AppImage | `589952b4bcd773e8ed6104e7c0c348d68727ba70adbbc7bdf1cadef591d10c7b` |
-| Linux Debian包 | `58c8a5f7d00584809e9ed354463e21db6751a5f7224e9b990a69a6de96206ae2` |
+| Mac DMG | `52ff4e686286f03aac2374097f794b64414a1ced6cb73b2a3a1c29e311ee6c66` |
+| Windows安裝程式 | `2a259b6d0ce6bdc418b83d019b6f2ed349e70568361c6f6fdf4c0954e2802fea` |
+| Linux AppImage | `ddbb01e8fa419f0920305d7556e59e1fc3362e7fd40e127bbe7fff951564dc04` |
+| Linux Debian包 | `4a661f43a929976d541e266630b43f8056363a3142db3222f87d086f0d90fa8e` |
 
 本倉提供安裝包與說明，不是開發原始碼目錄。專有軟體，© HyphenTech · 黑粉科技。
 
